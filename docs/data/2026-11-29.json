@@ -1,0 +1,105 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Natural product-derived compounds as modulators of the Klotho family: Molecular mechanisms and evidence across aging-related and disease models.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044895/",
+        "abstract": "Klotho is a longevity-associated protein involved in regulating oxidative stress, inflammation, fibrosis, mineral metabolism, and cellular senescence. Reduced Klotho expression is associated with aging and age-related disorders, including chronic kidney disease, diabetes mellitus, cardiovascular disease, and neurodegenerative diseases. Consequently, plant- and fungal-derived natural products have attracted interest as potential modulators of Klotho expression and related signaling pathways. This review summarizes evidence on how natural products may influence klotho expression and related signaling pathways through epigenetic mechanisms, including DNA methylation and histone acetylation; transcriptional regulation involving activating transcription factor 3 (ATF3)/c-Jun and peroxisome proliferator-activated receptor gamma (PPARγ); and modulation of the phosphoinositide 3-kinase (PI3K)/Akt-forkhead box O (FOXO) axis. Other reported effects involve inflammation- and fibrosis-related pathways, including nuclear factor kappa B (NF-κB), Janus kinase (JAK)/signal transducer and activator of transcription (STAT), and transforming growth factor beta (TGF-β) signaling. Some compounds have also been associated with changes in α-Klotho-FGF23 signaling, which regulates mineral homeostasis, and β-Klotho-dependent FGF21 signaling, which contributes to metabolic regulation. Overall, preclinical findings suggest that natural products can modulate Klotho expression and related pathways, although evidence varies across compounds and experimental models. Concurrent changes in Klotho and disease outcomes do not establish direct causal mediation, and improvements in tissue injury or oxidative stress do not necessarily indicate delayed biological aging or healthier aging. Human evidence remains limited, highlighting the need for well-controlled clinical studies using standardized preparations and validated Klotho-related biomarkers.",
+        "source": "PubMed",
+        "doi": "10.1016/j.exger.2026.113387",
+        "keyword": "Klotho",
+        "title_ja": "天然物由来化合物によるKlothoファミリーの調節：分子メカニズムと老化関連・疾患モデルにおけるエビデンス",
+        "summary_ja": "Klothoは酸化ストレス、炎症、線維化、ミネラル代謝、細胞老化を制御する長寿関連タンパク質である。その発現低下は加齢や慢性腎臓病、糖尿病、心血管疾患、神経変性疾患と関連する。本レビューは、植物・真菌由来天然物がKlotho発現や関連シグナル伝達経路に及ぼす影響をまとめた。天然物はDNAメチル化やヒストンアセチル化などのエピジェネティック機構、ATF3/c-JunやPPARγを介する転写調節、PI3K/Akt-FOXO軸の調節を通じてKlotho発現に影響しうる。さらにNF-κB、JAK/STAT、TGF-βなどの炎症・線維化関連経路や、α-Klotho-FGF23、β-Klotho依存性FGF21シグナルへの関与も報告されている。前臨床知見は天然物によるKlotho調節の可能性を示すが、証拠は化合物・モデル間で一様でなく、因果関係や健康長寿への効果は未確立である。ヒトでの証拠は限られ、標"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "From metabolic bystander to central regulator: the lactate-lactylation axis in head and neck squamous cell carcinoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104808/",
+        "abstract": "Despite advances in multimodal therapy, head and neck squamous cell carcinoma (HNSCC) still has a poor prognosis owing to frequent recurrence and metastasis. In recent years, the lactate-lactylation axis has become a key research focus in HNSCC. Beyond being a Warburg-effect metabolic waste product, lactate serves as a signaling mediator linking metabolic reprogramming to epigenetic regulation and promoting tumor immune escape and malignant progression.",
+        "source": "PubMed",
+        "doi": "10.1080/07853890.2026.2769220",
+        "keyword": "NK cell therapy",
+        "title_ja": "代謝の傍観者から中心的な制御因子へ：頭頸部扁平上皮癌における乳酸-乳酸化軸",
+        "summary_ja": "多様な治療法の進歩にもかかわらず、頭頸部扁平上皮癌（HNSCC）は再発・転移が多く予後不良である。近年、乳酸-乳酸化軸がHNSCC研究の中心的焦点となっている。乳酸はWarburg効果による代謝廃棄物にとどまらず、代謝リプログラミングとエピジェネティック制御を結びつけるシグナル伝達メディエーターとして機能し、腫瘍の免疫逃避と悪性進展を促進する。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "NOS3 Overexpression Enhances the Protective Effects of iPSCs and their Exosomes on Brain Microvascular Endothelial Cells Injury Induced by Oxygen-Glucose Deprivation/Reperfusion.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104209/",
+        "abstract": "Brain microvascular endothelial cells (BMECs), as the core component of the blood-brain barrier (BBB), are primary targets of ischemia-reperfusion (I/R) injury, leading to barrier disruption. While induced pluripotent stem cells (iPSCs) offer therapeutic potential, their efficacy is limited. Nitric oxide synthase 3 (NOS3), a key vascular endothelial regulator, is dysfunctional during I/R, but its role in enhancing iPSC therapy remains unclear.",
+        "source": "PubMed",
+        "doi": "10.1007/s12010-026-06009-w",
+        "keyword": "Exosomes",
+        "title_ja": "NOS3の過剰発現は、酸素-グルコース遮断/再灌流によって誘発される脳微小血管内皮細胞障害に対するiPSCおよびそのエクソソームの保護効果を増強する。",
+        "summary_ja": "本論文は、脳虚血再灌流（I/R）障害における血液脳関門（BBB）構成の主要細胞である脳微小血管内皮細胞（BMECs）障害に対する、iPSCsおよびそのエクソソームの保護効果をNOS3過剰発現が増強するかを検討したものである。BMECsはI/R障害の主要標的でありバリア破綻を招く。iPSCsは治療可能性を持つが効果は限定的で、血管内皮の鍵となる制御因子NOS3はI/R時に機能不全となるが、iPSC治療増強における役割は不明である。"
+      },
+      {
+        "title": "Beyond mRNA vaccines: the expanding landscape of RNA therapeutics in oncology.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43094263/",
+        "abstract": "The clinical success of mRNA vaccines during the COVID-19 pandemic accelerated the development of RNA-based therapeutics and validated their translational potential. This review examines recent advances and remaining challenges in the application of RNA technologies for cancer therapy.",
+        "source": "PubMed",
+        "doi": "10.1080/13543784.2026.2770550",
+        "keyword": "Exosomes",
+        "title_ja": "mRNAワクチンを超えて：腫瘍学におけるRNA治療薬の拡大する展望",
+        "summary_ja": "COVID-19パンデミックにおけるmRNAワクチンの臨床的成功は、RNAベース治療薬の開発を加速させ、その実用化の可能性を実証した。本レビューは、がん治療におけるRNA技術の応用について、最近の進歩と残された課題を検討する。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Boar Semen Cryopreservation: The Emerging Roles of Antioxidants, Nanoparticles and Extracellular Vesicles.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43104723/",
+        "abstract": "Artificial insemination (AI) is used for more than 90% of sows in the world's leading pork-producing countries, however, frozen-thawed semen is used in less than 1% of porcine inseminations worldwide. Cryopreserved boar semen would allow biosecure, long-distance dissemination of superior genetics and the banking of germplasm. These benefits matter most in Asia, which holds more than half of the world's pigs and has been severely affected by African swine fever, and in India, where pigs are central to tribal livelihoods. However, AI reaches fewer than 1% of pigs and frozen boar semen is not commercially available in India. The main barrier is the high cryosensitivity of boar spermatozoa, which have a plasma membrane rich in polyunsaturated fatty acids, a low cholesterol:phospholipid ratio and limited intrinsic antioxidant defences. This review first summarises the global, Asian and Indian context of swine AI and the current freezing-thawing protocols and mechanisms of cryoinjury. It then critically appraises three emerging strategies. First, antioxidants added to freezing or thawing extenders (e.g., resveratrol, quercetin, methyl gallate, hesperidin with ascorbic acid, p-coumaric acid, astaxanthin, riboflavin, safflower polysaccharides and bovine serum albumin) consistently reduce oxidative damage within narrow, compound-specific concentration ranges. Second, nanoparticles, including zinc oxide, selenium, zinc selenide, iron oxide, carbon- and polymer-based nanomaterials, and magnetic nanopurification systems, act as antioxidants, antimicrobials or sperm-selection tools, with pronounced dose-dependent (hormetic) effects. Third, extracellular vesicles (exosomes) from the epididymis, seminal plasma and female reproductive tract transfer proteins, lipids and microRNAs that stabilise sperm membranes, although their effects on frozen-thawed sperm fertility are inconsistent. We close by identifying research priorities, including field fertility trials in indigenous and crossbred boars, standardised nanoparticle characterisation, nanopurification of frozen-thawed semen, standardised vesicle isolation, and hybrid nano-vesicle carriers, to translate these advances into commercial frozen boar semen, particularly for India.",
+        "source": "PubMed",
+        "doi": "10.1111/rda.70354",
+        "keyword": "Exosomes",
+        "title_ja": "イノシシ精液の凍結保存：抗酸化物質、ナノ粒子、細胞外小胞の新たな役割",
+        "summary_ja": "世界の主要養豚国では90%以上の母豚に人工授精（AI）が用いられるが、凍結融解精液の利用は1%未満である。凍結保存は優良遺伝子の生物学的安全な長距離流通や生殖質バンクを可能にする。アフリカ豚熱の影響を受けるアジアや、豚が部族の生計の中心であるインドでは特に重要だが、インドではAI普及率も1%未満で凍結精液は商業化されていない。主な障壁は、多価不飽和脂肪酸に富みコレステロール/リン脂質比が低く抗酸化防御が限られるブタ精子の高い凍結感受性である。本レビューは世界・アジア・インドのAI事情、凍結融解プロトコルと凍結傷害機構を概説し、三つの新興戦略を批判的に評価する。第一に凍結・融解用希釈液への抗酸化物質添加（レスベラトロール、ケルセチン等）は狭い濃度域で酸化傷害を低減する。第二に酸化亜鉛、セレン、酸化鉄等のナノ粒子や磁気ナノ精製は抗酸化・抗菌・精子選別ツールとして用量依存的なホルミシス効果を示す"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n1. **天然物によるKlotho制御**：長寿関連タンパク質Klothoの発現低下は加齢・慢性腎臓病・糖尿病・神経変性疾患と関連。植物・真菌由来天然物がKlothoを介し酸化ストレスや炎症を抑える可能性は、抗老化介入の新戦略として有望。\n\n2. **乳酸-乳酸化軸とHNSCC**：乳酸は単なる代謝廃棄物ではなく、エピジェネティック制御を介し頭頸部癌の進展に関与。予後不良癌の新規バイオマーカー・治療標的として注目される。\n\n3. **NOS3強化iPSCエクソソーム**：脳虚血再灌流障害に対し、NOS3過剰発現がiPSCおよびエクソソームの血管内皮保護効果を増強。脳卒中治療への応用が期待される。\n\n4. **RNA治療薬の拡大**：mRNAワクチン成功を受け、がん領域でのRNA医薬応用が加速。送達・安定性課題の克服が実用化の鍵。\n\n5. **凍結精液と細胞外小胞**：抗酸化剤・ナノ粒子・EVsが豚凍結精液の品質改善に寄与。畜産遺伝資源流通の効率化と疾病対策に重要。"
+}

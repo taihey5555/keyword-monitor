@@ -1,0 +1,103 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Continuous generation of functional human iPSC-derived NK cells in a scalable hematopoietic organoid system.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106875/",
+        "abstract": "Induced pluripotent stem cell (iPSC)-derived natural killer (iNK) cells offer an off-the-shelf platform for cancer immunotherapy, but scalable production and consistent functionality remain key challenges. Deeper analytical and bioprocess insights into scalable manufacturing is needed to improve the quality, consistency, and affordability of cell products. Here we aimed to develop and characterize a scalable bioprocess for the continuous generation of functional iNK cells preserving their phenotypic, transcriptional, and functional properties across scales.",
+        "source": "PubMed",
+        "doi": "10.7150/thno.135792",
+        "keyword": "NK cell therapy",
+        "title_ja": "スケーラブルな造血オルガノイドシステムにおける機能性ヒトiPSC由来NK細胞の継続的生成",
+        "summary_ja": "本論文は、iPSC由来NK細胞（iNK細胞）のスケーラブルな製造法の開発を目的としている。iNK細胞はがん免疫療法のoff-the-shelfプラットフォームとして期待されるが、スケーラブルな生産と一貫した機能性が課題である。研究では、スケール間で表現型・転写・機能特性を維持したiNK細胞の連続生成を可能にするスケーラブルなバイオプロセスを開発・特性評価することを目指した。製造の品質・一貫性・低コスト化に向けた分析およびバイオプロセスの知見が求められている。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Hybrid Exosome-Nanoparticle Systems for Targeted Cancer Immunotherapy: Design Principles and Emerging Applications.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107518/",
+        "abstract": "Hybrid exosome-nanoparticle systems are emerging as multifunctional platforms for cancer immunotherapy by combining the biological properties of extracellular vesicles with the controllable physicochemical features of synthetic nanomaterials. Exosomal membranes can contribute cell-specific recognition, barrier navigation, antigenic information, and immune-regulatory activity, whereas liposomes, polymers, and inorganic nanoparticles provide improved cargo loading, controlled release, imaging, and stimulus-responsive functions. This review examines the major engineering strategies used to construct exosome-nanoparticle hybrids and evaluates their applications in tumor targeting, blood-brain barrier transport, nanovaccination, tumor-microenvironment remodeling, immune-checkpoint modulation, and immunogenic cell-death-based combination therapy. Particular attention is given to macrophage reprogramming, dendritic-cell activation, adaptive immune stimulation, and localized or postsurgical treatment approaches. Despite strong preclinical performance, major translational barriers remain, including vesicle heterogeneity, inconsistent hybridization, off-target biodistribution, safety concerns, manufacturing complexity, and insufficiently standardized potency assays. Future development will likely favor modular and mechanism-driven platforms with improved intracellular delivery, scalable production, functional quality control, and biomarker-guided patient selection. These advances may enable hybrid exosome-nanoparticle systems to progress toward more reproducible and clinically manageable cancer immunotherapies.",
+        "source": "PubMed",
+        "doi": "10.1080/1061186X.2026.2772871",
+        "keyword": "Exosomes",
+        "title_ja": "ハイブリッドエキソソーム-ナノ粒子システムによる標的がん免疫療法：設計原理と新たな応用",
+        "summary_ja": "ハイブリッドエクソソーム-ナノ粒子系は、細胞外小胞の生物学的特性と合成ナノ材料の制御可能な物理化学的特性を組み合わせた、がん免疫療法向け多機能プラットフォームである。エクソソーム膜は細胞特異的認識、バリア通過、抗原情報、免疫調節活性を担い、リポソーム・ポリマー・無機ナノ粒子は積載量、制御放出、イメージング、刺激応答機能を提供する。本レビューはハイブリッド構築の工学戦略と、腫瘍標的化、血液脳関門輸送、ナノワクチン、腫瘍微小環境リモデリング、免疫チェックポイント調節、免疫原性細胞死併用療法への応用を評価する。特にマクロファージ再 programming、樹状細胞活性化、適応免疫刺激、局所・術後治療に注目する。前臨床成績は良好だが、小胞不均一性、ハイブリッド化の不安定さ、標的外分布、安全性、製造複雑性、効力試験の標準化不足が翻訳上の障壁である。今後はモジュール型で機序駆動型のプラットフォーム、細"
+      },
+      {
+        "title": "Antifungal activity of SHED-derived secretome against oral ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107326/",
+        "abstract": "Oral candidiasis (OC) is the most common manifestation of human immunodeficiency virus/acquired immunodeficiency syndrome (HIV/AIDS) in patients with low cluster of differentiation 4 (CD4) counts. The aim of this study was to evaluate the antifungal effects of stem cells from human exfoliated deciduous teeth (SHED)-derived secretome against ",
+        "source": "PubMed",
+        "doi": "10.1016/j.jtumed.2026.10.004",
+        "keyword": "Exosomes",
+        "title_ja": "SHED由来分泌体の口腔に対する抗真菌活性",
+        "summary_ja": "HIV/AIDS患者の低CD4値時に最多発症する口腔カンジダ症（OC）に対し、ヒト脱落乳歯幹細胞（SHED）由来セクレトームの抗真菌効果を評価した研究。SHEDセクレトームがOC原因菌に対し抗真菌活性を示す可能性を検討したものである。"
+      },
+      {
+        "title": "Zinc silicate-primed exosomes derived from endothelial progenitor cells with scavenger receptor A type I targeting for atherosclerosis therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107316/",
+        "abstract": "Atherosclerosis is driven by chronic inflammation and endothelial dysfunction, which remain challenging targets for precise therapy. Herein, we developed PP1-Z-Exo, a targeted nanotherapeutic composed of phosphatase 1 (PP1) peptide-functionalized exosomes derived from zinc silicate-primed endothelial progenitor cells. PP1-Z-Exo exhibited well-defined physicochemical properties and high peptide-conjugation efficiency. ",
+        "source": "PubMed",
+        "doi": "10.1016/j.mtbio.2026.103856",
+        "keyword": "Exosomes",
+        "title_ja": "内皮祖细胞来源的、靶向清道夫受体A I型的硅酸锌预处理外泌体用于动脉粥样硬化治疗",
+        "summary_ja": "動脈硬化は慢性炎症と内皮機能障害に起因し、精密治療が困難である。本研究では、ケイ酸亜鉛で前処理した内皮前駆細胞由来エクソソームに、ホスファターゼ1（PP1）ペプチドを機能化した標的ナノ治療薬「PP1-Z-Exo」を開発した。PP1-Z-Exoは明確な物理化学的特性と高いペプチド結合効率を示した。スカベンジャー受容体AタイプIを標的とし、動脈硬化治療への応用が期待される。"
+      },
+      {
+        "title": "Exosome-like nanoparticles derived from ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43107006/",
+        "abstract": "Exosome-like nanoparticles derived from the aerial parts of ",
+        "source": "PubMed",
+        "doi": "10.1016/j.bbrep.2026.102891",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム様ナノ粒子由来",
+        "summary_ja": "提供された情報がタイトルと冒頭のみで本文が含まれていないため、正確な要約ができません。論文の本文（目的・方法・結果・結論）をご提供いただければ、400文字以内で専門用語を保ちつつ要約いたします。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックをまとめます。①iPSC由来NK細胞のスケーラブル製造：造血オルガノイド系で機能的iNK細胞を連続生成する手法は、off-the-shelfがん免疫療法の生産・機能一貫性の課題を解決し得る。②ハイブリッドエクソソーム-ナノ粒子系：生体由来膜の標的認識・免疫調節性と合成材料の物性制御を融合した多機能がん免疫療法プラットフォームで、設計指針の確立が進む。③SHED由来セクレトームの抗真菌活性：HIV/AIDS患者で多発する口腔カンジダ症に対し、脱落乳歯幹細胞セクレトームが新規治療候補となり得る。④亜鉛ケイ酸塩前処理内皮前駆細胞エクソソーム（PP1-Z-Exo）：動脈硬化の慢性炎症・内皮障害に対し標的ペプチド機能化で精密治療を目指す。⑤エクソソーム様ナノ粒子（本文未提供のため詳細不明）。全体として、細胞外小胞・NK細胞療法の実用化と標的化設計が加速しており、製造スケール化と疾患特異的送達が今後の鍵となる。"
+}

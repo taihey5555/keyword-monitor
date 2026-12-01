@@ -1,0 +1,317 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "An observational prospective pilot study to evaluate a potential biomarker to predict the efficacy of mesenchymal stem cell therapy in perianal fistulizing Crohn's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112876/",
+        "abstract": "The use of mesenchymal stem cells (MSCs) for perianal fistulizing Crohn's disease (pCD) is limited by conflicting results and concerns regarding costs and long-term outcomes. In studies of autoimmune conditions, MSC apoptosis is predictive of clinical response. This study aims to assess outcomes when using MSCs to treat pCD, pilot the use of an in vitro stem cell apoptosis assay, and investigate predictors of response.",
+        "source": "PubMed",
+        "doi": "10.1093/ibd/izag264",
+        "keyword": "NK cell therapy",
+        "title_ja": "肛周瘻を伴うクローン病における間葉系幹細胞治療の有効性を予測する潜在的バイオマーカーを評価するための観察的前向きパイロット研究",
+        "summary_ja": "肛門周囲瘻孔性クローン病（pCD）に対する間葉系幹細胞（MSC）療法は、結果の不一致やコスト・長期転帰への懸念から限界がある。自己免疫疾患の研究ではMSCのアポトーシスが臨床反応を予測することが示されている。本研究はpCDに対するMSC治療の転帰評価、in vitro幹細胞アポトーシスアッセイの予備的検討、および反応予測因子の探索を目的とした観察的前向きパイロット研究である。"
+      },
+      {
+        "title": "Allogeneic CAR123-mbIL15 NK cells in R/R AML: Safety, activity, and multi-omics of exceptional in vivo expansion.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112844/",
+        "abstract": "Chimeric antigen receptor (CAR)-engineered natural killer (NK) cells are a promising off-the-shelf therapy for acute myeloid leukemia (AML), but their clinical activity, persistence, and toxicity remain unclear. We evaluated allogeneic CD123-targeted CAR-NK cells expressing a fully human CD123-binding single-chain variable fragment (scFv), 4-1BB/CD3ζ signaling domains, and membrane-bound IL-15 (mbIL15).",
+        "source": "PubMed",
+        "doi": "10.1016/j.medj.2026.101370",
+        "keyword": "NK cell therapy",
+        "title_ja": "同种异体CAR123-mbIL15 NK细胞治疗复发/难治性急性髓系白血病：安全性、活性及卓越体内扩增的多组学分析",
+        "summary_ja": "同種CD123標的CAR-NK細胞（ヒト化scFv、4-1BB/CD3ζシグナル領域、膜結合型IL-15発現）を再発/難治性AML患者に投与し、安全性・有効性・体内動態を評価した。CAR-NK細胞はoff-the-shelf療法として有望だが、臨床活性・持続性・毒性は不明であった。本試験では優れた生体内増殖例を含む多層オミクス解析を行い、安全性と活性を検討した。"
+      },
+      {
+        "title": "Model-Informed Exposure-Response Analysis of IMC-001 in Relapsed or Refractory Extranodal NK/T-Cell Lymphoma Using a Population Pharmacokinetic Approach.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111729/",
+        "abstract": "Extranodal natural killer/T-cell lymphoma (ENKTL) is an aggressive malignancy with limited treatment options in the relapsed setting. Although programmed death-ligand 1 (PD-L1) blockade has demonstrated promising activity, the relationship between systemic exposure and therapeutic response remains insufficiently characterized.",
+        "source": "PubMed",
+        "doi": "10.1007/s13318-026-01059-1",
+        "keyword": "NK cell therapy",
+        "title_ja": "モデルに基づく曝露-反応解析：再発または難治性節外性NK/T細胞リンパ腫におけるIMC-001の母集団薬物動態学的アプローチを用いた検討",
+        "summary_ja": "本論文は、再発・難治性節外性NK/T細胞リンパ腫（ENKTL）に対するPD-L1阻害薬IMC-001について、母集団薬物動態（PopPK）アプローチを用いたモデル情報に基づく曝露-反応解析を実施したものである。ENKTLは侵攻性悪性腫瘍であり、再発時の治療選択肢は限られている。PD-L1阻害は有望な活性を示すものの、全身曝露と治療反応の関係は十分に解明されていない。本研究はこの関係性の特徴づけを目的としている。"
+      },
+      {
+        "title": "Biomaterials-Enabled Engineering Strategies to Overcome Current Challenges in CAR-Based Cell Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43109894/",
+        "abstract": "Chimeric antigen receptor (CAR)-based cell therapy has improved the treatment of hematological malignancies and rapidly expanded toward solid tumors, autoimmune diseases, fibrosis, and other pathological settings. However, broader clinical translation is still constrained by multiple barriers such as complex ex vivo manufacturing, insufficient tumor infiltration, limited persistence, and toxicities. In this review, we adopt a biomaterial framework to examine how lipid nanoparticles (LNP), polymeric nanomaterials, hydrogels, scaffolds, and cell-surface depot are engineered to overcome these barriers. These controlled delivery and biomaterials engineering function not only as delivery and controlled release platforms for cells, nucleic acids, and bioactive factors, but also as therapeutic interfaces that directly remodel the tumor microenvironment. These advances are also broadening the scope of CAR-based therapy beyond conventional CAR-T cells to include CAR-NK, CAR-M, and emerging noncanonical modalities. In this review, we summarize the major barriers limiting current CAR-based cell therapies and discuss how biomaterial engineering strategies are being developed to overcome these challenges. We further discuss future opportunities at the intersection of biomaterials science, controlled delivery technology, and cell-based immunotherapy.",
+        "source": "PubMed",
+        "doi": "10.1002/adhm.72027",
+        "keyword": "NK cell therapy",
+        "title_ja": "生体材料を活用した工学戦略によるCARベース細胞療法の現代的課題の克服",
+        "summary_ja": "CARベース細胞療法は血液悪性腫瘍の治療を改善し、固形腫瘍や自己免疫疾患等へ急速に拡大しているが、複雑なex vivo製造、腫瘍浸潤不足、持続性の限界、毒性などの障壁が臨床応用を制約している。本レビューでは、脂質ナノ粒子（LNP）、高分子ナノ材料、ハイドロゲル、スキャフォールド、細胞表面デポを用いた生体材料工学によりこれらの障壁を克服する戦略を検討する。これらの制御送達・生体材料工学は、細胞・核酸・生理活性因子の送達および制御放出プラットフォームとしてだけでなく、腫瘍微小環境を直接再構築する治療インターフェースとしても機能する。これらの進歩はCAR-T細胞を超え、CAR-NK、CAR-M、新規非正規モダリティへと適用範囲を広げている。本レビューは主要な障壁を要約し、生体材料工学戦略の発展を論じ、生体材料科学・制御送達技術・細胞免疫療法の融合領域における今後の機会を議論する。"
+      },
+      {
+        "title": "Space-Optimal Spanning Tree Algorithms in Bounded-Deletion Streams",
+        "url": "http://arxiv.org/abs/2611.41602v1",
+        "abstract": "We determine the optimal single-pass space complexity of computing a spanning forest of an $n$-vertex simple graph in a stream of edge insertions and at most $k$ deletions. For $1\\le k\\le n^2$ and any fixed failure probability $0<δ\\le 1/3$, the optimal randomized space is $Θ_δ(n\\log n\\,\\log^2(2k))$ bits. For every fixed $c>0$, our upper and lower bounds match throughout the range $n^{-c}\\leδ\\le 1/3$. At $δ=n^{-c}$, the optimal space is $Θ_c\\!\\left(n\\log^2 n\\,\\log\\!\\left(1+\\frac{k}{\\log n}\\right)\\right)$ bits.\n  We also give a dynamic data structure with polylogarithmic worst-case update time and $O(\\log n/\\log\\log n)$ worst-case connectivity query time. For every oblivious update sequence with at most $k$ deletions, the probability that it maintains a spanning forest of the current graph after every update is at least $1-n^{-c}$.\n  For the deterministic setting, we prove that for every $k\\ge 1$, the optimal streaming space is $Θ\\!\\left(\\min\\!\\left\\{n^2, nk\\log\\!\\left(1+\\frac{n}{k}\\right)\\right\\}\\right)$ bits. The matching upper bound is achieved by maintaining a sparse edge-connectivity certificate.\n  These results also provide a basis for space-efficient algorithms in the bounded-deletion model for edge- and vertex-connectivity certificates, bipartiteness testing, maximum-leaf spanning-tree sparsification, and approximate minimum spanning trees. These applications build on reductions to spanning-tree or edge-maximal spanning-forest computation, with appropriate control of the deletion bounds and failure probabilities of the resulting subroutines.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "有界删除流中的空间最优生成树算法",
+        "summary_ja": "本論文は、辺挿入と最大k回の削除を含むストリーム上で、n頂点単純グラフの全域森を計算する単一パス空間計算量の最適性を決定する。1≤k≤n²、固定失敗確率0<δ≤1/3に対し、最適ランダム化空間はΘ_δ(n log n log²(2k))ビット。n^{-c}≤δ≤1/3で上下界が一致し、δ=n^{-c}ではΘ_c(n log²n log(1+k/log n))ビットとなる。また、最悪更新時間がpolylog、連結性クエリがO(log n/log log n)の動的データ構造を与え、最大k回の削除を含むobliviious更新列に対し確率1-n^{-c}で全域森を維持する。決定的設定では、任意のk≥1に対し最適空間はΘ(min{n², nk log(1+n/k)})ビットで、疎な辺連結性証明により達成される。これらの結果は、辺・頂点連結性証明、二部性検査、最大葉全域木スパース化、近似最小全域木"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "A novel homozygous ZAP70 variant presenting as infantile nephritic-nephrotic syndrome with multisystem immune dysregulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111526/",
+        "abstract": "Infantile nephrotic syndrome is usually secondary to either a genetic disorder or congenital or acquired infection. The genes most commonly involved are NPHS1, NPHS2, and WT1. Infantile nephrotic syndrome is rarely attributed to immune dysregulation. Biallelic ZAP70 defects are classically associated with combined immunodeficiency with CD8⁺ T-cell lymphopenia. They are increasingly classified as a primary immune regulatory disorder in which autoimmunity, enteropathy, and glomerular disease may dominate. Nephrotic-range proteinuria has been reported previously as a part of ZAP70 defect, but no kidney biopsy findings have been described.",
+        "source": "PubMed",
+        "doi": "10.1007/s00467-026-07632-9",
+        "keyword": "NK cell therapy",
+        "title_ja": "乳児期にネフritic-ネフローゼ症候群と多系統免疫調節異常を呈した新規ホモ接合型ZAP70変異",
+        "summary_ja": "乳児ネフローゼ症候群は通常、遺伝性疾患か先天性・後天性感染に続発し、最多関与遺伝子はNPHS1、NPHS2、WT1である。免疫調節異常に起因する例は稀である。ZAP70両アレル欠損は古典的にはCD8⁺T細胞リンパ球減少を伴う複合免疫不全症と関連するが、自己免疫、腸症、糸球体疾患が主体となりうる原発性免疫調節異常症として分類されつつある。ZAP70欠損の一部としてネフローゼ範囲の蛋白尿は既報があるが、腎生検所見の記載はこれまでない。本論文は、多系統免疫調節異常を伴う乳児ネフローゼ・腎炎症候群として呈示された新規ホモ接合型ZAP70変異例を報告するものである。"
+      },
+      {
+        "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+        "url": "http://arxiv.org/abs/2611.41804v1",
+        "abstract": "Agent evaluations usually score tasks as passed or failed, while economic errors are priced asymmetrically in currency. malha generates a synthetic Brazilian company's complete fiscal year---NF-e XMLs, double-entry journal, trial balances, rendered scanned source documents, and statutory ECD and EFD-Contribuições filings---injects defects from a frozen taxonomy, re-derives downstream artifacts for consistency, and prices an agent's audit in expected statutory loss under Lei 8.218/1991. The oracle recomputes artifact evidence rather than trusting agent output. Three studies are reported. v1 rows are exploratory because the pre-correction filesystem exposed defect metadata in world.json. In corrected v2/v2.1, deterministic-first architecture, a read-only SQL index, a fail-closed ledger, and scan pixels improve hybrid agents over the original malha_rules floor, but a stronger deterministic floor, ocr_rules_book4, remains cheaper than every measured agent. v2.2 regenerates the pool with a defect-independent scan inventory, adds stateless transcription floors and a rules-plus-agent hybrid, and is explicitly exploratory because its oracle guard failed even though every registered cell completed. On that pool, earlier scan claims did not replicate, the hybrid's apparent mean advantage is fragile and driven by many false positives, and a VLM-transcriber-plus-rules pipeline is cheaper than the hybrid. On a subtle-wording slice, the registered H5 contrast favors the text agent, but the margin is dominated by one delivery-stamp date-format class rather than semantic wording; without that class the contrast is not resolved. Overall, malha does not show agents exceeding strong deterministic automation. Separate 8B SFT/GRPO results are diagnostic only.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "定价而非通过：会计代理机构在SPED原生审计环境中实际损失了什么",
+        "summary_ja": "本論文は、ブラジル企業の会計監査を模した合成環境malhaを提案する。NF-e XML、複式仕訳、試算表、法定ECD/EFD-Contribuições申告等を生成し、欠陥を注入後、Lei 8.218/1991に基づく期待法定損失で監査を価格評価する。オラクルは成果物証拠を再計算する。v1は欠陥メタデータ露出のため探索的。修正版v2/v2.1では決定論優先設計・読み取り専用SQLインデックス・フェイルクローズド台帳・スキャンピクセルがハイブリッドエージェントを改善するが、強力な決定論的床ocr_rules_book4が全測定エージェントより安価。v2.2はオラクルガード失敗のため探索的で、先行スキャン主張は再現せず、ハイブリッドの平均優位は偽陽性に起因し脆弱、VLM転写+ルールが安価。微妙な文言スライスではH5対比がテキストエージェント有利だが、配送印日付形式クラスに支配される。総じてエー"
+      },
+      {
+        "title": "Shedding the ghost weight: unconditionally elliptic CutFEM and high-order multigrid",
+        "url": "http://arxiv.org/abs/2611.41735v1",
+        "abstract": "In cut finite element methods, the ghost penalty stabilizes arbitrarily small cut cells, but its weight $γ$ pollutes the discretization and degrades multigrid solvers. Both the error and the solver improve as the weight is reduced. For the symmetric Nitsche formulation, however, this reduction is capped: coercivity fails below a cut-dependent floor. Switching to the nonsymmetric Nitsche formulation yields a method that is unconditionally elliptic for every positive weight, cut configuration, and mesh level. The weight becomes a free design variable that may be made arbitrarily small. Theoretically, the a priori error constants that depend on the decreasing weight are bounded, saturating below a geometry-determined threshold on any fixed configuration. Numerically, reducing the weight lowers the error and largely eliminates the degree-dependence of the iteration counts in a vertex-patch multigrid method with full-residual patches. The price of this formulation is adjoint inconsistency: the energy error converges at the optimal rate $h^p$, while the $L^2$ estimate yields $h^{p+1/2}$. In practice, this half-order loss appears only for deliberately adversarial data; smooth solutions retain optimal convergence.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "幽霊の重みを脱ぎ捨てる：無条件楕円型CutFEMと高次マルチグリッド",
+        "summary_ja": "CutFEMではghost penaltyが微小カットセルを安定化するが、その重みγが離散化を汚染しマルチグリッド解法を劣化させる。重み低減で誤差・解法とも改善するが、対称Nitsche定式化ではcoercivityの下限により制限される。非対称Nitsche定式化に切り替えると、任意の正の重み・カット配置・メッシュレベルで無条件に楕円型となり、重みは自由設計変数として限りなく小さくできる。理論的には重み依存の事前誤差定数は有界で、固定配置では幾何学的閾値以下で飽和する。数値的には重み低減で誤差が減少し、full-residualパッチを用いるvertex-patchマルチグリッドの反復回数の次数依存性がほぼ解消される。代償はadjoint不整合であり、エネルギー誤差は最適次数h^pで収束するがL^2評価はh^{p+1/2}となる。この半次損失は意図的な悪条件データでのみ現れ、滑らかな解で"
+      },
+      {
+        "title": "Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models",
+        "url": "http://arxiv.org/abs/2611.41720v1",
+        "abstract": "Prefix caching rarely hits when prompts share text chunks in varying orders. Position-independent caching (PIC) instead prefills each chunk separately offline, reuses these compiled KV caches at any position, and recomputes a small share of tokens online to restore cross-chunk attention. PIC cuts first-token latency on short answers, but with long reasoning chains, that latency no longer reflects the time saved. We therefore revisit eight PIC methods in a unified reimplementation on four reasoning models and three QA benchmarks. At 20% recompute or less, the published methods lose accuracy against full prefill and generate more tokens in most of the 12 model-benchmark cells. In serving, two of them can even finish requests later than full prefill. To trace how a PIC cache damages reasoning, we replay full prefill's output over the cache. The damage begins with standalone compilation, whose displacement is largely shared across prompts. Compiling behind one fixed text therefore offsets much of it offline, leaving the rest to online recomputation. Since the recomputed tokens reveal their chunk's shift, propagating their mean change reduces the damage further. We assemble these three steps into a training-free recipe that outscores each published method at the same 20% recompute in 10-12 of the 12 cells and generates fewer tokens in 9-11. In serving on an H20 GPU, the recipe reaches 1.6-2.5x full prefill's peak completion rate over the loads tested.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "始めるのは速く、終えるのは遅く：推論モデルにおける位置非依存キャッシュの再検討",
+        "summary_ja": "本論文は、プロンプトのテキスト順序が異なるとプレフィックスキャッシュがほぼ機能しない問題に対し、チャンクごとにオフラインでprefillしKVキャッシュを任意位置で再利用、一部トークンをオンライン再計算してチャンク間attentionを回復するPIC（位置非依存キャッシュ）を再検討する。4つのreasoningモデルと3つのQAベンチマークで8手法を統一実装し比較した結果、20%以下の再計算では公開手法がfull prefillより精度低下し、12セル中大半でトークン生成が増加、servingではfull prefillより遅く完了する場合もあった。損傷はstandalone compilationに始まり、その変位はプロンプト間で共有されるため、固定テキスト背後でのコンパイルがオフラインで相殺し、残りをオンライン再計算で補う。再計算トークンからチャンクのシフトを推定し平均変化を伝播させる"
+      },
+      {
+        "title": "The exact null distribution of the discrete total variation",
+        "url": "http://arxiv.org/abs/2611.41657v1",
+        "abstract": "The discrete total variation (DTV) $d=\\sum_i|X_{i+1}-X_i|$ of a multinomial histogram, and its version $d_{\\mathbf r}$ centered at a specified rational null $\\mathbf r$, have exact null laws that can be computed by dynamic programming. We describe the recurrence for both nulls in one generic form, give a running-sum version that needs $O(nN^3)$ arithmetic operations for $d$ instead of $O(nN^4)$ (and $O(nLN^3)$ for $d_{\\mathbf r}$), and prove an error bound for its floating-point version. We then determine the lattice on which the exact law lives: for $r_i=q_i/L$ ($q_i$ positive integers with $\\gcd_iq_i=1$), $d_{\\mathbf r}=0$ is possible if and only if $L\\mid N$; for $n\\ge3$ the support lies on a lattice of step $s/L$, with $s$ an explicit gcd that depends on $N$ modulo $L$, and this is the exact step for all large $N$, though not always for small $N$; we also give the parity law and the maximum. For three cells the uniform law has a permanent period-$3$ sawtooth, which we describe by a local limit theorem, and in general the masses of the residue classes of $L\\,d_{\\mathbf r}$ modulo $L$ converge, along each class of $N$ modulo $L$, to sums of Gaussian orthant probabilities. The exact cumulants agree numerically with the limits of the companion paper. Finally we calibrate continuous approximations against exact tables. With exact finite-sample moments, a gamma-based Cornish--Fisher quantile with a half-span lattice shift gives the exact critical value in five illustrative uniform cases, but not uniformly on a wider grid; under general nulls it is exact in only $39$--$53\\%$ of $182$ tables (the normal-based Cornish--Fisher quantile is exact more often at the levels $1\\%$ and $0.1\\%$), and it can fail completely when some expected counts are small. We therefore recommend the exact law, or at least an exact check of the tail, whenever the level must be controlled.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "離散的全変動の正確な帰無分布",
+        "summary_ja": "多項ヒストグラムの離散全変動（DTV）\\(d=\\sum_i|X_{i+1}-X_i|\\)と、指定された有理ヌル\\(\\mathbf r\\)中心の版\\(d_{\\mathbf r}\\)は、動的計画法で計算可能な厳密なヌル分布を持つ。両者を統一的漸化式で表し、\\(d\\)では\\(O(nN^4)\\)を\\(O(nN^3)\\)、\\(d_{\\mathbf r}\\)では\\(O(nLN^3)\\)とする累積和版と浮動小数点版の誤差評価を与える。厳密分布の格子を決定し、\\(r_i=q_i/L\\)（\\(\\gcd_iq_i=1\\)）に対し\\(d_{\\mathbf r}=0\\)は\\(L\\mid N\\)のときかつそのときに限り可能、\\(n\\ge3\\)では刻み\\(s/L\\)の格子上に台を持ち、十分大きい\\(N\\)で厳密な刻みとなること、偶奇則と最大値も示す。3セルの一様分布は周期3の鋸歯状構造を持ち局所極限定理で記述され、一"
+      },
+      {
+        "title": "Local learnable coarsening of unstructured grids",
+        "url": "http://arxiv.org/abs/2611.41646v1",
+        "abstract": "Efficient simulations of physical systems described by partial differential equations (PDEs) require computational methods to adequately reduce computational resources without compromising the accuracy of the simulation. One such method is to coarsen the computational grid. In the case of strongly heterogeneous reservoirs, the accuracy of a coarse flow simulation is affected by the choice of the location of coarse cells, and the manner in which they average permeability. Here, we propose a local coarsening approach for Voronoi grids. We define a number of 'anchors' on the fine grid and grow a region from each anchor using a breadth-first search algorithm. The same graph neural network processes each region independently, using cell coordinates relative to its anchor. Cells in overlapping regions can be assigned softly to several anchors. These weights determine the sites of the coarse Voronoi grid. We set coarse permeability and storage from the fine field and coarse geometry, and learn corrections to face transmissibilities. We train through an implicit finite-volume solver using fine-grid sensor pressures and well rates as targets. We reduce the number of cells in each of the square and hexagonal Brugge domains by about an order of magnitude. Across both domains and storage rules, the global baseline's mean test sensor error was 3.1 to 5.4 times that of the local model.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "非構造格子の局所学習可能粗化",
+        "summary_ja": "本論文は、偏微分方程式（PDE）で記述される物理系の効率的なシミュレーションのため、Voronoi格子の局所的粗視化手法を提案する。細格子上に「アンカー」を定義し、幅優先探索で各アンカーから領域を成長させる。同一のグラフニューラルネットワークが各領域をアンカー相対座標で独立に処理し、重複領域のセルは複数アンカーへソフトに割り当てられ、その重みが粗Voronoi格子のサイトを決定する。粗透水率・貯留係数は細格子場と粗幾何から設定し、面透過率への補正を学習する。細格子センサー圧力と坑井流量を目標に、陰的有限体積解法を通じて訓練する。正方・六角Brugge領域でセル数を約1桁削減し、両領域・貯留規則において局所モデルはグローバルベースラインの平均テストセンサー誤差の3.1〜5.4分の1を達成した。"
+      },
+      {
+        "title": "Properties of the discrete total variation distribution: the limit law, its cumulants, and the tail approximation",
+        "url": "http://arxiv.org/abs/2611.41614v1",
+        "abstract": "We study the null distribution of the discrete total variation (DTV) statistic $d=\\sum_i|X_{i+1}-X_i|$ of a multinomial histogram with $n$ ordered cells and $N$ observations, of its version $d_{\\mathbf r}$ centered at a null $\\mathbf r$ with all $r_i>0$, and of the cyclic statistic $d^c$. For fixed $n$ and $N\\to\\infty$, $d/\\sqrt N$ under the uniform null tends, up to scale, to the normal-theory sum $D$ of absolute successive differences studied by Kamat (1953); under a fixed general null the drift-corrected statistic has a folded, a linear Gaussian or a mixed limit, covered by one theorem. We evaluate Kamat's remaining constant in closed form, so the cumulants of the uniform limit through order four are elementary, and show that the cumulant of order $m$ of $D$ is affine in $n$ for $n\\ge m$. The skewness and excess kurtosis of the limit law behave like $1.5218/\\sqrt n$ and $2.8677/n$, the factors $0.8370$ and $0.5783$ of the moment-matched gamma values. Under a general positive null the limit of $d_{\\mathbf r}/\\sqrt N$ is a moving average corrected by one common Gaussian factor; its third cumulant is in closed form, and for a fixed smooth positive profile $f$ its skewness behaves like $1.5218\\,I_{3/2}/\\sqrt n$ with $I_{3/2}\\ge1$, so the uniform profile minimises the leading skewness (not uniformly in $f$). For $n=3$ the limit law is a bivariate normal rectangle probability. The uniform limit has a Gaussian extreme tail, so a gamma tail must eventually overshoot. Exact tables indicate an $O(1/N)$ approach of the skewness and kurtosis, proved for $n=2$. A gamma-based Cornish--Fisher quantile with the limiting cumulants has a median error of $0.26$--$0.32$ lattice steps; for $n\\ge5$ the normal Cornish--Fisher quantile is the better critical value at $α\\ge10^{-3}$ and the gamma-based one at $α\\le10^{-4}$. We give the range where the exact law should be used.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "離散全変動分布の性質：極限法則、そのキュムラント、および裾の近似",
+        "summary_ja": "本論文は、多項ヒストグラムの離散全変動（DTV）統計量 \\(d=\\sum_i|X_{i+1}-X_i|\\)、その中心化版 \\(d_{\\mathbf r}\\)、巡回版 \\(d^c\\) の帰無分布を研究する。固定 \\(n\\)、\\(N\\to\\infty\\) で、一様帰無下の \\(d/\\sqrt N\\) はKamat（1953）の正規理論和 \\(D\\) にスケールを除き収束する。一般帰無下ではドリフト補正統計量が折り畳み型・線形ガウス型・混合型の極限を持ち、一定理で包括される。Kamatの残る定数を閉形式で評価し、\\(D\\) の \\(m\\) 次キュムラントが \\(n\\ge m\\) で \\(n\\) にアフィンであることを示す。極限分布の歪度・過剰尖度は \\(1.5218/\\sqrt n\\)、\\(2.8677/n\\) に従う。一般正帰無下の極限は共通ガウス因子で補正された移動平均で、歪度は \\(1.5"
+      },
+      {
+        "title": "Isotropic Failure Without Symmetry: Stochastic Fracture Topology Optimization Converges on and Rivals Bioinspired Architected Materials",
+        "url": "http://arxiv.org/abs/2611.41498v1",
+        "abstract": "Brittle materials fail through interactions between architecture, defects, and loading direction. We introduce CRAX, a JAX-based topology optimization framework differentiating through phase-field fracture simulations with spatially correlated strength and toughness disorder. For periodic materials, optimization over loading directions yields a cell without point symmetry with the lowest maximum directional variation across simulated stiffness, strength, work, and apparent toughness among tested cells. Printed specimens of this cell show no detectable directional dependence in strength or work across 12 orientations. Under uniaxial loading, another cell matches the best canonical lattices in simulated work and lies with them on the work-strength Pareto front; a local-volume constraint improves single-member-loss tolerance at similar work. CRAX discovers foam-like and nacre-like motifs without templates. On seven of eight structural benchmarks, selected CRAX designs absorb 1.31-4.10 times the work of stiffness-optimal counterparts, and the same solver recovers six material and disorder parameters within 5% from synthetic fracture histories.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "等方性破壊に对称性は不要：確率的破壊トポロジー最適化は生体模倣アーキテクチャ材料に収束し、それに匹敵する",
+        "summary_ja": "脆性材料の破壊は構造・欠陥・荷重方向の相互作用に依存する。本研究はCRAXを導入する。これは空間相関のある強度・靭性の disorder を伴う phase-field 破壊シミュレーションを微分可能化したJAXベースのトポロジー最適化フレームワークである。周期材料では荷重方向全体の最適化により、点対称性を持たず、剛性・強度・仕事・見かけ靭性の方向変動が最小のセルが得られた。印刷試験片は12方位で強度・仕事に方向依存性を示さなかった。別のセルは一軸荷重下で最良の標準ラティスと同等の仕事を示し、仕事-強度Pareto front上に位置した。局所体積制約は同程度の仕事で単一メンバー損失耐性を改善した。CRAXはテンプレートなしでfoam-like・nacre-likeモチーフを発見した。8構造ベンチマーク中7で、選択設計は剛性最適設計の1.31–4.10倍の仕事を吸収し、同一ソルバーは合成破"
+      },
+      {
+        "title": "Empirical rotation velocity distributions from Gaia DR3 across the Kraft break",
+        "url": "http://arxiv.org/abs/2611.41481v1",
+        "abstract": "We provide rotation velocity distributions for over two hundred thousand single main-sequence and subgiant stars from Gaia Data Release 3 (DR3), covering effective temperatures 6000-8000 K and surface gravities $\\log g = 3.5$-$4.5$. We measure how the Kraft break shifts with surface gravity. For over three million stars, Gaia DR3 gives the width of the spectral lines (vbroad), which depends on the rotation velocity projected along the line of sight, $v\\sin i$. We calibrate vbroad against $v\\sin i$ from high-resolution spectra. We then bin the stars by effective temperature and surface gravity, in cells of 100 K $\\times$ 0.1 dex, or 50 K $\\times$ 0.05 dex where there are many stars, and fit the rotation velocity distribution in each cell with a two-parameter Weibull function. We find that rotation rises steeply with temperature but also depends on surface gravity. Below about 6800 K, stars of a given temperature rotate slowest near $\\log g \\approx 4.0$ and faster toward both lower and higher surface gravity. The Kraft break begins at $T_{\\rm eff} = 6500 \\pm 31$ K. In the full sample, rotation is halfway between the slow and fast levels at $6935 \\pm 58$ K. The onset of the break depends on surface gravity and is hottest at $\\log g = 4.0$-$4.1$. The fitted distributions can be used as rotation priors for planning observations and for population studies.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "Gaia DR3によるクラフトブレイクをまたぐ経験的回転速度分布",
+        "summary_ja": "Gaia DR3の20万個以上の単一主系列星・準巨星（有効温度6000-8000K、log g=3.5-4.5）について回転速度分布を求めた。Gaia DR3のスペクトル線幅（vbroad）を高分散スペクトルの$v\\sin i$で較正し、温度・表面重力ごとに2パラメータWeibull関数で分布をフィットした。回転は温度上昇とともに急増するが表面重力にも依存し、約6800K以下ではlog g≈4.0付近で最も遅く、高低両側で速くなる。Kraft breakは$T_{\\rm eff}=6500\\pm31$Kで始まり、全サンプルでは$6935\\pm58$Kで回転が遅速の中間となる。breakの開始は表面重力に依存しlog g=4.0-4.1で最も高温となる。フィット分布は観測計画や母集団研究の回転事前分布として利用可能である。"
+      }
+    ],
+    "農学": [],
+    "工学": [
+      {
+        "title": "Performance of the first FBK DC-RSD1 production",
+        "url": "http://arxiv.org/abs/2611.41805v1",
+        "abstract": "The DC Resistive Silicon Detector (DC-RSD) is based on thin LGAD sensors with a resistive DC-coupled readout, providing internal gain and intrinsic charge sharing. This architecture enables excellent 4D tracking capabilities while maintaining reduced granularity. The first production of such innovative devices, DC-RSD1, comprises matrices of elementary cells with varying geometries and sizes, as well as different technological implementations of the electrode layout and resistive layer. This diversity allows for a systematic investigation of device performance, particularly in terms of charge sharing and effective gain as a function of fabrication parameters and design specifications. This contribution presents a summary of the results obtained from the FBK DC-RSD1 production, including spatial and temporal resolution, and response uniformity across different sensor designs. Measurements were carried out in three test beam campaigns at DESY and complemented by dedicated laboratory studies. The devices were also subjected to irradiation campaigns to begin assessing their radiation hardness.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "最初のFBK DC-RSD1製品の性能",
+        "summary_ja": "FBK初のDC-RSD1製造に関する報告。DC-RSDは薄型LGADセンサに抵抗性DC結合読み出しを組み合わせ、内部利得と本質的な電荷共有を実現する。これにより細分化を抑えつつ優れた4Dトラッキング性能を可能にする。DC-RSD1は異なる形状・サイズの単位セルマトリクスや電極配置・抵抗層の異なる技術実装を含み、製造パラメータや設計仕様に対する電荷共有・実効利得の系統的調査を可能とする。本稿は空間・時間分解能、応答均一性などの結果をまとめる。測定はDESYでの3回のテストビームと実験室研究で実施され、耐放射線性評価のため照射も行った。"
+      }
+    ],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Corrigendum to \"A multimodal anticancer strategy based on exosome-coated prussian blue nanocarriers for melanoma treatment\" [Eur. J. Pharm. Biopharm. 230 (2027) 115273].",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43113424/",
+        "abstract": "",
+        "source": "PubMed",
+        "doi": "10.1016/j.ejpb.2026.115302",
+        "keyword": "Exosomes",
+        "title_ja": "「エクソソーム被覆プルシアンブルーナノキャリアに基づくメラノーマ治療のためのマルチモーダル抗癌戦略」に対する訂正［Eur. J. Pharm. Biopharm. 230 (2027) 115273］",
+        "summary_ja": "本訂正論文は、メラノーマ治療を目的とした外泌体被覆プルシアンブルーナノキャリアに基づく多モード抗がん戦略に関する原著論文（Eur. J. Pharm. Biopharm. 230 (2027) 115273）の訂正記事です。原著では、外泌体でコーティングしたプルシアンブルーナノ粒子を用い、光熱療法・化学療法・免疫調節を組み合わせた多モード治療戦略によりメラノーマへの抗腫瘍効果を検討しています。訂正内容の詳細は本文に記載がなく、図表やデータ、著者情報等の修正に関する一般的な訂正であると考えられます。専門用語としては外泌体、プルシアンブルーナノキャリア、メラノーマ、多モード抗がん戦略などが用いられています。"
+      },
+      {
+        "title": "Exosomal Non‑Coding RNAs as Immuno‑Oncological Biomarkers and Precision Nanomedicine: A Continuum from Intercellular Communication to Clinical Translation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112988/",
+        "abstract": "Exosomal non-coding RNAs (ncRNAs) establish a dynamic molecular interface between tumor cells and the immune microenvironment, while at the same time serving as biomarkers of tumor-immune states, predictors of therapeutic response, and actionable targets for precision immunotherapy. This Review proposes a unified framework in which exosomal ncRNAs (microRNAs, long non-coding RNAs, and circular RNAs) are positioned not simply as passive molecular mediators or circulating biomarkers, but as active regulators and integral components of the tumor-immune ecosystem. We dissect how tumor-derived and immune-cell-derived exosomes transfer regulatory ncRNAs that reprogram recipient-cell signaling, drive metabolic adaptation, orchestrate immune evasion, and cause therapy resistance across multiple malignancies, with particular emphasis on lung, liver, breast, head and neck, pancreatic, and prostate cancers. We critically evaluate the emergent roles of exosomal ncRNAs in modifying and molding the immunosuppressive landscape and guiding the efficacy of immune checkpoint blockade. Furthermore, we scrutinize engineering strategies for ncRNA loading, surface functional integration for targeted delivery, and barrier penetration, highlighting how these natural nanocarriers can be converted into precision delivery vehicles for next-generation immuno-oncology. Despite their clinical promise, translational applications face unrelenting challenges, including exosome heterogeneity, scalable manufacturing, quality control, and safety, which we address alongside current clinical trial landscapes. By connecting fundamental RNA biology with materials engineering and multi-omics biomarker discovery, this integrated view creates a biomarker-to-therapy continuum that positions exosomal ncRNAs as indispensable transformative tools for patient stratification, treatment monitoring, and precision nanomedicine.",
+        "source": "PubMed",
+        "doi": "10.1016/j.semcancer.2026.102641",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム非コードRNAの免疫腫瘍学的バイオマーカーおよび精密ナノメディシンとしての可能性：細胞間コミュニケーションから臨床応用への連続的展開",
+        "summary_ja": "エクソソーム非コードRNA（ncRNA）は腫瘍細胞と免疫微小環境の動的界面を形成し、腫瘍免疫状態のバイオマーカー、治療応答予測因子、精密免疫療法の標的として機能する。本レビューは、エクソソームncRNA（miRNA、長鎖ncRNA、環状RNA）を受動的媒介物や循環バイオマーカーではなく、腫瘍免疫エコシステムの能動的制御因子と位置づける統合枠組みを提唱する。腫瘍由来・免疫細胞由来エクソソームが制御性ncRNAを転送し、受容細胞シグナル再 programming、代謝適応、免疫回避、治療抵抗性を駆動する機序を肺癌、肝癌、乳癌、頭頸部癌、膵癌、前立腺癌を中心に解析する。免疫抑制景観の形成と免疫チェックポイント阻害効果への関与、ncRNA搭載工学、標的送達のための表面機能統合、バリア透過性を精査し、天然ナノキャリアの精密送達ビヒクル化を論じる。エクソソーム不均一性、スケーラブル製造、品質管理、安全"
+      },
+      {
+        "title": "A dual-modal HCR-amplified biosensor for sensitive profiling of exosomal Aβ42/Aβ40 toward blood-based diagnosis of Alzheimer's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112715/",
+        "abstract": "Reliable blood-based biomarkers are urgently needed for the early diagnosis of Alzheimer's disease (AD), yet conventional cerebrospinal fluid analysis and positron emission tomography remain invasive, costly, and unsuitable for large-scale screening. Herein, we report a fluorescent/colorimetric dual-modal biosensor for the sensitive profiling of amyloid-β (Aβ) signatures on plasma neuron-derived exosomes (NDEVs). The sensing platform integrates aptamer-functionalized CuFe",
+        "source": "PubMed",
+        "doi": "10.1016/j.talanta.2026.130999",
+        "keyword": "Exosomes",
+        "title_ja": "血液ベースのアルツハイマー病診断に向けた、エクソソームAβ42/Aβ40の高感度プロファイリングのためのデュアルモーダルHCR増幅バイオセンサー",
+        "summary_ja": "血漿神経由来エクソソーム（NDEVs）上のアミロイドβ（Aβ）プロファイルを高感度に検出する蛍光/比色デュアルモーダルバイオセンサーを報告。アプタマー機能化CuFeを統合したHCR増幅系により、Aβ42/Aβ40を測定する。侵襲的で高コストな髄液検査やPETに代わる、アルツハイマー病（AD）の血液ベース早期診断バイオマーカーとしての応用を目指す。"
+      },
+      {
+        "title": "Topical hAMSC-Exosome Dressing Accelerates Recovery After Q-Switched 532-nm Laser for Freckles and Seborrheic Keratosis: A Single-Blind, Split-Face Pilot Study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111903/",
+        "abstract": "To evaluate the efficacy and safety of a human amniotic mesenchymal stem cell-derived exosome (hAMSC-Exo) liquid dressings in accelerating postoperative recovery following Q-switched 532-nm laser treatment.",
+        "source": "PubMed",
+        "doi": "10.1002/lsm.70234",
+        "keyword": "Exosomes",
+        "title_ja": "局所hAMSC-エクソソームドレッシングはそばかすおよび脂漏性角化症に対するQスイッチ532nmレーザー後の回復を促進する：単盲検、左右顔面分割パイロット研究",
+        "summary_ja": "Q-switched 532nmレーザーによるそばかす・脂漏性角化症治療後の回復促進における、ヒト羊膜間葉系幹細胞由来エクソソーム（hAMSC-Exo）液体ドレッシングの有効性と安全性を評価した単盲検スプリットフェイスパイロット研究。hAMSC-Exoドレッシングが術後回復を加速させるかを検討した。"
+      },
+      {
+        "title": "Corrigendum to \"Renshen decoction improves myocardial energy metabolism in heart failure by regulating exosomal miR-30e-5p\" [Phytomedicine 157 (2026) 158336/PHYMED_158336].",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110745/",
+        "abstract": "",
+        "source": "PubMed",
+        "doi": "10.1016/j.phymed.2026.158975",
+        "keyword": "Exosomes",
+        "title_ja": "「人参湯はエクソソームmiR-30e-5pを調節することにより心不全における心筋エネルギー代謝を改善する」に対する訂正[Phytomedicine 157 (2026) 158336/PHYMED_158336]。",
+        "summary_ja": "ご提示いただいた情報は「Corrigendum（訂正記事）」の書誌情報のみで、本文内容が含まれていないため、要約を作成することができません。訂正記事の本文（訂正箇所の内容）をご提供いただければ、400文字以内で要約いたします。"
+      },
+      {
+        "title": "Intrapericardial cavity transplantation of human umbilical cord mesenchymal stem cells improves recovery from myocardial infarction in mice and swine by promoting epicardial cell activation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110126/",
+        "abstract": "Human umbilical cord mesenchymal stem cells (MSCs) have shown potential in the treatment of myocardial infarction (MI). However, the delivery method for clinical application requires further exploration.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jare.2026.11.042",
+        "keyword": "Exosomes",
+        "title_ja": "心膜腔内へのヒト臍帯間葉系幹細胞移植は、心外膜細胞の活性化を促進することでマウスおよびブタの心筋梗塞からの回復を改善する。",
+        "summary_ja": "心筋梗塞（MI）治療におけるヒト臍帯間葉系幹細胞（MSC）の臨床応用には投与法の検討が必要。本研究は心膜腔内へのMSC移植がマウスおよびブタのMI回復を改善するか検証した。心膜腔内移植により心外膜細胞の活性化が促進され、MI後の回復が改善した。この投与法はMSC治療の有効な手段となる可能性がある。"
+      },
+      {
+        "title": "Potential Strategies for Enhancing Oral Bioavailability and Cell Permeability in PROTAC (PROteolysis TArgeting Chimera) Technology.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108359/",
+        "abstract": "PROTACs are a class of heterobifunctional molecules composed of a POI ligand and an E3 ligase ligand, which allows them to leverage the ubiquitin-proteasome system to target proteins that were previously deemed undruggable. They have a high degradation and antiproliferative efficacy even at small dosages, highlighting their potential as anticancer drugs. However, they have very low in vivo bioavailability, reducing their potential degradative efficiency significantly. This is due to their low membrane permeability, high molecular weight, and low solubility. It is necessary to address these drawbacks for use in the clinical field, and this can be achieved by a variety of methods. The most well-explored solution to the bioavailability problem in research is linker design and screening, but other chemical modifications, such as macrocycling, chameleon generation, and backbone modifications, can also improve PROTAC PK/PD properties. In this review, we aim to address various possible solutions for the improvement of PROTAC bioavailability. The integration of liposomes, exosomes, and nanoformulations in delivery has seen surging interest in chemotherapeutic drugs, a development that has also extended to PROTACs. Other alternatives, such as exploiting in-cell delivery mechanisms as seen in CLIPTACs and efflux transporter circumvention, and improvement of selectivity by POI ligand improvements seen in AbTACs and dual PROTACs, have also been successful in improving the bioavailability in specific tumors of interest. Such developments can prove to be instrumental in pushing the PROTAC concept towards application in cancer therapy. This paper offers a comprehensive review of existing technologies and possible solutions to solve the problems of oral bioavailability and cell permeability in PROTACs.",
+        "source": "PubMed",
+        "doi": "10.1002/ddr.70418",
+        "keyword": "Exosomes",
+        "title_ja": "PROTAC（プロテオリシス標的キメラ）技術における経口バイオアベイラビリティと細胞膜透過性を高めるための潜在的戦略",
+        "summary_ja": "PROTACはPOIリガンドとE3リガーゼリガンドからなるヘテロ二官能性分子で、ユビキチン-プロテアソーム系を利用し従来undruggableとされたタンパク質を標的化する。低用量でも高い分解・抗増殖効果を示すが、膜透過性の低さ、高分子量、低溶解性によりin vivoバイオアベイラビリティが著しく低い。解決策としてリンカー設計・スクリーニングが最も研究されているほか、マクロ環化、カメレオン生成、骨格修飾などの化学的修飾がPK/PD特性を改善する。さらにリポソーム、エキソソーム、ナノ製剤による送達、CLIPTACsのような細胞内送達機構の活用、effluxトランスポーター回避、AbTACsやdual PROTACによるPOIリガンド改善を通じた選択性向上も有効である。本レビューはPROTACの経口バイオアベイラビリティと細胞膜透過性に関する既存技術と解決策を包括的に論じる。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Hypoxic preconditioning enhances the cardioprotective efficacy of bone marrow mesenchymal stem cell exosomes against myocardial ischemia-reperfusion injury through a PI3K/AKT-dependent anti-apoptotic mechanism.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111666/",
+        "abstract": "Myocardial ischemia-reperfusion injury (MIRI) poses a significant therapeutic obstacle in modern cardiovascular medicine, with programmed death of cardiomyocytes serving as a core pathological driver. Extracellular vesicles released by bone marrow mesenchymal stem cells (BMSCs) have attracted considerable interest as cell-free therapeutic agents; nonetheless, approaches to bolster their biological effectiveness require further exploration.",
+        "source": "PubMed",
+        "doi": "10.1007/s11033-026-13249-w",
+        "keyword": "Exosomes",
+        "title_ja": "低酸素前処理はPI3K/AKT依存性の抗アポトーシス機構を通じて、骨髄間葉系幹細胞エクソソームの心筋虚血再灌流障害に対する心保護効果を増強する。",
+        "summary_ja": "低酸素前処置が骨髄間葉系幹細胞（BMSC）由来エクソソームの心筋虚血再灌流障害（MIRI）に対する心保護効果をPI3K/AKT依存性抗アポトーシス機構を介して増強することを示した研究。MIRIは心血管医学における重大な治療課題であり、心筋細胞のプログラム死が中心的病理要因である。BMSC放出細胞外小胞は無細胞治療薬として注目されているが、その生物学的有効性を高める手法の更なる探求が必要である。"
+      },
+      {
+        "title": "Exercise Remodels the Muscle-Adipose Axis: Dual-Layer Synergistic Regulation by Myokines and Skeletal Muscle Derived Exosomal miRNAs.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108592/",
+        "abstract": "Exercise is an effective strategy to combat obesity and related metabolic diseases, and its fat-reducing benefits are partly mediated by precise interorgan molecular crosstalk between skeletal muscle and adipose tissue. As the largest metabolic and endocrine organ, skeletal muscle orchestrates lipolysis, browning, adipogenesis, and inflammatory homeostasis in adipose tissue through the release of myokines and muscle-derived exosomal microRNAs (miRNAs). In this review, we systematically compare these two classes of signaling molecules in terms of their molecular nature, secretion mechanisms, circulatory stability, and target specificity. We then elucidate the regulatory actions of exercise-responsive key myokines (e.g., IL-6, irisin, FGF21, and myostatin) and representative muscle-derived exosomal miRNAs (e.g., miR-1, miR-133a, and miR-146a-5p) within the muscle-adipose axis, and propose a possible dual-layer synergistic model in which myokines and muscle-derived exosomal miRNAs may provide complementary regulatory signals over partially overlapping timescales, although direct evidence for the coordinated actions of these molecules in adipose tissue remains limited. Furthermore, we highlight the differential responses of these signals to endurance training, resistance training, and high-intensity interval training (HIIT). Finally, we discuss the translational potential of these molecules as candidate warning biomarkers for obesity and as precision therapeutic targets, thereby offering a systematic theoretical framework for understanding the molecular mechanisms of exercise-induced fat loss and for designing personalized exercise intervention strategies.",
+        "source": "PubMed",
+        "doi": "10.1096/fj.202604793R",
+        "keyword": "Exosomes",
+        "title_ja": "运动重塑肌肉-脂肪轴：肌因子与骨骼肌来源外泌体miRNA的双层协同调控",
+        "summary_ja": "本レビューは、運動による抗肥満・代謝改善効果における骨格筋と脂肪組織間の分子クロストークを、myokinesと骨格筋由来exosomal miRNAsの二層 synergy モデルで整理する。両シグナル分子の分子特性、分泌機構、循環安定性、標的特異性を比較し、運動応答性myokines（IL-6、irisin、FGF21、myostatin等）と代表的なexosomal miRNAs（miR-1、miR-133a、miR-146a-5p等）が脂肪組織のlipolysis、browning、adipogenesis、炎症恒常性を調節する機序を概説する。両者は部分的に重複する時間軸で補完的シグナルを担う可能性があるが、脂肪組織での協調作用の直接証拠は限られる。さらに持久性・レジスタンス・HIITへの応答差、肥満の警告バイオマーカーおよび精密治療標的としての応用可能性を論じ、運動誘発性脂肪減少の"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Electrochemical quantification of apurinic/apyrimidinic endonuclease 1 activity in tumor-derived small extracellular vesicles.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43109363/",
+        "abstract": "Small extracellular vesicles (sEVs) carry catalytically active enzymes that reflect the functional state of their parental cells. Direct measurement of enzyme activity in sEV lysates provides functional information that complements protein abundance measurements and may support cancer biomarker discovery. In this work, we used a simple electrochemical approach to quantify apurinic/apyrimidinic endonuclease 1 (APE1) activity in tumor-derived sEVs. The assay employs an AP-site-containing DNA hairpin immobilized on a gold electrode. APE1-mediated cleavage at the AP site exposes an initiator strand that triggers the hybridization chain reaction (HCR), and the resulting double-stranded DNA assemblies amplify the electrochemical signal through electrostatic binding of Ru(NH",
+        "source": "PubMed",
+        "doi": "10.1039/d6an01368f",
+        "keyword": "sEVs",
+        "title_ja": "腫瘍由来の小型細胞外小胞におけるアプリン/アピリミジンエンドヌクレアーゼ1活性の電気化学的定量",
+        "summary_ja": "腫瘍由来small extracellular vesicles（sEVs）は親細胞の機能状態を反映する酵素を内包する。本研究では、sEVライセート中のapurinic/apyrimidinic endonuclease 1（APE1）活性を簡便な電気化学的手法で定量した。金電極上にAP部位含有DNAヘアピンを固定し、APE1による切断で露出するイニシエーター鎖がhybridization chain reaction（HCR）を誘起、生成した二本鎖DNAがRu(NH3)6³⁺の静電結合を介し電気化学シグナルを増幅する。本手法はタンパク質量測定を補完する機能情報を提供し、がんバイオマーカー探索に貢献しうる。"
+      },
+      {
+        "title": "Endothelial small extracellular vesicle-derived lncDLX1 facilitates bone repair by recruiting RBMX to activate Wnt/β-catenin signaling.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43014472/",
+        "abstract": "Interface integration failure after implanting bone repair material is a core challenge in treating bone defects. This study aimed to investigate the molecular mechanism by which endothelial cell-derived small extracellular vesicles (EC-sEVs) deliver lncRNA DLX1 (lncDLX1) to regulate the osteogenic differentiation of BMSCs through both in vitro and in vivo experiments. The results showed that lncDLX1 expression was significantly downregulated in an inflammatory microenvironment and that overexpression of lncDLX1 promoted BMSC osteogenic differentiation while inhibiting inflammatory responses. Mechanistic studies revealed that lncDLX1 binds to RBMX, which then transcriptionally activates β-catenin expression and enhances its mRNA stability by binding to the CTNNB1 promoter region, thereby activating the Wnt/β-catenin pathway. Functional experiments confirmed that EC-sEVscould be effectively taken up by BMSCs and functionally deliver lncDLX1, and GW4869 treatment attenuated this regulatory effect, supporting the involvement of sEVs. In vivo experiments showed that hydroxyapatite materials loaded with lncDLX1-overexpressing BMSCs significantly promoted bone repair in a rat femoral defect model. In summary, this study reveals the central role of the EC-sEVs/lncDLX1/RBMX/Wnt/β-catenin signaling axis in bone repair, providing a new theoretical basis for the development of sEV-based lncRNA bone repair strategies.",
+        "source": "PubMed",
+        "doi": "10.1016/j.yexcr.2026.115229",
+        "keyword": "sEVs",
+        "title_ja": "内皮细胞小细胞外囊泡来源的lncDLX1通过招募RBMX激活Wnt/β-catenin信号通路促进骨修复。",
+        "summary_ja": "インプラント後の骨修復材料における界面統合不全は骨欠損治療の核心的課題である。本研究は血管内皮細胞由来small extracellular vesicles（EC-sEVs）がlncRNA DLX1（lncDLX1）をBMSCへ送達し、骨芽細胞分化を制御する分子機構をin vitro・in vivoで検討した。lncDLX1は炎症性微小環境で有意に低下し、過剰発現はBMSCの骨芽細胞分化を促進し炎症応答を抑制した。機序としてlncDLX1はRBMXに結合し、RBMXがCTNNB1プロモーター領域に結合してβ-cateninの転写活性化とmRNA安定性を高め、Wnt/β-catenin経路を活性化することが判明した。EC-sEVsはBMSCに取り込まれlncDLX1を機能的に送達し、GW4869処理でこの効果は減弱した。ラット大腿骨欠損モデルでlncDLX1過剰発現BMSCを担持したハイド"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（500文字以内）。\n\n1. **CAR123-mbIL15 NK細胞のR/R AML試験**：膜結合型IL-15を発現する同種CAR-NKが著明な体内増殖と安全性を示した。off-the-shelf療法としてNK細胞療法の実用化を後押しする知見で、固形腫瘍への応用が展望される。\n\n2. **エクソソームncRNAの免疫腫瘍学バイオマーカー化**：腫瘍免疫微小環境との動的界面を成す点に注目。治療応答予測や精密免疫療法の標的として臨床翻訳が期待される。\n\n3. **hAMSC-Exoレーザー後ドレッシング**：Qスイッチレーザー後の回復促進を単盲検スプリットフェイスで検証。美容皮膚科におけるエクソソーム実用化の具体例として意義深い。\n\n4. **心膜腔内MSC移植によるMI回復**：マウス・ブタで心外膜細胞活性化を介した改善を示し、投与経路最適化の重要性を示す。心筋再生療法の新戦略となる。\n\n5. **低酸素前処置BMSC-Exoの心保護**：PI3K/AKT依存性抗アポトーシス機構を介したMIRI保護増強。エクソソーム機能強化の設計指針を提示する。\n\n全体として、NK細胞療法の臨床展開とエクソソーム/MSC由来治療の工学的・臨床的成熟が際立つ一日でした。"
+}

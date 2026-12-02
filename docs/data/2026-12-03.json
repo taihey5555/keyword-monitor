@@ -1,0 +1,299 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Chronic kidney disease as a natural model of accelerated cognitive ageing: mechanisms and novel therapeutic directions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121302/",
+        "abstract": "Cognitiveg impairment is common in chronic kidney disease (CKD), affecting ~40% of patients and increasing sharply as kidney function declines. CKD accelerates many pathophysiological mechanisms shared with brain ageing, with implications for, rather than any equivalence to, the neurodegenerative diseases associated with dementia, notably Alzheimer's disease and Lewy body dementia. Furthermore, CKD introduces distinct injuries that further amplify these pathways. The convergent mechanisms include cerebral small vessel disease, chronic neuroinflammation, blood-brain barrier disruption, accumulation of neurotoxic uraemic solutes, gut-brain-kidney axis dysbiosis, and impaired glymphatic clearance; superimposed on these, haemodialysis imposes repeated episodes of acute cerebral haemodynamic stress. Recent evidence also highlights the kidney's failure to clear circulating aggregation-prone proteins, such as amyloid-β and α-synuclein. Because these processes develop earlier and progress more rapidly in CKD than in the general ageing population, they effectively create a 'time-compressed' version of age-related cognitive decline. In this review, we propose reconceptualizing CKD as a prevalent clinical model of accelerated cognitive decline. We examine converging evidence from epidemiology, neuroimaging, and molecular studies to support this hypothesis. Finally, we discuss how emerging therapies-ranging from targeted adsorbents and Klotho replacement to microbiome modulation and preventive immunology-are testable hypotheses in CKD, with possible relevance for dementia in the wider ageing population.",
+        "source": "PubMed",
+        "doi": "10.1093/ckj/sfag392",
+        "keyword": "Klotho",
+        "title_ja": "慢性腎臓病：認知老化加速の自然モデルとしての機序と新たな治療の方向性",
+        "summary_ja": "慢性腎臓病（CKD）では約40%の患者に認知機能障害がみられ、腎機能低下に伴い急増する。CKDは脳老化と共通する病態生理機構を加速させ、認知症関連神経変性疾患とは同等ではないものの関連を持つ。共通機構には脳小血管病、慢性神経炎症、血液脳関門破綻、神経毒性尿毒症溶質の蓄積、腸-脳-腎軸のディスバイオシス、グリンパティッククリアランス障害が含まれ、血液透析による急性脳血行動態ストレスが重層する。またCKDではアミロイドβやα-シヌクレインなど凝集傾向蛋白のクリアランス不全も指摘される。これらの過程は一般加齢より早期かつ急速に進行し、加齢性認知低下の「時間圧縮」モデルを形成する。本レビューはCKDを加速性認知低下の臨床モデルとして再概念化し、新規治療の検証可能性を論じる。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Heparan sulfate glycosaminoglycans mediate CXCL4 transport across the blood-brain barrier and its effects on neurogenesis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118264/",
+        "abstract": "CXCL4 (also known as PF4) is a chemokine with pleiotropic biological effects, such as driving inflammation and fibrosis and reversing the effects of aging. We have demonstrated that CXCL4 function is driven by binding to heparan sulfate glycosaminoglycan (GAG) side chains on proteoglycans of the cell surface glycocalyx rather than to known chemokine receptors. In this study, we investigated whether this interaction was the basis for CXCL4 uptake and function within the brain. Intravital imaging and radioactive tracer studies demonstrated that injected mouse CXCL4 entered the brain parenchyma of mice in a manner that was inhibited by heparin, which blocks the association of CXCL4 with GAGs. These results suggest that brain uptake requires the binding of mouse CXCL4 to GAG side chains on the endothelial glycocalyx of the blood-brain barrier. Furthermore, mouse CXCL4 promoted neural progenitor cell (NPC) differentiation in vitro, which was inhibited by heparin or by an oligomerization-impairing mutation that also reduced binding to GAGs. These findings suggest that the effects of mouse CXCL4 on NPC differentiation could be mediated by its ability to oligomerize and bind to GAGs. Together, our data may enable development of CXCL4-related therapeutics for inflammatory diseases and aging.",
+        "source": "PubMed",
+        "doi": "10.1126/scisignal.ady6615",
+        "keyword": "PF4",
+        "title_ja": "ヘパラン硫酸グリコサミノグリカンはCXCL4の血液脳関門通過と神経新生への影響を媒介する。",
+        "summary_ja": "CXCL4（PF4）は炎症・線維化誘導や老化逆転作用を持つケモカインで、その機能はケモカイン受容体ではなくヘパラン硫酸グリコサミノグリカン（GAG）側鎖への結合を介する。本研究ではこの結合が脳内へのCXCL4取り込みと機能の基盤か検討した。生体イメージングと放射性トレーサー実験により、注射したマウスCXCL4はヘパリン（GAG結合阻害）で抑制される形で脳実質へ移行し、血液脳関門内皮グリコカリックスのGAG側鎖への結合が脳取り込みに必要と示唆された。またCXCL4はin vitroで神経前駆細胞（NPC）分化を促進し、これはヘパリンやGAG結合を減弱させるオリゴマー化阻害変異で抑制された。CXCL4のNPC分化作用はオリゴマー化とGAG結合を介する可能性がある。これらの知見は炎症性疾患・老化に対するCXCL4関連治療薬開発に寄与しうる。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Immunological and hormonal profiles in women with antinuclear antibodies undergoing infertility treatment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121096/",
+        "abstract": "Immunological factors, including the presence of antinuclear antibodies (ANA), may play a significant role in the pathogenesis of infertility; however, their impact on the hormonal and immunological profiles of patients with mixed infertility remains insufficiently understood. To assess the relationship between the presence of ANA, immunological and hormonal parameters in patients with mixed infertility.",
+        "source": "PubMed",
+        "doi": "10.5603/gpl.113271",
+        "keyword": "NK cell therapy",
+        "title_ja": "不妊治療を受けている抗核抗体陽性女性の免疫学的およびホルモンプロファイル",
+        "summary_ja": "ANA陽性不妊患者の免疫・ホルモン動態を評価した研究。混合性不妊患者においてANAの存在と免疫学的・ホルモン指標の関連を検討したが、その影響は十分に解明されていない。免疫因子が不妊症の病態に関与する可能性が示唆される。"
+      },
+      {
+        "title": "Breaking the solid tumor barrier: mechanisms and translational limitations of current CAR-effector cells and cancer vaccine strategies.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43120920/",
+        "abstract": "Cancer resists conventional therapies due to genetic instability, antigen heterogeneity, and an immunosuppressive tumor microenvironment (TME). This review examines chimeric antigen receptor (CAR) T, natural killer (CAR-NK), and macrophage (CAR-M) therapies alongside peptide, neoantigen, and mRNA cancer vaccines, focusing on mechanisms and translational barriers. In solid tumors, CAR-T efficacy is limited by antigen escape, poor infiltration, allogeneic graft-versus-host disease risk, and cytokine release syndrome. CAR-NK cells offer MHC-independent recognition and a safer cytokine profile but face limited ",
+        "source": "PubMed",
+        "doi": "10.1080/1750743X.2026.2769258",
+        "keyword": "NK cell therapy",
+        "title_ja": "固形腫瘍の壁を打ち破る：現行のCARエフェクター細胞およびがんワクチン戦略の機序と臨床応用上の限界",
+        "summary_ja": "本論文は、遺伝的不安定性、抗原不均一性、免疫抑制性腫瘍微小環境（TME）により従来療法に抵抗する固形癌に対し、CAR-T、CAR-NK、CAR-M療法とペプチド・ネオアンチゲン・mRNA癌ワクチンの機序と翻訳的障壁を検討する。固形癌ではCAR-Tの有効性は抗原エスケープ、浸潤不良、同種移植片対宿主病リスク、サイトカイン放出症候群により制限される。CAR-NKはMHC非依存性認識とより安全なサイトカインプロファイルを提供するが限界がある。（約200字）"
+      },
+      {
+        "title": "Single-Cell RNA Sequencing Unveils Immune Response Mechanisms to β-Emitting Radionuclide-Drug Conjugates in Refractory Solid Tumor Models.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119474/",
+        "abstract": "Combination therapy with radionuclide-drug conjugates (RDCs) and immune checkpoint inhibitors holds significant promise in treating refractory solid tumors. However, the mechanisms driving immune responses to RDCs remain unclear. ",
+        "source": "PubMed",
+        "doi": "10.2967/jnumed.126.272303",
+        "keyword": "NK cell therapy",
+        "title_ja": "単一細胞RNAシーケンスが難治性固形腫瘍モデルにおけるβ線放出放射性核種薬物複合体への免疫応答機構を明らかにする",
+        "summary_ja": "本論文は、難治性固形腫瘍モデルにおいてβ線放出放射性核種-薬物複合体（RDC）と免疫チェックポイント阻害剤の併用療法が有望である一方、RDCに対する免疫応答機構が未解明である点に着目した。単一細胞RNAシーケンシング（scRNA-seq）を用いて、RDC投与後の腫瘍微小環境における免疫細胞動態を解析し、免疫応答を駆動する分子機構を明らかにした研究である。"
+      },
+      {
+        "title": "Metabolism as a Design Principle for Next-Generation CAR-Immune Cell Therapies in the Tumor Microenvironment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118945/",
+        "abstract": "CAR-immune cell therapies have revolutionized cancer immunotherapy, but their efficacy is limited by poor persistence, exhaustion, weak tumor infiltration, metabolic competition, and safety concerns in the tumor microenvironment. In this review, we discuss metabolic reprogramming as a strategy to enhance the function, durability, and safety of CAR-T, CAR-NK, and emerging CAR-macrophage therapies. It explores the impact of hypoxia, nutrient deprivation, lactate accumulation, adenosine signaling, tryptophan metabolism, oxidative stress, and stromal-myeloid suppression on CAR-cell fitness. We discuss key pathways including glycolysis, oxidative phosphorylation, fatty acid and amino acid metabolism, mitochondrial dynamics, and epigenetic-metabolic regulation in the context of exhaustion and memory formation. The review also compares the common and platform-specific metabolic vulnerabilities across CAR modalities and highlights engineering strategies such as GLUT1 overexpression, cytokine and IL-10 armoring, oxidative stress control, inosine supplementation, mitochondrial biogenesis modulation, CRISPR-based metabolic rewiring, and synthetic logic circuits. It provides a translational framework for the design of metabolically optimized next-generation CAR therapies with improved clinical outcomes.",
+        "source": "PubMed",
+        "doi": "10.1111/ejh.70384",
+        "keyword": "NK cell therapy",
+        "title_ja": "腫瘍微小環境における次世代CAR免疫細胞療法の設計原理としての代謝",
+        "summary_ja": "CAR免疫細胞療法はがん免疫療法に革新をもたらしたが、腫瘍微小環境における持続性低下、疲弊、浸潤不良、代謝競合、安全性の問題が有効性を制限している。本レビューでは、CAR-T、CAR-NK、CARマクロファージ療法の機能・持続性・安全性を高める戦略として代謝リプログラミングを論じる。低酸素、栄養枯渇、乳酸蓄積、アデノシンシグナル、トリプトファン代謝、酸化ストレス、間質・骨髄系抑制がCAR細胞の適性に与える影響を検討し、解糖系、酸化リン酸化、脂肪酸・アミノ酸代謝、ミトコンドリア動態、エピジェネティック代謝制御と疲弊・記憶形成の関連を議論する。CAR modality間の共通・固有の代謝脆弱性を比較し、GLUT1過剰発現、サイトカイン・IL-10アーミング、酸化ストレス制御、イノシン補充、ミトコンドリア生合成調節、CRISPRによる代謝再配線、合成ロジック回路などの工学戦略を提示する。代謝最適"
+      },
+      {
+        "title": "Bispecific antibodies and cellular therapies in small cell lung cancer: potential, challenges, and clinical reality.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116578/",
+        "abstract": "Small-cell lung cancer (SCLC) is an aggressive neuroendocrine malignancy characterized by early dissemination and frequent relapse. Delta-like ligand 3 (DLL3), which is widely expressed on SCLC cells but has limited surface expression in normal tissues, has emerged as a leading target for T-cell-redirecting therapies. We searched PubMed/MEDLINE and ClinicalTrials.gov for relevant literature available through September 2026, supplemented by regulatory sources and abstracts from major oncology meetings. Tarlatamab, a DLL3 × CD3 bispecific T-cell engager, has demonstrated durable responses and improved survival in previously treated extensive-stage SCLC, establishing DLL3-directed T-cell engagement as a standard second-line approach. Next-generation bispecific and multispecific engagers are being developed to improve pharmacokinetics, avidity, and T-cell activation, while DLL3-directed chimeric antigen receptor (CAR)-T therapies have shown preliminary clinical activity. Allogeneic CAR-T, CAR-engineered natural killer (CAR-NK), and non-DLL3-directed approaches remain at earlier stages of development. Major challenges include antigen heterogeneity and escape, an immunosuppressive tumor microenvironment, immune-mediated toxicity, and manufacturing constraints. This review summarizes the biological rationale, clinical evidence, safety, and translational challenges of these emerging therapies.",
+        "source": "PubMed",
+        "doi": "10.1080/14796694.2026.2770368",
+        "keyword": "NK cell therapy",
+        "title_ja": "小細胞肺がんにおける二特異性抗体と細胞療法：可能性、課題、そして臨床的現実",
+        "summary_ja": "小細胞肺がん（SCLC）は早期播種と再発を特徴とする侵攻性の神経内分泌悪性腫瘍である。正常組織での発現が限定的なDLL3が、T細胞誘導療法の主要標的として注目されている。DLL3×CD3二重特異性T細胞エンゲージャーであるTarlatamabは、治療歴のある進展型SCLCで持続的な奏効と生存改善を示し、DLL3指向性T細胞エンゲージメントを標準的な2次治療として確立した。次世代の二重・多重特異性エンゲージャーは薬物動態や親和性、T細胞活性化の改善を目指して開発中であり、DLL3指向性CAR-T療法も予備的な臨床活性を示している。同種CAR-T、CAR-NK、非DLL3指向性アプローチはより初期段階にある。課題として抗原不均一性とエスケープ、免疫抑制性腫瘍微小環境、免疫介在性毒性、製造上の制約が挙げられる。本レビューはこれらの新規療法の生物学的根拠、臨床エビデンス、安全性、トランスレーショナ"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+        "url": "http://arxiv.org/abs/2612.02454v1",
+        "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produce varying number of Gaussian primitives in hierarchically decoded cells. Consequently, the number of latents remains limited, and generation becomes tractable with a single flow transformer. Despite this simple design, we enable several generative applications with improved performance and a large speedup. On a corpus of more than 7,000 indoor scenes, GaussianDiT improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and yields better completions. Compared to the state-of-the-art GaussianGPT, sampling a scene takes roughly two seconds, which is 458x faster.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "GaussianDiT：空間潜在拡散による3Dガウシアンシーン生成",
+        "summary_ja": "GaussianDiTは、拡散モデルにより屋内3D Gaussianシーンを高速生成するフレームワークである。事前学習済み3DGS基盤モデルを活用し、コンパクトで構造化された全シーンGaussianエンコーダを学習。階層型適応デコーダを備えたGaussianVAEを構築し、階層的にデコードされたセル内で多様な数のGaussianプリミティブを生成可能とした。これにより潜在表現数が限定され、単一のflow transformerで生成が扱いやすくなる。7,000以上の屋内シーンで評価し、自己回帰ベースラインに対し幾何カバレッジを40.6%から64.1%へ改善、より良い補完を実現。最先端のGaussianGPTと比較し、約2秒でサンプリングでき458倍高速である。"
+      },
+      {
+        "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
+        "url": "http://arxiv.org/abs/2612.02317v1",
+        "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-dependent mechanical heterogeneity and detecting the response to a controlled membrane perturbation by quercetin. By extending Helfrich-based membrane fluctuation spectroscopy to the population scale, this technology provides a framework for fluctuation-based mechano-cytometry.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "赤血球集団のGPU並列フリッカー分光法",
+        "summary_ja": "赤血球の自発的な膜揺らぎ（フリッカー）はHelfrichの曲率弾性理論により膜力学の評価を可能にするが、従来の輪郭ベースのフリッカー分光法は単一細胞技術に留まっていた。本研究ではGPU並列フリッカー分光法を導入し、明視野録画内の全ての対象赤血球を同時解析する。深層学習による細胞選択、GPUバッチ処理によるサブピクセル輪郭追跡、動き補正を組み合わせ、個々の膜揺らぎの空間・時間・モーダル構造を保持する。追跡細胞数を1から7に増やしても追跡時間は11%増加するのみである。機器補正した閉じ込めHelfrichモデルにより、有効曲げ剛性、張力、細胞骨格閉じ込めの細胞分解推定と空間分解膜動態記述子を得る。このマルチスケール表現は従来のビデオ顕微鏡を細胞集団の力学マップへ変換する。6健常ドナー由来4,729赤血球で実証し、ドナー依存の力学的不均一性を解明し、ケルセチンによる膜摂動応答を検出した。本技術は"
+      },
+      {
+        "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+        "url": "http://arxiv.org/abs/2612.02302v1",
+        "abstract": "The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support levels and pivot-anchored channels. Testing each script would test its author. We instead extract the small number of falsifiable premises the scripts share and test each one, at its conventional parameters, with one frozen rule and no parameter search. We add eight textbook oscillator claims, the volatility-squeeze premise, five pivot-anchored channel claims at a published script's defaults, a 232-cell grid of single-condition daily rules, and a hidden-Markov-model (HMM) regime trading system. Every test was pre-registered, run through one open-source engine with a fixed battery of nine gates, judged on a session-weighted portfolio mean, and compared with simply being long. Nothing is supported. One premise, a rising regression channel bought at its lower band, passed all nine discovery gates and then lost 22 bps per session in validation. In validation every drawn-construct premise did worse than being long, the 0.618 Fibonacci decile was beaten by both of its neighbours in both windows, the squeeze preceded moves half the size of an ordinary session, and channel breakouts reverted on both sides at once. All four discovery passers in the rule grid were one feature in both directions, an artifact of a window in which being invested paid. We report every rule, and we explain why several holdouts were deliberately left unread.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "事前登録の下で人気のテクニカル分析スクリプトの前提を検証する",
+        "summary_ja": "本論文は、小売チャート平台上で人気のテクニカル分析スクリプト（フィボナッチ・リトレースメント、回帰チャネル、移動平均リボン等の描画的構築物）が共有する反証可能な前提を抽出し、慣用パラメータ・固定ルール・パラメータ探索なしで検証した。加えて8つのオシレーター主張、ボラティリティ・スクイーズ前提、ピボット固定チャネル主張、232セルの単一条件デイリールール格子、隠れマルコフモデル（HMM）レジーム取引システムを検証。全テストは事前登録され、9つのゲートを持つ単一のオープンソースエンジンで実行、セッション加重ポートフォリオ平均で判定し、単純ロングと比較された。結果、支持されるものはなかった。上昇回帰チャネルの下限買いは発見ゲートを全通過したが検証で1セッション22bpsの損失。検証では全描画的構築物前提がロングに劣り、0.618フィボナッチ分位は両隣に敗北、スクイーズは通常セッションの半分の値動"
+      },
+      {
+        "title": "Face-Constraint Independence, a Hall Criterion, and the Combinatorial Immersion C_{g-1} -> C_g for Hyperelliptic Surfaces of Arbitrary Genus",
+        "url": "http://arxiv.org/abs/2612.02288v1",
+        "abstract": "We extend the Delaunay realizability theory of hyperelliptic Riemann surfaces, developed in genus two in the author's thesis and in companion papers, to every genus g >= 2. The Weierstrass points of a hyperelliptic surface of genus g give a Delaunay decomposition of the quotient sphere, which has 2g+2 cone points of angle pi; it is dual to a planar graph G, and its realizability is governed by Springborn's circle-pattern system. We prove: (i) the face inequalities of this system follow from the vertex equations and positivity, by one Euler-characteristic argument valid in every genus and at every level of degeneracy; (ii) hence G is realizable if and only if its dual triangulation has a strictly positive fractional perfect matching, which by Berge's theorem on regularizable graphs is a strict Hall condition, with a bipartite exception exactly at the degenerate levels where all vertex degrees are even; (iii) a realization theorem identifying the solutions with the Delaunay decompositions of hyperelliptic surfaces with respect to their Weierstrass points, and a homeomorphism between the solution polytope and the realization space; (iv) a combinatorial immersion C_{g-1} -> C_g by chord insertion, with an exact criterion, through a demand-weighted Hall theorem, for which chords lift a realizable solution; and (v) a parity criterion for one-step vertex expansions: the graphs with no realizable expansion are exactly the realizable 4-regular ones, which generalizes the exceptional graph CE(160) of the thesis. A computation of the resulting cell decomposition of the hyperelliptic locus in genus 2 and 3 recovers the orbifold Euler characteristics -1/240 and -1/672 and the rational cohomology. The genus-2 and genus-3 instances of the counting lemma and of the Hall criterion are verified in Lean 4.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "面制約の独立性、ホールの判定法、および任意種数の超楕円曲面に対する組み合わせ的埋め込み C_{g-1} → C_g",
+        "summary_ja": "本論文は、種数2で展開された超楕円Riemann面のDelaunay実現可能性理論を任意の種数g≥2へ拡張する。種数gの超楕円面のWeierstrass点は、角度πの2g+2個の錐点を持つ商球面のDelaunay分解を与え、平面グラフGに双対で、その実現可能性はSpringbornの円パターン系で支配される。主結果は：(i) 面不等式が頂点方程式と正値性から従うこと（全種数・全退化レベルで有効なEuler標数論法）；(ii) Gが実現可能であるための必要十分条件は双対三角分割が狭義正の分数完全マッチングを持ち、Bergeの定理により狭義Hall条件となること（全頂点次数が偶数の退化レベルに二部例外）；(iii) 解とWeierstrass点に関するDelaunay分解の同一視、解ポリトープと実現空間の同相；(iv) 弦挿入による組合せ的浸漬C_{g-1}→C_gと、需要重み付きHall定理"
+      },
+      {
+        "title": "Sampling the melting point with nested sampling: insights into the transition and finite-size effects",
+        "url": "http://arxiv.org/abs/2612.02244v1",
+        "abstract": "We investigate the effect of system size and the $h_\\mathrm{min}$ cell shape restriction parameter on the thermodynamic property predictions calculated from nested sampling. By systematically studying the effects using a range of Embedded Atom Method (EAM) potentials, we provide an assessment of the specific impact to the accuracy of nested sampling compared to large-scale Molecular Dynamics (MD) simulations. The analysis acts as guidance for parameter choices in nested sampling, particularly for studies sampling the isothermal-isobaric ($NPT$) ensemble.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ネステッドサンプリングによる融点のサンプリング：相転移と有限サイズ効果への洞察",
+        "summary_ja": "本論文は、nested samplingから算出される熱力学的性質予測に対する、系サイズとセル形状制限パラメータ\\(h_\\mathrm{min}\\)の影響を調査している。複数のEAMポテンシャルを用いて系統的に検討し、大規模MDシミュレーションと比較した際のnested samplingの精度への具体的影響を評価した。この分析は、特に等温等圧（\\(NPT\\)）アンサンブルをサンプリングする研究におけるnested samplingのパラメータ選択の指針となる。"
+      },
+      {
+        "title": "Enhancing Transferability of Targeted Adversarial Attacks for Object Detection",
+        "url": "http://arxiv.org/abs/2612.02212v1",
+        "abstract": "Safety-critical object detection systems based on deep neural networks can be compromised by adversarial examples, which are inputs altered by small, bounded perturbations. Beyond affecting a single model, these perturbations can also transfer from a source model to deceive unknown detectors. In this work, we focus on targeted misclassification, which allows attackers to introduce specific malicious behaviours into the system. To generate transferable attacks, current methods rely on surrogate ensembling or loss engineering, and still transfer poorly across architectures, e.g., from CNN-based to Transformer-based detectors. In image classification, input transformations used as data augmentations improve the transferability of adversarial examples, but they have rarely been used for targeted attacks on detectors. To bridge these domains, we propose GSOD (Grid Shuffling for Object Detection), a targeted misclassification attack that adapts block-shuffling input transformations from classification to object detection. GSOD randomly shuffles the cells of a fixed uniform grid, with a new permutation for each view, and slices the bounding-box targets along the grid lines so that they move with their cells. Each view breaks the global scene layout while keeping valid, axis-aligned localization targets. This is meant to push the perturbation toward local object features rather than scene context. On PASCAL VOC, GSOD transfers the target class to more unseen detectors than prior targeted attacks. On both PASCAL VOC and MS COCO, it also causes the largest drop in detection performance (mAP and mAR) among the targeted attacks and input transformations we evaluate. Additionally, we provide insights into adapting classification-based transformations and composing ensembles for black-box attacks. Code is available at https://github.com/CEA-LIST/GSOD.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "物体检测中定向对抗攻击的可迁移性增强",
+        "summary_ja": "深層ニューラルネットワークを用いた物体検出システムは、微小な摂動を加えた敵対的サンプルにより危険にさらされる。こうした摂動は単一モデルにとどまらず、未知の検出器にも転移し欺く可能性がある。本研究は、攻撃者が特定の悪意ある挙動を注入できる標的型誤分類に着目する。従来の転移攻撃生成手法は代理モデルのアンサンブルや損失設計に依存し、CNNからTransformerベースの検出器への転移が不十分であった。画像分類ではデータ拡張としての入力変換が転移性を向上させるが、検出器への標的型攻撃ではほとんど用いられていない。そこでGSOD（Grid Shuffling for Object Detection）を提案する。これは分類のブロックシャッフル入力変換を物体検出に適応させた標的型誤分類攻撃である。GSODは固定均一グリッドのセルをビューごとにランダムに並べ替え、バウンディングボックス目標をグリッド線"
+      },
+      {
+        "title": "Structure-dependent squeezing and readout performance of Josephson array parametric amplifiers: Kerr-free SNAIL cells outperform fluxonium and Blochnium",
+        "url": "http://arxiv.org/abs/2612.02174v1",
+        "abstract": "Josephson parametric amplifiers provide quantum-limited amplification for superconducting-qubit readout and generate squeezed microwave vacuum states. However, the impact of the nonlinear element's internal structure on amplifier performance has not been systematically compared under identical conditions. Here, we investigate SNAIL, fluxonium, and Blochnium configurations as three regimes of a common superconducting loop comprising a small junction in parallel with a chain of N larger junctions, characterized by beta_L = alpha*N. We implement M = 20 identical cells in a 7 GHz array amplifier and derive the three-wave-mixing and Kerr coefficients from the exact cell potential. Kerr cancellation is possible only for beta_L < 1, satisfied by SNAIL (beta_L = 0.45), but not by fluxonium or Blochnium. Harmonic-balance and master-equation simulations evaluate gain, bandwidth, pump power, Stark shift, compression point, noise, squeezing, and readout performance. All architectures achieve 20 dB gain over 9.60 MHz bandwidth with 0.499 added noise quanta. However, maximum squeezing reaches -22.2 dB for SNAIL, compared with -17.6 and -18.0 dB for fluxonium and Blochnium. SNAIL also achieves a -116.9 dBm 1 dB compression point, approximately 6.5 dB higher than the alternatives. Blochnium requires 18 dB more pump power and exhibits a -238 MHz frequency shift. For short arrays (M <= 5), residual Kerr nonlinearity degrades fluxonium and Blochnium squeezing by 11-18 dB. Chain self-resonances further restrict superinductance-based implementations to single-cell configurations, where photon blockade limits quantum gain to approximately 1 dB. Finally, only SNAIL combines a readout assignment error of 2e-3 after 200 ns with capacity for approximately 76 frequency-multiplexed tones. These results establish SNAIL as a promising architecture for robust, squeezing-enhanced superconducting-qubit readout.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ジョセフソンアレイパラメトリック増幅器の構造依存的なスクイーズと読み出し性能：カー効果フリーのSNAILセルはフラクソニウムおよびブロクニウムを上回る",
+        "summary_ja": "ジョセフソンパラメトリック増幅器は量子限界増幅を提供するが、非線形素子の内部構造が性能に与える影響は同一条件下で体系的に比較されていない。本研究では、小接合とN個の大接合鎖を並列に持つ共通超伝導ループの3領域としてSNAIL、fluxonium、Blochniumを検討し、β_L=α*Nで特徴づけた。7 GHzアンプにM=20セルを実装し、厳密なセルポテンシャルから3波混合とKerr係数を導出した。Kerr相殺はβ_L<1でのみ可能で、SNAIL（β_L=0.45）のみが満たす。調和バランス法とマスター方程式シミュレーションで利得、帯域、ポンプ電力、Starkシフト、圧縮点、雑音、スクイージング、読み出し性能を評価した。全構造が9.60 MHz帯域で20 dB利得、付加雑音0.499量子を達成するが、最大スクイージングはSNAILが-22.2 dB、fluxoniumとBlochniumは"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": [
+      {
+        "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+        "url": "http://arxiv.org/abs/2612.02319v1",
+        "abstract": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "現物暗号資産ETFのオプションフローは週末を予測しない：事前指定された帰無仮説、逆張りの先行性、そして凍結されたフォワードテスト",
+        "summary_ja": "本論文は、現物BTC/ETH ETFのオプション・フローが週末の暗号資産価格を予測するかを検証した。商業プロバイダが記録したIBIT等6銘柄の注目プリントを用い、2025年7月〜2026年9月の60週末に対し12の金曜シグナル×7標的を事前指定で検証したが、84セルの最小p値0.011はBonferroni基準0.0006に届かず、48時間方向的中率は50%で、帰無仮説を棄却できなかった。検出力は順位相関約0.43超のみで、大きな効果は否定できるが中程度は排除できない。事後に読んだ第2グリッドでは1〜20日プールのフローが概ね逆張りだが、大半はレジームで、20日コールシェアの予測相関はトレンド除去で-0.26から約-0.11へ縮小した。唯一、20日バスケット強気シェアと2週間ETHリターン（Spearman -0.42、除去後-0.41）が両半期で頑健だが、グリッド基準は満たさず（調整後p"
+      }
+    ]
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Engineering Exosomes and Small Extracellular Vesicles for Cancer Drug Delivery: Linking Cargo Loading and Targeting to Biodistribution, Product Quality, and Manufacturability.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118418/",
+        "abstract": "To evaluate engineered exosomes and small extracellular vesicles (EVs) for cancer drug delivery through a pharmaceutical-development framework linking engineering gains to product quality and clinical-development requirements.",
+        "source": "PubMed",
+        "doi": "10.1080/03639045.2026.2773667",
+        "keyword": "Exosomes",
+        "title_ja": "がん薬物送達のためのエクソソームおよび小型細胞外小胞の工学：カーゴ搭載と標的化を生体内分布、製品品質、製造可能性に結びつける",
+        "summary_ja": "本論文は、がん薬物送達のための工学改変エクソソームおよびsmall extracellular vesicles（EVs）を、製薬開発の枠組みで評価したものである。工学的改良（カーゴ搭載や標的化）を、biodistribution、製品品質、製造可能性といった臨床開発要件と関連付けて検討している。"
+      },
+      {
+        "title": "Targeted liposomal doxorubicin for precision breast cancer therapy: from multifunctional nanocarriers to translational prospects.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43117953/",
+        "abstract": "Breast cancer is the most commonly diagnosed cancer among women worldwide. DOX remains a cornerstone of breast cancer chemotherapy, but its clinical use is limited by toxicity and resistance.Targeted liposomal formulations offer opportunities to improve tumor-cell interaction and drug biodistribution while potentially reducing off-target effects.",
+        "source": "PubMed",
+        "doi": "10.1080/17425247.2026.2771612",
+        "keyword": "Exosomes",
+        "title_ja": "靶向脂质体多柔比星用于精准乳腺癌治疗：从多功能纳米载体到转化前景",
+        "summary_ja": "乳がんは女性で最も多く診断されるがんで、DOXは化学療法の中心的薬剤だが毒性と耐性が臨床使用を制限している。標的化リポソーム製剤は腫瘍細胞との相互作用や薬物の生体内分布を改善し、オフターゲット効果を低減する可能性を持つ。本論文は、多機能ナノキャリアから臨床応用への展望まで、精密乳がん治療のための標的化リポソームDOXについて論じている。"
+      },
+      {
+        "title": "Contemporary Diagnostics for Predicting and Monitoring Kidney Allograft Rejection-A Targeted Literature Review.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43117843/",
+        "abstract": "Chronic kidney disease affects an estimated 37 million people in the United States (U.S.), with kidney transplantation the preferred treatment for advanced disease. Accurate diagnostic tools are urgently needed to predict and monitor outcomes throughout the transplant continuum, thereby supporting personalized care. This targeted literature review evaluated the clinical performance and real-world application of diagnostic tools in kidney transplantation in the U.S.",
+        "source": "PubMed",
+        "doi": "10.1111/ctr.70785",
+        "keyword": "Exosomes",
+        "title_ja": "腎同種移植片拒絶反応の予測とモニタリングのための現代の診断法－標的化文献レビュー",
+        "summary_ja": "本レビューは、米国における腎移植の診断ツールの臨床性能と実用性を評価した。慢性腎臓病は米国で約3700万人が罹患し、進行例では腎移植が優先治療となる。移植の全経過で転帰を予測・モニタリングし個別化医療を支える正確な診断ツールが急務である。"
+      },
+      {
+        "title": "MiR-1a-3p Regulation of VE-Cadherin Expression Disrupts Blood-Brain Barrier Integrity and Contributes to Anesthesia and Surgery-Induced Cognitive Decline.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43117023/",
+        "abstract": "We defined the role of serum exosomal miR-1a-3p in surgery-induced BBB disruption and cognitive impairment across ages, and assessed whether its inhibition via engineered exosomal antagomirs preserves BBB integrity and cognitive function, particularly in aged mice.",
+        "source": "PubMed",
+        "doi": "10.1002/cns.71311",
+        "keyword": "Exosomes",
+        "title_ja": "MiR-1a-3pによるVE-カドヘリン発現の制御は血液脳関門の完全性を破綻させ、麻酔および手術誘発性の認知機能低下に寄与する。",
+        "summary_ja": "本論文は、血清エクソソーム由来miR-1a-3pが手術誘発性の血液脳関門（BBB）破綻と認知機能障害において果たす役割を年齢横断的に検討し、工学的エクソソームantagomirによる阻害がBBB完全性と認知機能を保持するかを、特に老齢マウスで評価したものである。miR-1a-3pがVE-cadherin発現を制御しBBB破綻を引き起こすことで、麻酔・手術後の認知機能低下に寄与することを示した研究である。"
+      },
+      {
+        "title": "The Role of CRNDE in Gastrointestinal Cancers: From Mechanisms to Targeted Therapeutics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115001/",
+        "abstract": "Gastrointestinal (GI) cancers remain a major cause of cancer-related morbidity and mortality worldwide. Despite advances in surgery, systemic therapy, targeted treatment, and biomarker-driven management, late diagnosis, metastasis, recurrence, and treatment resistance continue to limit clinical outcomes. Colorectal neoplasia differentially expressed (CRNDE), a long non-coding RNA initially identified in colorectal neoplasia, has increasingly been implicated in the biology of several GI malignancies. However, available evidence remains scattered across individual tumor types, and a GI cancer-focused synthesis is needed to clarify its shared and context-specific roles. This narrative review was based on a targeted literature search of PubMed/MEDLINE, Web of Science, and Scopus from database inception to September 2025, supplemented by manual searches during manuscript revision to identify relevant recent publications. Search terms combined CRNDE-related keywords with terms for major GI cancers, including colorectal cancer, gastric cancer, pancreatic cancer, hepatocellular carcinoma, and liver cancer, together with biomarker-, prognosis-, metastasis-, chemoresistance-, and exosome-related terms. After duplicate removal and screening of titles, abstracts, and full texts, 92 peer-reviewed studies were included. Eligible studies reported CRNDE expression, biological function, molecular mechanisms, or clinical associations in GI malignancies. Across GI cancers, CRNDE was most consistently reported as an oncogenic regulator associated with tumor proliferation, invasion, metastasis, apoptosis resistance, metabolic adaptation, angiogenesis, immune modulation, and therapy resistance. Mechanistically, CRNDE frequently acted through competing endogenous RNA networks and converged on key cancer-related pathways, including Wnt/β-catenin, PI3K/AKT, MAPK, NF-κB, autophagy-related signaling, and epigenetic regulatory axes. In colorectal cancer, circulating and exosomal CRNDE showed particular promise as a non-invasive diagnostic and prognostic biomarker. In hepatocellular carcinoma, CRNDE was linked to a broader mechanistic spectrum involving immune niche remodeling, angiogenesis, sorafenib resistance, and radiotherapy resistance. Evidence in gastric and pancreatic cancers further supported roles in chemotherapy response, tumor-microenvironment interactions, proliferation, and angiogenesis, although some findings remain context-dependent. CRNDE represents a biologically relevant and clinically promising lncRNA in GI cancers. Its recurrent involvement in oncogenic signaling, liquid-biopsy detectability, and treatment resistance supports its potential value as a diagnostic, prognostic, and therapeutic target. Nevertheless, clinical translation remains premature. Future studies should prioritize prospective multicenter validation, isoform-aware assay design, standardized liquid-biopsy workflows, and functional studies that distinguish tumor-specific from shared CRNDE-driven mechanisms.",
+        "source": "PubMed",
+        "doi": "10.1002/jbt.71170",
+        "keyword": "Exosomes",
+        "title_ja": "CRNDEの消化器がんにおける役割：メカニズムから標的治療まで",
+        "summary_ja": "CRNDEは大腸腫瘍で同定された長鎖非コードRNAで、消化器癌において腫瘍増殖、浸潤、転移、アポトーシス抵抗性、代謝適応、血管新生、免疫調節、治療抵抗性に関与する癌遺伝子制御因子として報告されている。機構的にはceRNAネットワークを介し、Wnt/β-catenin、PI3K/AKT、MAPK、NF-κB、オートファジー関連シグナル、エピジェネティック制御軸に収束する。大腸癌では血中・エクソソームCRNDEが非侵襲的診断・予後バイオマーカーとして有望であり、肝細胞癌では免疫ニッチ再構築、血管新生、ソラフェニブ抵抗性、放射線抵抗性との関連が示される。胃癌・膵癌では化学療法応答、腫瘍微小環境相互作用、増殖、血管新生への関与が支持されるが、一部は文脈依存性である。CRNDEは診断・予後・治療標的として有望だが、臨床応用には前向き多施設検証、アイソフォーム対応アッセイ、標準化されたリキッドバイオプ"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "From Virus-Host Interactions to Precision Prevention of Hepatitis B Mother-to-Child Transmission: Maternal, Neonatal, and Healthcare Determinants of Infection Risk.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43114764/",
+        "abstract": "Chronic hepatitis B virus (HBV) infection is currently known as a major global public health issue, with mother-to-child transmission (MTCT) representing a key driver of endemicity. Although birth-dose vaccination and hepatitis B immune globulin has been shown to significantly decrease transmission, immunoprophylaxis failure occurs in 10%-20% of infants born to highly viraemic, hepatitis B e-antigen (HBeAg)-positive mothers. The present review discusses current evidence on virus-host interactions that determine MTCT risk across maternal, placental, and neonatal compartments. In pregnancy, maternal immunomodulation, HBeAg-mediated tolerance, viral quasispecies mutations, and T-cell exhaustion promote high-level viraemia. Placental transmission involves non-canonical entry, FcRn-mediated transcytosis, infected PBMC trafficking, trophoblast apoptosis, and exosomal immune modulation. The neonatal immune system is inherently tolerogenic, characterised by limited innate responses, central tolerance induced by HBeAg, a predominance of regulatory T cells (Tregs), and T-cell exhaustion, which increases the likelihood of developing a chronic infection. Emerging biomarkers, such as hepatitis B core-related antigen (HBcrAg), circulating pregenomic RNA (pgRNA), and quantitative hepatitis B surface antigen (HBsAg), improve risk stratification beyond HBeAg and HBV DNA. Precision prevention integrates these biomarkers with timed tenofovir prophylaxis and neonatal passive-active immunoprophylaxis. Postpartum immune reconstitution requires careful monitoring for flares. In resource-limited settings, point-of-care diagnostics, cold-chain innovations, decentralised care, and integration with triple-elimination programs are essential. Future strategies include capsid assembly modulators, RNA interference, host-directed immunotherapies, and next-generation vaccines. A precision approach linking molecular virology with health-system strengthening is needed to eliminate paediatric HBV infection.",
+        "source": "PubMed",
+        "doi": "10.1002/rmv.70229",
+        "keyword": "Exosomes",
+        "title_ja": "ウイルスと宿主の相互作用からB型肝炎の母子感染の精密予防へ：感染リスクの母体・新生児・医療ケア要因",
+        "summary_ja": "慢性B型肝炎ウイルス（HBV）感染は世界的な公衆衛生課題であり、母子感染（MTCT）が流行の主要因である。出生時ワクチンとHBIGで伝播は減少するが、高ウイルス量のHBeAg陽性母体では10～20%で免疫予防が失敗する。本レビューは母体・胎盤・新生児各 compartment におけるMTCTリスクを規定するウイルス-宿主相互作用の知見を論じる。妊娠中の免疫調節、HBeAg媒介性寛容、quasispecies変異、T細胞疲弊が高ウイルス血症を促進する。胎盤伝播には非正準侵入、FcRn媒介transcytosis、感染PBMC移行、栄養膜apoptosis、exosomal免疫調節が関与する。新生児免疫はtolerogenicで、限定的自然免疫、HBeAg誘導中枢性寛容、Treg優位、T細胞疲弊により慢性化しやすい。HBcrAg、pgRNA、定量的HBsAgなどの新規バイオマーカーがHBeA"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Dynamic Post-Release Phosphoproteome Remodelling of Jurkat-Derived sEVs in Response to T Cell Receptor Stimulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121354/",
+        "abstract": "Extracellular vesicles (EVs) are increasingly recognized as active mediators of intercellular communication, yet whether isolated EVs can undergo biochemical changes in response to extracellular cues remains unclear. Here, we provide evidence that small extracellular vesicles (sEVs) derived from CD4",
+        "source": "PubMed",
+        "doi": "10.1002/jex2.70211",
+        "keyword": "sEVs",
+        "title_ja": "T細胞受容体刺激に応答したJurkat由来sEVの放出後ダイナミックなホスホプロテオームリモデリング",
+        "summary_ja": "T細胞受容体（TCR）刺激後のJurkat由来sEVsにおける動的なリン酸化プロテオーム再構築を検討した。細胞外小胞（EVs）は細胞間通信の媒介因子として注目されるが、単離EVが細胞外刺激に応じて生化学的変化を起こすかは不明であった。CD4陽性Jurkat細胞由来sEVsを用い、TCR刺激後にリン酸化プロテオームが動的に変化することを示した。すなわちsEVs自体が外部シグナルに応答してタンパク質リン酸化状態を再構築し得ることを示唆する。"
+      },
+      {
+        "title": "Breastmilk as a messenger of maternal mental health.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118902/",
+        "abstract": "Wei and colleagues show that maternal stress shapes offspring cognition through breastmilk-derived small extracellular vesicles (sEVs).",
+        "source": "PubMed",
+        "doi": "10.1016/j.cmet.2026.11.003",
+        "keyword": "sEVs",
+        "title_ja": "母乳は母の心の健康を伝えるメッセンジャー。",
+        "summary_ja": "Weiらは、母体のストレスが母乳由来のsmall extracellular vesicles（sEVs）を介して子孫の認知に影響を与えることを示した。母乳が母体の精神的健康のメッセンジャーとして機能する可能性を示唆する研究である。"
+      },
+      {
+        "title": "Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42945969/",
+        "abstract": "Postnatal depression (PND) is associated with offspring neurodevelopmental impairments, but the mechanisms remain unclear. Here, we identify an intergenerational pathway whereby maternal psychological state is encoded in breastmilk microRNAs (miRNAs) and transmitted to offspring via small extracellular vesicles (sEVs). Using cross-fostering models, we show that maternal depression disrupts newborn neuron maturation in the offspring hippocampal dentate gyrus (DG), causing cognitive deficits and depressive-like behaviors. Gastric administration of PND-derived breastmilk sEVs to healthy pups recapitulates these phenotypes. Mechanistically, PND-induced miRNAs are packaged into breastmilk sEVs and delivered to the offspring brain, where they suppress mGluR8 in supramammillary nucleus (SuM) neurons projecting to DG. This presynaptic mGluR8 deficiency drives a \"high-frequency, low-amplitude\" neuronal activation pattern. Inhibiting mammary sEV secretion or sequestering these miRNAs in offspring SuM neurons rescues the deficits. Our findings define a mechanism underlying PND-related offspring neurodevelopmental impairments and suggest a therapeutic target for interrupting the intergenerational transmission of maternal mental disorders.",
+        "source": "PubMed",
+        "doi": "10.1016/j.cmet.2026.09.023",
+        "keyword": "sEVs",
+        "title_ja": "産後うつ病に関連する母乳中の細胞外小胞は、子孫の神経発達に世代間影響を及ぼす。",
+        "summary_ja": "産後うつ（PND）は子の神経発達障害と関連するが機序は不明である。本研究は、母体の心理状態が母乳中のmicroRNA（miRNA）に反映され、small extracellular vesicles（sEVs）を介して子に伝達される世代間経路を同定した。cross-fosteringモデルで、母体うつが子の海馬歯状回（DG）における新生ニューロン成熟を障害し、認知障害とうつ様行動を引き起こすことを示した。PND由来母乳sEVsを健常仔に胃内投与すると同表現型が再現された。PND誘導miRNAは母乳sEVsに梱包され子の脳へ運ばれ、DGに投射するsupramammillary nucleus（SuM）ニューロンのmGluR8を抑制する。このシナプス前mGluR8欠乏が「高頻度・低振幅」の神経活性化パターンを駆動する。乳腺sEV分泌阻害やmiRNA隔離で障害は改善した。本知見はPND関連神経発"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックを選定します。\n\n1. **CKDと認知老化**：CKD患者の約40%に認知障害がみられ、脳小血管病・神経炎症・BBB障害が共通機構として加速する。腎機能と脳老化の連関解明は新規治療標的を提示する。\n\n2. **PF4のBBB輸送機構**：CXCL4(PF4)がヘパラン硫酸GAG結合を介して脳内へ取り込まれ神経新生に作用する知見は、老化逆転作用の治療応用に道を開く。\n\n3. **母乳sEVと産後うつ**：母体ストレスが母乳中miRNAを変化させ、sEVsを介して子の神経発達に世代間影響を与える。母乳が母体精神健康のメッセンジャーとなる画期的知見である。\n\n4. **CAR免疫細胞の代謝設計**：TMEでの疲弊・浸潤不良に対し、代謝を設計原理とする次世代CAR-T/NK/マクロファージ療法が有効性・安全性向上の鍵となる。\n\n5. **がんdrug delivery用EV工学**：エクソソーム/sEVsのカーゴ搭載・標的化をbiodistribution・品質・製造性と連結し製薬開発枠組みで評価。実用化への翻訳的指針を示す。\n\n以上、腎脳連関、PF4輸送、母乳sEV、CAR代謝、EV製造の5領域が特に注目される。"
+}

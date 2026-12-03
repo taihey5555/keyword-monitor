@@ -1,0 +1,138 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Skeletal muscle differentiation state governs the redox-dependent release of small extracellular vesicles.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126448/",
+        "abstract": "Redox signaling plays a key role in skeletal muscle (SkM) homeostasis and adaptation. Reactive oxygen species (ROS), particularly hydrogen peroxide (H",
+        "source": "PubMed",
+        "doi": "10.1016/j.freeradbiomed.2026.11.056",
+        "keyword": "Exosomes",
+        "matched_keywords": [
+          "Exosomes",
+          "sEVs"
+        ],
+        "title_ja": "骨格筋の分化状態が、酸化還元依存性の小細胞外小胞の放出を制御する。",
+        "summary_ja": "骨格筋の分化状態が、酸化還元依存性のsmall extracellular vesicles（sEV）放出を制御することが示された。骨格筋恒常性と適応においてredox signalingが重要であり、特に過酸化水素などのROSが関与する。本研究は、筋分化の程度がROS依存的なsEV放出機構を左右することを明らかにし、骨格筋の酸化還元環境と細胞外小胞を介した情報伝達の連関を示唆する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Colorectal Cancer Liver Metastasis: From Niche Formation to Precision Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126309/",
+        "abstract": "Colorectal cancer liver metastasis (CRLM) is the principal determinant of mortality in patients with colorectal cancer, as the liver receives the majority of the hematogenous metastasis through portal venous circulation. Metastatic colonization of the liver is not a passive event but an orchestrated, multistep process that begins long before tumor cells reach the liver: Primary tumor-derived exosomes, cytokines, and myeloid cells remodel the hepatic parenchyma into a permissive premetastatic niche that is characterized by vascular leakiness, immune suppression, and stromal activation. Once seeded, disseminated tumor cells co-opt Kupffer cells, hepatic stellate cells, cancer-associated fibroblasts, and liver sinusoidal endothelial cells to construct a self-sustaining metastatic niche that further tolerizes the local and systemic immune system, which partly explains the poor efficacy of immune checkpoint blockade in patients with liver metastases. Parallel advances in tumor genomics (RAS, BRAF, HER2, mismatch-repair status), liquid biopsy, and patient-derived organoid platforms have led to the translation of this mechanistic understanding into precision therapy, including KRAS G12C inhibitors, BRAF/MEK-directed regimens, HER2-targeted antibody‒drug conjugates, microsatellite instability-directed immunotherapy, and niche-directed strategies such as liver-directed radiotherapy, macrophage reprogramming, and gut microbiota modulation. This review synthesizes current knowledge of premetastatic and metastatic niche biology in CRLM and maps these mechanisms onto emerging precision oncology strategies, with the goal of highlighting unresolved questions that will shape the next generation of niche-informed therapeutics.",
+        "source": "PubMed",
+        "doi": "10.1016/j.canlet.2026.219017",
+        "keyword": "Exosomes",
+        "title_ja": "大腸がん肝転移：ニッチ形成から精密治療まで",
+        "summary_ja": "大腸癌肝転移（CRLM）は大腸癌患者の主要な死亡決定因子であり、門脈循環を介した血行性転移の大半が肝に到達する。肝での転移コロニー形成は受動的事象ではなく、腫瘍細胞到達以前から始まる多段階プロセスである。原発腫瘍由来エクソソーム、サイトカイン、骨髄系細胞が肝実質を血管漏出性・免疫抑制・間質活性化を特徴とする転移前ニッチへと改変する。播種後、播種腫瘍細胞はKupffer細胞、肝星細胞、癌関連線維芽細胞、肝類洞内皮細胞を動員し自己維持的転移ニッチを構築、局所・全身免疫を寛容化する。これは肝転移患者における免疫チェックポイント阻害の低有効性を一部説明する。腫瘍ゲノム（RAS、BRAF、HER2、MMR status）、リキッドバイオプシー、患者由来オルガノイドの進展により、KRAS G12C阻害薬、BRAF/MEK標的療法、HER2標的ADC、MSI指向免疫療法、肝指向放射線療法・マクロファージ"
+      },
+      {
+        "title": "Exosome-based drug delivery for breast cancer: therapeutic evidence, engineering challenges, and barriers to clinical translation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123387/",
+        "abstract": "Breast cancer, a leading cause of cancer-related mortality worldwide, necessitates the development of better therapeutic strategies for treating breast cancer. Exosomes have emerged as a promising next-generation drug delivery system due to their better biocompatibility, low immunogenicity, and ability to cross biological barriers. This manuscript explores the potential of exosomes as an advanced drug delivery platform against breast cancer.",
+        "source": "PubMed",
+        "doi": "10.1007/s11033-026-13255-y",
+        "keyword": "Exosomes",
+        "title_ja": "乳がんに対するエクソソームベースの薬物送達：治療的エビデンス、工学的課題、および臨床応用への障壁",
+        "summary_ja": "乳がん治療の新戦略として、生体適合性・低免疫原性・生体バリア透過能に優れるexosomeをDrug Delivery System（DDS）として活用する可能性を論じた論文。乳がんに対するexosomeベースDDSの治療的エビデンス、工学上の課題、臨床応用への障壁を包括的に検討している。"
+      },
+      {
+        "title": "Hedyotis Diffusa-Derived Exosome-like Nanoparticles Attenuate Experimental Colitis and Alter Gut Microbial Composition and Metabolite Profiles.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123029/",
+        "abstract": "Plant-derived exosome-like nanoparticles provide a potential route for delivering bioactive plant components to the intestine, yet their role in mucosal homeostasis remains poorly understood. Here, exosome-like nanoparticles purified from Hedyotis diffusa (HELNs) were evaluated for their physicochemical properties, gastrointestinal stability, and intestinal bioactivity. HELNs retained nanoscale colloidal characteristics during simulated digestion and showed favorable biocompatibility. Oral HELNs administration attenuated DSS-induced colitis, with improvements in disease activity, mucosal injury, and inflammatory cytokine production. HELNs increased AB-PAS-positive goblet cells, enhanced MUC2 staining and tight-junction protein expression, and reduced epithelial apoptosis and oxidative damage. HELNs treatment was associated with alterations in gut microbial composition, with Dubosiella identified as a differentially represented genus, and changes in a subset of tryptophan-related metabolites. Epithelial cell experiments showed changes in IDO1 expression and kynurenine-associated injury. These findings support the potential of orally administered HELNs to attenuate experimental colitis and epithelial injury.",
+        "source": "PubMed",
+        "doi": "10.1021/acs.jafc.6c09081",
+        "keyword": "Exosomes",
+        "title_ja": "白花蛇舌草来源的外泌体样纳米颗粒减轻实验性结肠炎并改变肠道微生物组成和代谢物谱。",
+        "summary_ja": "白花蛇舌草由来のexosome様ナノ粒子（HELNs）の物理化学的特性、消化管安定性、腸管生物活性を評価した。HELNsは模擬消化下でナノスケールのコロイド特性を保持し、良好な生体適合性を示した。経口投与によりDSS誘導大腸炎が軽減され、疾患活動性、粘膜傷害、炎症性サイトカイン産生が改善した。HELNsはAB-PAS陽性杯細胞を増加させ、MUC2染色とtight-junctionタンパク質発現を亢進し、上皮アポトーシスと酸化傷害を減少させた。腸内細菌叢組成の変化がみられ、Dubosiellaが差異属として同定され、トリプトファン関連代謝物の一部が変化した。上皮細胞実験ではIDO1発現とキヌレニン関連傷害の変化が示された。これらの知見は経口HELNsが実験的大腸炎と上皮傷害を軽減する可能性を支持する。"
+      },
+      {
+        "title": "Gal3-driven stromal-B cell crosstalk arrests early B cell development in the inflammatory bone marrow microenvironment of systemic lupus erythematosus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43122820/",
+        "abstract": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease distinguished by B cell dysregulation. Although bone marrow (BM) is vital for B cell development and maturation, its contribution to SLE remains insufficiently defined. This study explores the mechanisms underlying BM B cell developmental abnormalities in SLE.",
+        "source": "PubMed",
+        "doi": "10.1002/art.70411",
+        "keyword": "Exosomes",
+        "title_ja": "Gal3が駆動する間質細胞とB細胞のクロストークが、全身性エリテマトーデスの炎症性骨髄微小環境において初期B細胞発生を停止させる。",
+        "summary_ja": "SLEはB細胞異常を特徴とする慢性自己免疫疾患だが、骨髄（BM）の関与は未解明な点が多い。本研究はSLEにおけるBM B細胞発達異常の機序を検討した。タイトルが示す通り、炎症性BM微小環境においてGal3が駆動するストローマ細胞とB細胞のクロストークが早期B細胞発達を停止させることを明らかにしたものと推察される。"
+      },
+      {
+        "title": "TRPP2 Drives Anti-PD-1 Resistance in Head and Neck Cancer by Stabilizing PD-L1 and Promoting Its Exosomal Export.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121933/",
+        "abstract": "The infiltration of immunosuppressive cells within the tumor microenvironment (TME), along with aberrant expression of immunosuppressive factors such as programmed cell death ligand 1 (PD-L1), critically contributes to immunotherapy resistance and collectively drives tumor immune evasion. Although Transient Receptor Potential Polycystic 2 (TRPP2) has been implicated in the malignant progression of head and neck cancer (HNC), its specific role in shaping the tumor immune microenvironment (TIME) and its impact on the efficacy of HNC immunotherapy remain unclear. In this study, TRPP2 was found to be upregulated in HNC tissues, and its expression levels positively correlated with PD-L1 expression, the infiltration densities of tumor-associated macrophages (TAMs) and myeloid-derived suppressor cells (MDSCs), as well as the exhaustion of CD8",
+        "source": "PubMed",
+        "doi": "10.7150/ijbs.136182",
+        "keyword": "Exosomes",
+        "title_ja": "TRPP2はPD-L1を安定化し、そのエクソソームによる排出を促進することで、頭頸部がんにおける抗PD-1抵抗性を引き起こす。",
+        "summary_ja": "TRPP2は頭頸部癌（HNC）組織で高発現し、PD-L1発現、腫瘍関連マクロファージ（TAMs）や骨髄由来抑制細胞（MDSCs）の浸潤密度、CD8陽性T細胞の疲弊と正相関した。TRPP2はPD-L1を安定化し、エクソソームによるPD-L1の細胞外輸送を促進することで、免疫抑制性腫瘍微小環境（TME）を形成し、抗PD-1療法抵抗性を駆動することが示された。本研究は、TRPP2がHNCの免疫逃避と免疫療法抵抗性に寄与する分子機構を明らかにし、その治療標的としての可能性を示唆する。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Silver Functionalized Nepenthes khasiana-Derived Exosome Like Nanovesicles Mitigate Streptozotocin-Induced Sporadic Alzheimer's Disease in Rats: Cellular Mechanisms, Behavior and Hippocampal Repair.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128002/",
+        "abstract": "Alzheimer's disease (AD) is a leading cause of dementia, characterized by progressive cognitive decline, synaptic dysfunction, and hippocampal pathology. Sporadic Alzheimer's disease (sAD), largely influenced by metabolic and environmental factors, which lacks effective therapeutics. This study explores the neuroprotective potential of silver nanoparticle-functionalized Nepenthes khasiana exosome-like nanovesicles (AgNPs@NK-ENVs) in a streptozotocin (STZ)-induced sAD rat model. AgNPs@NK-ENVs were characterized using UV-Vis spectroscopy, Fourier-transform infrared spectroscopy (FTIR), X-ray diffraction (XRD), particle size analysis, and zeta potential measurements. Their therapeutic effects were evaluated in STZ-induced sAD rats using object location test, Y-maze, open-field, and Morris water maze tests. Biochemical and molecular assessments examined cholinesterase activity, antioxidant defenses, oxidative and nitrative stress, inflammatory cytokines, amyloid-β accumulation, tau hyperphosphorylation, neurotransmitter homeostasis, and BDNF/TrkB-associated synaptic plasticity. Successful AgNP functionalization was supported by a UV-Vis absorption peak at approximately 450 nm, characteristic FTIR bands at 3430, 2920, 1630, and 1050 cm",
+        "source": "PubMed",
+        "doi": "10.1002/ptr.70496",
+        "keyword": "Exosomes",
+        "title_ja": "銀機能化ナガバノウツボカズラ由来エキソソーム様ナノ小胞はラットのストレプトゾトシン誘発性孤発性アルツハイマー病を軽減する：細胞機構、行動、海馬修復",
+        "summary_ja": "本論文は、ストレプトゾトシン（STZ）誘発性散発性アルツハイマー病（sAD）ラットモデルにおいて、銀ナノ粒子修飾Nepenthes khasiana由来エクソソーム様ナノ小胞（AgNPs@NK-ENVs）の神経保護効果を検討した。AgNPs@NK-ENVsはUV-Vis、FTIR、XRD、粒子径、ゼータ電位で特性評価され、約450nmのUV-Vis吸収ピークと3430、2920、1630、1050cm⁻¹のFTIRバンドでAgNP修飾が確認された。行動試験（物体位置、Y迷路、オープンフィールド、モリス水迷路）および生化学・分子評価により、コリンエステラーゼ活性、抗酸化防御、酸化・ニトロ化ストレス、炎症性サイトカイン、アミロイドβ蓄積、タウ過リン酸化、神経伝達物質恒常性、BDNF/TrkB関連シナプス可塑性への効果を解析した。"
+      },
+      {
+        "title": "Tissue-specific consequences of impaired RNA surveillance converge on mitochondrial homeostasis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126671/",
+        "abstract": "RNA surveillance pathways maintain transcriptome integrity by eliminating aberrant, excess, and non-functional RNAs, yet it remains unclear whether distinct tissues exhibit equivalent requirements for RNA quality control. Here, we investigated the tissue-specific consequences of impaired RNA surveillance using a Drosophila allelic series of the RNA exosome subunit Rrp40. Comparative transcriptomic analyses revealed that neuronal-enriched head tissue and muscle-enriched thorax tissue exhibit largely distinct molecular programs following reduced RNA exosome activity despite disruption of the same RNA surveillance machinery. Antisense RNAs emerged as particularly sensitive targets of RNA exosome dysfunction, accumulating preferentially in neuronal tissue and largely without corresponding changes in overlapping sense transcript abundance, consistent with greater sensitivity of neuronal tissue to impaired RNA surveillance. Although tissue-specific transcriptomic alterations diverged substantially, multiple analyses converged on mitochondrial homeostasis as a shared vulnerability. Reduced RNA exosome activity was associated with widespread dysregulation of nuclear-encoded mitochondrial genes, mitochondrial dynamics pathways, and mitochondrial RNA regulatory programs, accompanied by progressive defects in mitochondrial organization, membrane potential, and ATP production. Progressive mitochondrial dysfunction was accompanied by age-dependent proteostatic stress pathways, including localized accumulation of p62-positive structures and ubiquitinated proteins and increased K48-linked ubiquitination. Together, these findings demonstrate that tissue context shapes the molecular consequences of impaired RNA surveillance while revealing mitochondrial homeostasis as a convergent vulnerability arising from transcriptome instability. More broadly, our findings suggest that distinct tissue-specific defects in RNA regulation converge on common cellular vulnerabilities that ultimately shape tissue homeostasis.",
+        "source": "PubMed",
+        "doi": "10.1261/rna.081310.126",
+        "keyword": "Exosomes",
+        "title_ja": "RNA監視機構の障害による組織特異的な影響はミトコンドリア恒常性に収束する。",
+        "summary_ja": "RNA surveillanceは異常・過剰・非機能性RNAを除去しトランスクリプトームの完全性を保つが、組織間でのRNA品質管理要求の差異は不明である。本研究ではRNA exosomeサブユニットRrp40のDrosophilaアレルシリーズを用い、RNA surveillance障害の組織特異的影響を検討した。比較トランスクリプトーム解析により、RNA exosome活性低下時、神経 enriched な頭部組織と筋 enriched な胸部組織は同一機構の障害にもかかわらず大きく異なる分子プログラムを示した。アンチセンスRNAは特に感受性の高い標的となり、神経組織で優先的に蓄積し、センス転写産物量の変化を伴わなかった。組織特異的変化は大きく異なる一方、複数解析はミトコンドリア恒常性が共通の脆弱性であることを示した。RNA exosome活性低下は核コードミトコンドリア遺伝子、ミトコン"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の注目5トピック：\n\n1. **TRPP2によるPD-1耐性機序**：TRPP2がPD-L1を安定化しエクソソーム放出を促進、頭頸部癌の抗PD-1耐性に寄与。免疫チェックポイント阻害薬抵抗性の新規バイオマーカー・治療標的として重要。\n\n2. **大腸癌肝転移のニッチ形成**：転移は腫瘍到達前から始まる多段階プロセスで、原発腫瘍由来エクソソームが肝前転移ニッチを形成。精密治療への転換が期待される。\n\n3. **乳癌へのエクソソームDDS**：生体適合性・低免疫原性を活かしたdrug deliveryの可能性。工学課題と臨床実装の障壁を整理し、実用化への道筋を示す。\n\n4. **植物由来exosome様ナノ粒子**：白花蛇舌草由来HELNsが大腸炎を軽減し腸内細菌叢を改善。経口投与可能な新規治療素材として注目。\n\n5. **骨格筋sEV放出のredox制御**：分化状態がROS依存性sEV放出を規定。筋恒常性維持と全身代謝連関の理解に貢献。\n\n共通テーマとして、エクソソーム/sEVが診断・治療両面で急速に注目されており、がん免疫・転移・炎症性疾患への応用が進む。"
+}

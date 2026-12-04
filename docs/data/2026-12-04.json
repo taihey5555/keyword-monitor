@@ -1,22 +1,7 @@
 {
   "A": {
     "医学": [],
-    "生物学": [
-      {
-        "title": "Skeletal muscle differentiation state governs the redox-dependent release of small extracellular vesicles.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126448/",
-        "abstract": "Redox signaling plays a key role in skeletal muscle (SkM) homeostasis and adaptation. Reactive oxygen species (ROS), particularly hydrogen peroxide (H",
-        "source": "PubMed",
-        "doi": "10.1016/j.freeradbiomed.2026.11.056",
-        "keyword": "Exosomes",
-        "matched_keywords": [
-          "Exosomes",
-          "sEVs"
-        ],
-        "title_ja": "骨格筋の分化状態が、酸化還元依存性の小細胞外小胞の放出を制御する。",
-        "summary_ja": "骨格筋の分化状態が、酸化還元依存性のsmall extracellular vesicles（sEV）放出を制御することが示された。骨格筋恒常性と適応においてredox signalingが重要であり、特に過酸化水素などのROSが関与する。本研究は、筋分化の程度がROS依存的なsEV放出機構を左右することを明らかにし、骨格筋の酸化還元環境と細胞外小胞を介した情報伝達の連関を示唆する。"
-      }
-    ],
+    "生物学": [],
     "農学": [],
     "工学": [],
     "産業": [],
@@ -39,54 +24,167 @@
     "ビジネス": []
   },
   "B3": {
-    "医学": [],
-    "生物学": [],
+    "医学": [
+      {
+        "title": "Survival in Patients with Hematologic Malignancies Given Allogeneic Hematopoietic Cell Transplants and Post-transplant Prophylactic Donor Natural Killer Cell Infusions with or without Oligodeoxynucleotides.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132317/",
+        "abstract": "Adoptive natural killer (NK) cell therapies are emerging as promising interventions in hematologic malignancies. We tested whether the addition of oligodeoxynucleotides (CpG) would impact patient survival when used in combination with donor NK cell lymphocyte infusion (DLI) versus NK cells alone. Using Kaplan-Meier survival analyses, outcomes for death and combined death/relapse were compared across cohorts. The study was halted prior to the apriori planned completion primarily due to the pandemic and poor accrual. Despite this, a retrospective cohort review of prospectively enrolled and randomized patients revealed the combination of NK DLI and CpG showed a numerically improved survival trend, albeit without statistical significance. These findings provide initial clinical data supporting further exploration of CpG as an adjuvant to NK cell therapy.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jtct.2026.11.046",
+        "keyword": "NK cell therapy",
+        "title_ja": "血液悪性腫瘍患者における同種造血細胞移植および移植後予防的ドナーNK細胞輸注（オリゴデオキシヌクレオチド併用または非併用）後の生存率",
+        "summary_ja": "血液悪性腫瘍に対する同種造血細胞移植後のドナーNK細胞輸注（NK DLI）に、オリゴデオキシヌクレオチド（CpG）を併用した場合の生存への影響を検討した。Kaplan-Meier法により死亡および死亡/再発複合の転帰をコホート間で比較した。パンデミックと登録不良のため予定より早期に中止されたが、前向き登録・無作為化患者の後方視的レビューでは、NK DLIとCpGの併用は統計的有意差なしも数値的に生存改善傾向を示した。これらの知見はNK細胞療法へのCpGアジュバントの更なる検討を支持する初期臨床データとなる。"
+      },
+      {
+        "title": "Overview on neuroblastoma heterogeneity and B7-H3 properties: moving towards alternative immunotherapies.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132264/",
+        "abstract": "Neuroblastoma is the most common extracranial tumor of childhood. Approximately 50% of newly diagnosed cases are classified as high-risk and 60-70% of these patients experience relapse or therapy resistance. Consequently, survival rates for patients with refractory or relapsed disease remain poor. Current standard multimodal therapy includes intensive chemotherapy, surgery, radiotherapy, autologous hematopoietic stem cell transplantation and anti-GD2 immunotherapy. Although GD2-targeted strategies have demonstrated clinical benefit, in some patients their efficacy may be limited by heterogeneous antigen expression, therapy-induced antigen downregulation, and off-tumor targeting associated with severe neuropathic pain. This manuscript reviews neuroblastoma biology, differentiating the available data on primary versus metastatic, the efficacy and limitations of current treatments, especially immunotherapy, and emerging strategies to improve clinical outcomes. In particular, B7-H3 has emerged as a promising immunotherapeutic target in NB, including GD2",
+        "source": "PubMed",
+        "doi": "10.1016/j.canlet.2026.218988",
+        "keyword": "NK cell therapy",
+        "title_ja": "神経芽腫の不均一性とB7-H3の特性に関する概説：代替免疫療法に向けて",
+        "summary_ja": "神経芽腫は小児で最多の頭蓋外腫瘍で、新規診断例の約50%が高リスクに分類され、その60-70%が再発または治療抵抗性を示す。難治性・再発例の生存率は依然低い。標準的多モダリティ治療には強化化学療法、手術、放射線療法、自家造血幹細胞移植、抗GD2免疫療法が含まれる。GD2標的戦略は臨床的利益を示すが、抗原発現の不均一性、治療誘導性の抗原発現低下、腫瘍外標的化に伴う重篤な神経障害性疼痛により有効性が制限されうる。本稿は神経芽腫の生物学、原発性と転移性のデータの相違、現行治療特に免疫療法の有効性と限界、臨床転帰改善のための新興戦略を概説する。特にB7-H3はGD2を含む有望な免疫療法標的として注目されている。"
+      },
+      {
+        "title": "Curcumol suppresses IDO1-kynurenine signaling to reactivate NK-cell antitumor immunity and enhance anti-PD-L1 therapy in cervical cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131841/",
+        "abstract": "Cervical cancer remains a major cause of cancer mortality in women. HPV vaccination, screening, platinum-based chemoradiotherapy, and immune checkpoint blockade have improved disease control, but recurrent, metastatic, and locally advanced disease still responds poorly. The immunosuppressive tumor microenvironment limits durable PD-1/PD-L1 blockade. Curcumol, a natural sesquiterpenoid from Curcuma wenyujin, has antitumor and immunomodulatory activity, but its target and immune mechanism in cervical cancer remain unclear.",
+        "source": "PubMed",
+        "doi": "10.1016/j.intimp.2026.117784",
+        "keyword": "NK cell therapy",
+        "title_ja": "クルクモールはIDO1-キヌレニンシグナル伝達を抑制し、NK細胞の抗腫瘍免疫を再活性化して子宮頸がんにおける抗PD-L1療法を増強する。",
+        "summary_ja": "子宮頸がんは女性のがん死亡の主要因であり、再発・転移・局所進行例の治療成績は依然不良で、免疫抑制的腫瘍微小環境がPD-1/PD-L1阻害の持続的効果を制限している。Curcuma wenyujin由来の天然セスキテルペノイドであるクルクモールは抗腫瘍・免疫調節活性を示すが、子宮頸がんにおける標的と免疫機構は不明である。本研究は、クルクモールがIDO1-キヌレニンシグナルを抑制してNK細胞の抗腫瘍免疫を再活性化し、抗PD-L1療法を増強することを示した。"
+      },
+      {
+        "title": "Emerging drugs and cellular therapies in chronic lymphocytic leukemia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128212/",
+        "abstract": "Emerging therapies in chronic lymphocytic leukemia (CLL) aim to extend disease control after resistance to established agents and achieve durable remission. The need is particularly urgent in CLL resistant to both Bruton tyrosine kinase (BTK) and B-cell lymphoma 2 (BCL2) inhibitors. This review examines the biological rationale, clinical evidence, and limitations of emerging targeted drugs and cellular therapies in CLL. Noncovalent BTK inhibitors extend BTK targeting beyond resistance to covalent inhibitors, while next-generation BCL2 inhibitors have improved pharmacologic properties relative to venetoclax and have potential to overcome some mechanisms of venetoclax resistance. BTK degraders remove both catalytic and scaffolding functions of BTK and provide an alternative strategy for targeting inhibitor-resistant disease. Autologous chimeric antigen receptor (CAR) T cells can produce prolonged remissions after a single infusion, whereas bispecific and trispecific antibodies provide immune redirection without patient-specific manufacturing. Similarly, allogeneic CAR T-cell and natural killer-cell platforms seek to further improve treatment availability with \"off-the-shelf\" products. Across these approaches, durability, activity after prior class-specific resistance, comparative efficacy, toxicity, and treatment accessibility remain incompletely defined. Key questions include when to continue targeting the same protein, when to change mechanism, and when in the disease course to introduce immunotherapy. Prospective comparative and sequencing studies informed by treatment history and resistance biology will help to optimize the integration of these novel approaches into the fast-evolving CLL treatment paradigm.",
+        "source": "PubMed",
+        "doi": "10.3324/haematol.2026.302259",
+        "keyword": "NK cell therapy",
+        "title_ja": "慢性リンパ性白血病における新興薬剤と細胞療法",
+        "summary_ja": "慢性リンパ性白血病（CLL）に対する新規療法は、既存薬への抵抗性後の疾患制御延長と持続的寛解を目指す。特にBTK阻害薬とBCL2阻害薬の両方に抵抗性のCLLでは必要性が高い。本レビューは新規標的薬と細胞療法の生物的根拠、臨床エビデンス、限界を検討する。非共有結合性BTK阻害薬は共有結合性阻害薬抵抗性を超えてBTKを標的化し、次世代BCL2阻害薬はベネトクラクスより薬理学的特性が改善し一部の抵抗性機構を克服しうる。BTK分解薬はBTKの触媒機能と足場機能の両方を除去し、阻害薬抵抗性疾患への代替戦略となる。自家CAR-T細胞は単回投与で長期寛解をもたらし、二特異性・三特異性抗体は患者特異的製造なしに免疫リダイレクションを提供する。同種CAR-T細胞やNK細胞プラットフォームは「既製」製品で治療可能性を高める。各アプローチで持続性、既存クラス抵抗性後の活性、比較有効性、毒性、治療アクセスは未解明"
+      },
+      {
+        "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+        "url": "http://arxiv.org/abs/2612.06157v1",
+        "abstract": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can be revived alongside MLLMs as their interactive safety world model. Focusing on oncology, we introduce MedLean, a two-stage Lean 4 framework comprising an offline compiler and Z3 full-space auditor (MedLean-Compiler) over four NCCN and CSCO guidelines (1,861 executable rules) and an online verification kernel proved across 23 machine-checked theorems (MedLean-Verifier). Static auditing uncovers 362 binary negative-default leaks alongside genuine published-guideline contradictions. Across 428 multi-cancer cases with DeepSeek-V4.1-Flash and GPT-6.2-Astra, MedLean drives high-risk releases to 0% and lifts whole-plan certification to 98.4% and 100%. Binary rule engines actively degrade mandatory-duty completion below unverified LLMs, and safety-first models achieve full base certification partly through conservative omission unless paired with consultation-target accountability.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "MedLean：在MLLM时代，朝着复兴形式化医学验证作为安全世界模型迈出的 modest 一步",
+        "summary_ja": "本論文は、形式的医療検証をMLLMの安全ワールドモデルとして復活させる可能性を探る。腫瘍学分野で、オフラインコンパイラとZ3全空間監査器からなるMedLean-Compiler（NCCN・CSCO4ガイドライン、1,861実行可能ルール）と、23の機械検証済み定理で証明されたオンライン検証カーネルMedLean-Verifierの二段階Lean 4フレームワークを提案。静的監査で362の二値負デフォルト漏洩とガイドライン矛盾を発見。DeepSeek-V4.1-FlashとGPT-6.2-Astraを用いた428の多癌種症例で、高リスク出力を0%にし、全体計画認証率を98.4%・100%に向上。二値ルールエンジンは未検証LLMより義務完了を低下させ、安全優先モデルは相談対象の説明責任と組み合わせない限り保守的省略で認証を得ることを示す。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "IPE: Inverse Physics Engine for Video",
+        "url": "http://arxiv.org/abs/2612.06280v1",
+        "abstract": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce counterfactual mid-training, which adapts a pretrained video generator on counterfactual groups of simulated clips sharing an identical initial frame while varying a single attribute. Because both the appearance prior and the kinematic likelihood predict their own variance, the resulting posterior naturally weights each cue by its precision and handles scenes both with and without physical interaction. IPE outperforms the strongest closed-source baseline GPT-6 Astra across most real-world video benchmarks.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "IPE：動画のための逆物理エンジン",
+        "summary_ja": "本論文は、実動画から運動を支配する物理特性のピクセル整列な密マップを、シーンごとのシミュレータ適合なしに直接復元するフィードフォワードネットワークIPE（Inverse Physics Engine）を提案する。静的視覚手がかりは属性を妥当な範囲に制約するのみで、正確な値の特定にはフレーム間で属性が物体動力学をどう形成するかの解析が必要である。そこでIPEは共有潜在空間でのベイズ融合により推定を定式化し、外観事前分布と運動学的尤度のセルごとの積から密な事後分布を得る。運動学的尤度が運動のみから物理特性を抽出するよう、同一初期フレームを共有し単一属性のみ変化させた模擬クリップの反事実群で事前学習済み動画生成器を適応する反事実ミッドトレーニングを導入する。両者が各自の分散を予測するため、事後分布は精度で各手がかりを重み付けし、物理的相互作用の有無双方に対応する。IPEは多くの実世界動画ベンチマ"
+      },
+      {
+        "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+        "url": "http://arxiv.org/abs/2612.06250v1",
+        "abstract": "In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in the intracellular and extracellular environment (potassium, organic anions, sodium, and chlorine) and corresponding electrical potential. The main attention is paid to the conservativeness of the numerical scheme required for the correct description of the transition between physiological and pathological equilibria in limited extracellular space conditions which remain poorly investigated both experimentally and theoretically. The created model provides high efficiency and accuracy due to the compactness of the numerical scheme and the choice of the optimal method of coupling flows at the interfaces (cytoplasm-membrane, membrane-extracellular medium) and at the outer boundaries of the simulated space. The conservation of matter in the system is achieved through the implementation of a balance-based approach for the Nernst-Planck-Poisson equations with discontinuous coefficients. The model allows calculating not only equilibrium potentials but also detailed dynamics of ion concentrations and potentials during short-term changes in membrane permeability for different ions. A distinctive feature of the created model is the ability to describe terminal processes like irreversible changes in membrane permeability which leads to significant alteration in ion concentrations both in the cytoplasm and in the extracellular space. The ability to model irreversible and long-lasting processes is a valuable addition to models of this kind. Thus, the proposed approach can be used as a tool for understanding experimental data obtained in the study of spreading depolarizations and negative ultraslow potentials observed during migraines, head injuries and ischemic processes in the brain.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "興奮性細胞における終末過程を記述するための、不連続係数を持つNernst-Planck-Poisson方程式に対する保守的スキーム",
+        "summary_ja": "細胞膜の数値電気拡散モデルを構築し、細胞内外の4種イオン（カリウム、有機陰イオン、ナトリウム、塩素）の空間分布と電位の動態を研究した。特に、限られた細胞外空間における生理的・病理的平衡間の遷移を正確に記述するために必要な数値スキームの保存性に注目した。Nernst-Planck-Poisson方程式に対し不連続係数を持つ平衡ベースのアプローチを実装し、物質保存を達成。界面（細胞質-膜、膜-細胞外）および外境界での流束結合の最適手法により高効率・高精度を実現した。本モデルは平衡電位のみならず、膜透過性の短期変化時のイオン濃度・電位の詳細な動態を計算でき、不可逆的膜透過性変化などの終末過程を記述可能とする。片頭痛、頭部外傷、脳虚血時の拡延性脱分極や負の超低速電位の実験データ理解に有用である。"
+      },
+      {
+        "title": "From the beam propagation method to full-wave vectorial solutions: a fixed-point split-step forward model for optical diffraction tomography and nanophotonics",
+        "url": "http://arxiv.org/abs/2612.06209v1",
+        "abstract": "The split-step beam propagation method is widely used in microscopy, optical diffraction tomography and optical design for its simplicity, since it needs only fast Fourier transforms and pointwise products. Its usual forms are scalar and one-way, so that they neglect polarization and reflections. We show that the same structure extends to a full-wave solver of the vectorial Maxwell equations, the fixed-point split-step (FPSS) method. In each slice, the field is advanced by exact elementary steps around a homogeneous reference medium. The reflections follow from alternating forward and backward passes through the structure, each propagating the light only in its own direction. Krylov iterative solvers find the backward field that makes the two passes consistent, in a scheme that stays stable for evanescent waves. Truncated after a few round trips, it also yields several multislice methods of the literature. A single code thus spans fast approximate models and the exact solution. On phantoms of optical diffraction tomography, a model cell and polystyrene beads in water, it is 9 to 18 times more accurate than the beam propagation method in transmission. Below a mirror, as in reflection-mode imaging, it is 12 to 40 times more accurate on the same phantoms. It also gives the backscattered field. On silicon nanopillars, it converges to rigorous coupled-wave analysis. On a pillar with scalloped sidewalls, it reaches a better accuracy 7 times faster, since it follows the profile where the modal method needs a staircase of layers. On metasurface supercells, it agrees with a finite-difference time-domain solver. For a sequence of slightly different structures, as in an optimization, starting each solution from the previous one divides the number of round trips by up to 14, which can make it faster than this time-domain solver. The code and the notebooks of every result are public.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ビーム伝搬法から全波ベクトル解法へ：光回折トモグラフィーとナノフォトニクスのための固定点分割ステップ順方向モデル",
+        "summary_ja": "分割ステップビーム伝搬法はFFTと点積のみで計算でき簡便だが、スカラー・一方向近似のため偏光と反射を無視する。本論文は同構造を全波ベクトルMaxwell方程式に拡張した固定点分割ステップ（FPSS）法を示す。各スライスで均質参照媒質周りの厳密な基本ステップにより場を進め、反射は前進・後退パスを交互に解きKrylov反復法で整合させる。エバネッセント波に対し安定で、数回の往復で打ち切ると既存のマルチスライス法も導出される。ODTファントムで透過はBPMより9〜18倍、反射モードで12〜40倍高精度。シリコンナノピラーではRCWAに収束し、スカラップ側壁ではモーダル法より7倍高速。メタサーフェス超セルではFDTDと一致し、最適化では前解を初期値とし往復回数を最大14分の1に削減できる。コードと全結果のノートブックは公開されている。"
+      },
+      {
+        "title": "What a Full Patch Can Tell Us About a Sparse Transcoder: Native readout responses from local slopes to donor replacement",
+        "url": "http://arxiv.org/abs/2612.06206v1",
+        "abstract": "In Gemma-3-270M we replaced one MLP input of a recipient prompt with that of its donor and measured the change in a pronoun logit margin. A public sparse transcoder predicted that change with relative RMS error 0.101. For small edits toward the same donor, its fixed-mask derivative had a readout correlation of 0.449 with the native derivative. We varied the edit size in 29 signal-qualified model-layer-readout cells from five FP32 checkpoints, keeping layer, prompts and downstream computation fixed. At 5% of the donor displacement the native first-order (Taylor) prediction had lower error in every cell. At the donor endpoint the transcoder beat Taylor in 25, but Taylor is a weak comparator there (median error 0.942, close to that of predicting no change). Four evaluations of the native Jacobian along the edit path (IG4) had lower error than the transcoder in all 23 cells where we measured them, and a ridge map fitted on FIT records did in 13 of 29. We also compared the transcoder with native MLP neurons, keeping as many per endpoint as it has active gated features on average. The result depends on how the neurons are centered. With a general-text center the transcoder won in all four cells selected as endpoint successes, two by small margins. With a center from unlabelled task prompts, native neurons won in two of five cells and three differences were unresolved.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "完全なパッチがスパースなトランスコーダーについて教えてくれること：局所的な傾きからドナー置換までのネイティブな読み出し応答",
+        "summary_ja": "Gemma-3-270Mで受容プロンプトのMLP入力をドナー由来に置換し、代名詞ロジットマージンの変化を測定した。公開sparse transcoderはこの変化を相対RMS誤差0.101で予測した。同一ドナーへの小編集では、固定マスク微分のreadout相関はネイティブ微分と0.449だった。5つのFP32チェックポイント由来の29の信号適格なモデル・層・readoutセルで編集サイズを変え、層・プロンプト・下流計算を固定した。ドナー変位の5%ではネイティブの一次（Taylor）予測が全セルで低誤差だった。ドナー端点ではtranscoderが25セルでTaylorを上回ったが、Taylorはそこでは弱い比較対象（誤差中央値0.942）である。編集経路に沿ったネイティブJacobianの4評価（IG4）は測定した全23セルでtranscoderより低誤差で、FIT記録で適合したridge "
+      },
+      {
+        "title": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+        "url": "http://arxiv.org/abs/2612.06178v1",
+        "abstract": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking. We develop Wind2Damage, a lightweight physics informed dual task framework for pre landfall damage prediction. It integrates a shared wind-damage physics backbone with two task specific heads: absolute damage estimation head through residual learning and relative severity ranking head through pairwise optimization. Developed using three historical hurricanes and evaluated on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative to baseline models. The ranking head improved performance by 33.1 to 79.4% over four baseline models and identified the highest-priority 10% of cells, covering 42.7% of the severely damaged buildings. These complementary outputs can inform early damage assessment planning and targeted spatial deployment.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "Wind2Damage：ハリケーン風による建物被害の上陸前予測のための物理情報に基づくデュアルタスク学習",
+        "summary_ja": "ハリケーンによる風被害は広範囲に急速に及ぶため、上陸前の被害規模と空間的優先度の推定が求められる。物理モデルは地域規模で入手困難な建物情報を必要とし、データ駆動モデルは限られた異種観測から事象固有パターンを学習する課題がある。また空間優先度は絶対被害推定から導かれ、深刻度ランキングの最適化が不十分である。本研究は軽量な物理情報デュアルタスク枠組みWind2Damageを開発した。共有する風被害物理バックボーンに、残差学習による絶対被害推定ヘッドとペアワイズ最適化による相対深刻度ランキングヘッドを統合する。3つの歴史的ハリケーンで開発し、Hurricane Idaで評価した結果、絶対ヘッドはベースライン比でデビアンスを14.1～27.7%低減した。ランキングヘッドは4ベースライン比で33.1～79.4%改善し、優先度上位10%のセルが深刻被害建物の42.7%をカバーした。これらの相補的出力は"
+      },
+      {
+        "title": "ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology",
+        "url": "http://arxiv.org/abs/2612.06177v1",
+        "abstract": "Molecular biomarkers such as microsatellite instability (MSI) and somatic mutations in BRAF and KRAS guide treatment in colorectal cancer. Predicting them from routine H&E slides could offer a faster, low-cost alternative to molecular testing. State of the art approaches rely on high-dimensional visual embeddings, obscuring which cellular and spatial properties drive their decisions. We ask whether such embeddings are necessary at the prediction stage. We introduce ExCellRep, which predicts molecular status from explicit cellular micro environments. Each nucleus is described by named attributes: its type, size, local cellular composition, tissue compartment, and distance to the tumour boundary. Nuclei are connected by contour-aware edges encoding physical proximity, and a hierarchical graph neural network aggregates these local cell graphs into whole-slide predictions. We use pretrained vision models for upstream measurement tools such as cell and tissue detection; no latent image embedding enters the molecular biomarker predictor. ExCellRep achieves MSI AUROCs of 0.906, 0.824, and 0.850 on TCGA-COAD, CPTAC-COAD, and SurGen, performing on par with pathology foundation-model baselines and attaining the highest AUROC on CPTAC-COAD. The same representation remains competitive for BRAF V600E and KRAS mutation prediction. Explicit inputs enable targeted interrogation through graph edits. Matched cell-type deletion produces contrasting control-adjusted responses, while composition-preserving identity swaps demonstrate sensitivity to cellular arrangement. These findings support explicit cellular representations as a competitive basis for molecular prediction with directly testable input dependencies.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ExCellRep：組織像からの生物学的根拠に基づく分子予測のための明示的細胞表現",
+        "summary_ja": "大腸がんの治療方針を左右するMSIやBRAF・KRAS変異などの分子バイオマーカーを、日常的なH&E染色スライドから予測できれば、分子検査の迅速・低コストな代替となり得る。既存手法は高次元の視覚埋め込みに依存し、判断根拠が不明瞭である。本研究は予測段階でそのような埋め込みが必須かを問い、明示的な細胞微小環境から分子状態を予測するExCellRepを提案する。各核は種類・サイズ・局所細胞組成・組織区画・腫瘍境界までの距離という命名属性で記述され、輪郭考慮エッジで連結される。階層的グラフニューラルネットワークが局所細胞グラフをスライド全体の予測へ集約する。細胞・組織検出には事前学習済み視覚モデルを用いるが、潜在画像埋め込みは予測器に入らない。MSIのAUROCはTCGA-COAD 0.906、CPTAC-COAD 0.824、SurGen 0.850で、病理基盤モデル基線と同等、CPTAC-C"
+      },
+      {
+        "title": "$KO$-theory of associated partial flag bundles",
+        "url": "http://arxiv.org/abs/2612.06125v1",
+        "abstract": "We study the $KO$-groups of complex and quaternionic partial flag bundles associated to vector bundles. For $\\boldsymbolν=(n_1, \\ldots, n_\\ell),$ let $\\mathbb CG(\\boldsymbolν)$ denote the complex partial flag manifold parametrizing orthogonal decompositions of $\\mathbb C^n, n=n_1+\\cdots+n_\\ell,$ into subspaces of dimensions $n_1, \\ldots, n_\\ell$. Let $α$ be the number of odd entries in $\\boldsymbolν$ and $B$ be a finite CW complex with only even dimensional cells, whose $\\mathrm{Sq}^2$-cohomology concentrated in degrees multiples of $4$. We determine the $KO$-groups of the partial flag bundle $\\mathbb{C}G(\\boldsymbolν)(ω)$ associated to a complex vector bundle $ω$ over $B$. In the assumptions, we require $ω$ to admit a trivial summand of rank $α-1$, and the first Chern class $c_1(ω)=0$ when $α>1$ and $n$ is even. We compute the $KO$-groups of a large class of towers of such bundles. This class contains several families of complex partial flag manifolds, generalized Bott towers, and generalized Milnor manifolds. Further, we determine the $KO$-groups of quaternionic partial flag bundles $\\mathbb HG(\\boldsymbolν)(η)$ associated to vector bundle $η$ of rank $n$ over $B.$",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "随伴部分旗束的$KO$-理论",
+        "summary_ja": "本論文は、ベクトル束に付随する複素および四元数部分旗束のKO群を研究する。ν=(n₁,…,n_ℓ)に対し、ℂG(ν)をℂⁿの直交分解を径数付ける複素部分旗多様体とする。αをνの奇数成分の個数とし、Bを偶数次元セルのみからなる有限CW複体で、Sq²コホモロジーが4の倍数次数に集中するものとする。複素ベクトル束ωに付随する部分旗束ℂG(ν)(ω)のKO群を決定する。仮定としてωが階数α−1の自明直和因子を持ち、α>1かつnが偶数のときc₁(ω)=0を要求する。このような束の塔の広いクラスのKO群を計算し、複素部分旗多様体・一般化Bott塔・一般化Milnor多様体の族を含む。さらに、B上の階数nのベクトル束ηに付随する四元数部分旗束ℍG(ν)(η)のKO群も決定する。"
+      },
+      {
+        "title": "SoK: Mapping LLM Agent Guardrails Against Real-World Incidents",
+        "url": "http://arxiv.org/abs/2612.06023v1",
+        "abstract": "Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name. That framing obscures what each mechanism actually inspects and leaves real-world failures outside the comparison. We systematize both guardrails and incidents on a shared grid derived from law: the duties an agent owes its principals under agency law, together with non-waivable interests protected in others under tort, privacy, and computer-misuse law. Because the grid is generated from explicit rules and written exceptions rather than assembled ad hoc, missing cells can be identified systematically and individual vocabulary choices can be disputed at the rule level. A second layer enforces traceability: every assertion links a mechanism or incident to a grid proposition, attaches a verbatim quote from the primary source, and carries a signature distinguishing human adjudication from a named model release. Placing mechanisms (what they decide) and incidents (what they breach) on the same coordinates turns coverage into a direct set difference: any proposition breached by an incident but decided by no runtime mechanism is a traceable coverage gap. On an initial model-pre-labeled corpus of 25 research releases and 28 first-party incident disclosures (328 assertions across 68 coded mechanisms, materials, and incidents), runtime mechanisms decide 27 propositions while incidents breach 52, leaving 39 coverage gaps concentrated in final-reply truthfulness, disclosure, task fulfillment, and third-party or user legal interests such as property, personal data, unauthorized access, and deception.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "SoK：大規模言語モデルエージェントのガードレールと実世界のインシデントの対応付け",
+        "summary_ja": "本論文はLLMエージェントのランタイム防御（ガードレール）と実世界のインシデントを、代理法・不法行為法・プライバシー法・計算機濫用法から導出した共通グリッド上で体系化する。グリッドは明示的規則と例外から生成されるため、欠落セルの特定や語彙選択の規則レベルでの議論が可能となる。第二層として、各主張を一次資料の逐語引用と人間／モデルによる判定署名に紐づけるトレーサビリティを確保する。機構（何を判定するか）とインシデント（何に違反するか）を同一座標に配置することで、カバレッジを集合差として直接算出できる。25件の研究リリースと28件の一次インシデント開示（328主張、68の機構・資料・インシデント）からなるコーパスでは、機構が判定する命題は27、インシデントが違反する命題は52で、39のカバレッジギャップが最終応答の真実性、開示、タスク遂行、財産・個人データ・不正アクセス・欺瞞といった第三者やユ"
+      }
+    ],
     "農学": [],
-    "工学": [],
+    "工学": [
+      {
+        "title": "Differentiable 3D Quantum Transport Beyond Potentials",
+        "url": "http://arxiv.org/abs/2612.06186v1",
+        "abstract": "The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions. We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Leads whose mass varies across the cross-section are solved exactly and differentiated through Stein equations that diagonalise in a transverse basis. The recursive adjoints need 16 times less memory than automatic differentiation, and all derivatives agree with finite differences. In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs. Code and data are available at https://github.com/eshwarRA/diff-negf-3d",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ポテンシャルを超えた微分可能な3D量子輸送",
+        "summary_ja": "ナノスケール電子デバイスの設計変数は主に材料・形状（層厚、合金組成、断面）であり、勾配ベース設計には透過率のこれらに対する微分が必要だが、既存の微分可能輸送ソルバはポテンシャルやタイトバインディング行列要素に作用するのみだった。本研究では3次元有限体積NEGFソルバを開発し、実効質量場、セル幅・界面位置、リードパラメータ、デバイス-リード結合に対し透過率を離散モデルとして厳密に微分する。断面方向に質量が変化するリードは厳密に解き、横方向基底で対角化されるStein方程式を通じて微分する。再帰的随伴法は自動微分より16倍少ないメモリで済み、全微分が有限差分と一致した。共鳴トンネルナノワイヤでは、界面位置の最適化が組成のみの最適化を20回のペア実行すべてで上回った。"
+      }
+    ],
     "産業": [],
     "ビジネス": []
   },
   "B4": {
     "医学": [
       {
-        "title": "Colorectal Cancer Liver Metastasis: From Niche Formation to Precision Therapy.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126309/",
-        "abstract": "Colorectal cancer liver metastasis (CRLM) is the principal determinant of mortality in patients with colorectal cancer, as the liver receives the majority of the hematogenous metastasis through portal venous circulation. Metastatic colonization of the liver is not a passive event but an orchestrated, multistep process that begins long before tumor cells reach the liver: Primary tumor-derived exosomes, cytokines, and myeloid cells remodel the hepatic parenchyma into a permissive premetastatic niche that is characterized by vascular leakiness, immune suppression, and stromal activation. Once seeded, disseminated tumor cells co-opt Kupffer cells, hepatic stellate cells, cancer-associated fibroblasts, and liver sinusoidal endothelial cells to construct a self-sustaining metastatic niche that further tolerizes the local and systemic immune system, which partly explains the poor efficacy of immune checkpoint blockade in patients with liver metastases. Parallel advances in tumor genomics (RAS, BRAF, HER2, mismatch-repair status), liquid biopsy, and patient-derived organoid platforms have led to the translation of this mechanistic understanding into precision therapy, including KRAS G12C inhibitors, BRAF/MEK-directed regimens, HER2-targeted antibody‒drug conjugates, microsatellite instability-directed immunotherapy, and niche-directed strategies such as liver-directed radiotherapy, macrophage reprogramming, and gut microbiota modulation. This review synthesizes current knowledge of premetastatic and metastatic niche biology in CRLM and maps these mechanisms onto emerging precision oncology strategies, with the goal of highlighting unresolved questions that will shape the next generation of niche-informed therapeutics.",
+        "title": "The U.S. direct-to-consumer marketplace for purported exosome treatments.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132023/",
+        "abstract": "By March 2026, 355 businesses were found marketing purported \"exosome treatments\" administered to patients at 587 U.S.-based clinics. Businesses advertised such putative treatments for numerous clinical indications. Patients have suffered serious complications after being administered unlicensed products marketed as containing exosomes. Better oversight of this marketplace is urgently needed.",
         "source": "PubMed",
-        "doi": "10.1016/j.canlet.2026.219017",
+        "doi": "10.1016/j.stem.2026.11.006",
         "keyword": "Exosomes",
-        "title_ja": "大腸がん肝転移：ニッチ形成から精密治療まで",
-        "summary_ja": "大腸癌肝転移（CRLM）は大腸癌患者の主要な死亡決定因子であり、門脈循環を介した血行性転移の大半が肝に到達する。肝での転移コロニー形成は受動的事象ではなく、腫瘍細胞到達以前から始まる多段階プロセスである。原発腫瘍由来エクソソーム、サイトカイン、骨髄系細胞が肝実質を血管漏出性・免疫抑制・間質活性化を特徴とする転移前ニッチへと改変する。播種後、播種腫瘍細胞はKupffer細胞、肝星細胞、癌関連線維芽細胞、肝類洞内皮細胞を動員し自己維持的転移ニッチを構築、局所・全身免疫を寛容化する。これは肝転移患者における免疫チェックポイント阻害の低有効性を一部説明する。腫瘍ゲノム（RAS、BRAF、HER2、MMR status）、リキッドバイオプシー、患者由来オルガノイドの進展により、KRAS G12C阻害薬、BRAF/MEK標的療法、HER2標的ADC、MSI指向免疫療法、肝指向放射線療法・マクロファージ"
-      },
-      {
-        "title": "Exosome-based drug delivery for breast cancer: therapeutic evidence, engineering challenges, and barriers to clinical translation.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43123387/",
-        "abstract": "Breast cancer, a leading cause of cancer-related mortality worldwide, necessitates the development of better therapeutic strategies for treating breast cancer. Exosomes have emerged as a promising next-generation drug delivery system due to their better biocompatibility, low immunogenicity, and ability to cross biological barriers. This manuscript explores the potential of exosomes as an advanced drug delivery platform against breast cancer.",
-        "source": "PubMed",
-        "doi": "10.1007/s11033-026-13255-y",
-        "keyword": "Exosomes",
-        "title_ja": "乳がんに対するエクソソームベースの薬物送達：治療的エビデンス、工学的課題、および臨床応用への障壁",
-        "summary_ja": "乳がん治療の新戦略として、生体適合性・低免疫原性・生体バリア透過能に優れるexosomeをDrug Delivery System（DDS）として活用する可能性を論じた論文。乳がんに対するexosomeベースDDSの治療的エビデンス、工学上の課題、臨床応用への障壁を包括的に検討している。"
-      },
-      {
-        "title": "Hedyotis Diffusa-Derived Exosome-like Nanoparticles Attenuate Experimental Colitis and Alter Gut Microbial Composition and Metabolite Profiles.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43123029/",
-        "abstract": "Plant-derived exosome-like nanoparticles provide a potential route for delivering bioactive plant components to the intestine, yet their role in mucosal homeostasis remains poorly understood. Here, exosome-like nanoparticles purified from Hedyotis diffusa (HELNs) were evaluated for their physicochemical properties, gastrointestinal stability, and intestinal bioactivity. HELNs retained nanoscale colloidal characteristics during simulated digestion and showed favorable biocompatibility. Oral HELNs administration attenuated DSS-induced colitis, with improvements in disease activity, mucosal injury, and inflammatory cytokine production. HELNs increased AB-PAS-positive goblet cells, enhanced MUC2 staining and tight-junction protein expression, and reduced epithelial apoptosis and oxidative damage. HELNs treatment was associated with alterations in gut microbial composition, with Dubosiella identified as a differentially represented genus, and changes in a subset of tryptophan-related metabolites. Epithelial cell experiments showed changes in IDO1 expression and kynurenine-associated injury. These findings support the potential of orally administered HELNs to attenuate experimental colitis and epithelial injury.",
-        "source": "PubMed",
-        "doi": "10.1021/acs.jafc.6c09081",
-        "keyword": "Exosomes",
-        "title_ja": "白花蛇舌草来源的外泌体样纳米颗粒减轻实验性结肠炎并改变肠道微生物组成和代谢物谱。",
-        "summary_ja": "白花蛇舌草由来のexosome様ナノ粒子（HELNs）の物理化学的特性、消化管安定性、腸管生物活性を評価した。HELNsは模擬消化下でナノスケールのコロイド特性を保持し、良好な生体適合性を示した。経口投与によりDSS誘導大腸炎が軽減され、疾患活動性、粘膜傷害、炎症性サイトカイン産生が改善した。HELNsはAB-PAS陽性杯細胞を増加させ、MUC2染色とtight-junctionタンパク質発現を亢進し、上皮アポトーシスと酸化傷害を減少させた。腸内細菌叢組成の変化がみられ、Dubosiellaが差異属として同定され、トリプトファン関連代謝物の一部が変化した。上皮細胞実験ではIDO1発現とキヌレニン関連傷害の変化が示された。これらの知見は経口HELNsが実験的大腸炎と上皮傷害を軽減する可能性を支持する。"
-      },
-      {
-        "title": "Gal3-driven stromal-B cell crosstalk arrests early B cell development in the inflammatory bone marrow microenvironment of systemic lupus erythematosus.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43122820/",
-        "abstract": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease distinguished by B cell dysregulation. Although bone marrow (BM) is vital for B cell development and maturation, its contribution to SLE remains insufficiently defined. This study explores the mechanisms underlying BM B cell developmental abnormalities in SLE.",
-        "source": "PubMed",
-        "doi": "10.1002/art.70411",
-        "keyword": "Exosomes",
-        "title_ja": "Gal3が駆動する間質細胞とB細胞のクロストークが、全身性エリテマトーデスの炎症性骨髄微小環境において初期B細胞発生を停止させる。",
-        "summary_ja": "SLEはB細胞異常を特徴とする慢性自己免疫疾患だが、骨髄（BM）の関与は未解明な点が多い。本研究はSLEにおけるBM B細胞発達異常の機序を検討した。タイトルが示す通り、炎症性BM微小環境においてGal3が駆動するストローマ細胞とB細胞のクロストークが早期B細胞発達を停止させることを明らかにしたものと推察される。"
+        "title_ja": "米国における、エクソソーム治療と称する製品の消費者直販市場。",
+        "summary_ja": "2026年3月までに、米国内の587クリニックで患者に投与される「エクソソーム治療」と称する製品を販売する事業者が355社確認された。これらの事業者は多数の臨床適応症に対してこうした治療を宣伝していた。エクソソームを含むと宣伝された無認可製品の投与後に、患者が重篤な合併症を起こした事例がある。この市場に対するより適切な監督が緊急に必要である。"
       },
       {
         "title": "TRPP2 Drives Anti-PD-1 Resistance in Head and Neck Cancer by Stabilizing PD-L1 and Promoting Its Exosomal Export.",
@@ -96,29 +194,39 @@
         "doi": "10.7150/ijbs.136182",
         "keyword": "Exosomes",
         "title_ja": "TRPP2はPD-L1を安定化し、そのエクソソームによる排出を促進することで、頭頸部がんにおける抗PD-1抵抗性を引き起こす。",
-        "summary_ja": "TRPP2は頭頸部癌（HNC）組織で高発現し、PD-L1発現、腫瘍関連マクロファージ（TAMs）や骨髄由来抑制細胞（MDSCs）の浸潤密度、CD8陽性T細胞の疲弊と正相関した。TRPP2はPD-L1を安定化し、エクソソームによるPD-L1の細胞外輸送を促進することで、免疫抑制性腫瘍微小環境（TME）を形成し、抗PD-1療法抵抗性を駆動することが示された。本研究は、TRPP2がHNCの免疫逃避と免疫療法抵抗性に寄与する分子機構を明らかにし、その治療標的としての可能性を示唆する。"
+        "summary_ja": "TRPP2は頭頸部癌（HNC）組織で発現亢進し、PD-L1発現、腫瘍関連マクロファージ（TAMs）や骨髄由来抑制細胞（MDSCs）の浸潤密度、CD8陽性T細胞の疲弊と正相関した。TRPP2はPD-L1を安定化し、エクソソームによるPD-L1の細胞外輸送を促進することで、免疫抑制性腫瘍微小環境（TME）を形成し、抗PD-1療法抵抗性を駆動することが示された。本研究は、TRPP2がHNCの免疫逃避と免疫療法抵抗性に寄与する機序を明らかにし、治療標的としての可能性を示唆する。"
       }
     ],
     "生物学": [
       {
-        "title": "Silver Functionalized Nepenthes khasiana-Derived Exosome Like Nanovesicles Mitigate Streptozotocin-Induced Sporadic Alzheimer's Disease in Rats: Cellular Mechanisms, Behavior and Hippocampal Repair.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43128002/",
-        "abstract": "Alzheimer's disease (AD) is a leading cause of dementia, characterized by progressive cognitive decline, synaptic dysfunction, and hippocampal pathology. Sporadic Alzheimer's disease (sAD), largely influenced by metabolic and environmental factors, which lacks effective therapeutics. This study explores the neuroprotective potential of silver nanoparticle-functionalized Nepenthes khasiana exosome-like nanovesicles (AgNPs@NK-ENVs) in a streptozotocin (STZ)-induced sAD rat model. AgNPs@NK-ENVs were characterized using UV-Vis spectroscopy, Fourier-transform infrared spectroscopy (FTIR), X-ray diffraction (XRD), particle size analysis, and zeta potential measurements. Their therapeutic effects were evaluated in STZ-induced sAD rats using object location test, Y-maze, open-field, and Morris water maze tests. Biochemical and molecular assessments examined cholinesterase activity, antioxidant defenses, oxidative and nitrative stress, inflammatory cytokines, amyloid-β accumulation, tau hyperphosphorylation, neurotransmitter homeostasis, and BDNF/TrkB-associated synaptic plasticity. Successful AgNP functionalization was supported by a UV-Vis absorption peak at approximately 450 nm, characteristic FTIR bands at 3430, 2920, 1630, and 1050 cm",
+        "title": "High glucose-induced exosomal circRNA_DLGAP4 modulates macrophage polarization by stabilizing m",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131840/",
+        "abstract": "Diabetic kidney disease (DKD) is characterized by chronic inflammation and progressive fibrosis. Mesangial cells (MCs) actively communicate with immune cells via exosomes; however, their specific role in regulating macrophage polarization and epitranscriptomic networks during DKD progression remains poorly defined.",
         "source": "PubMed",
-        "doi": "10.1002/ptr.70496",
+        "doi": "10.1016/j.intimp.2026.117713",
         "keyword": "Exosomes",
-        "title_ja": "銀機能化ナガバノウツボカズラ由来エキソソーム様ナノ小胞はラットのストレプトゾトシン誘発性孤発性アルツハイマー病を軽減する：細胞機構、行動、海馬修復",
-        "summary_ja": "本論文は、ストレプトゾトシン（STZ）誘発性散発性アルツハイマー病（sAD）ラットモデルにおいて、銀ナノ粒子修飾Nepenthes khasiana由来エクソソーム様ナノ小胞（AgNPs@NK-ENVs）の神経保護効果を検討した。AgNPs@NK-ENVsはUV-Vis、FTIR、XRD、粒子径、ゼータ電位で特性評価され、約450nmのUV-Vis吸収ピークと3430、2920、1630、1050cm⁻¹のFTIRバンドでAgNP修飾が確認された。行動試験（物体位置、Y迷路、オープンフィールド、モリス水迷路）および生化学・分子評価により、コリンエステラーゼ活性、抗酸化防御、酸化・ニトロ化ストレス、炎症性サイトカイン、アミロイドβ蓄積、タウ過リン酸化、神経伝達物質恒常性、BDNF/TrkB関連シナプス可塑性への効果を解析した。"
+        "title_ja": "高糖诱导的外泌体circRNA_DLGAP4通过稳定m调节巨噬细胞极化",
+        "summary_ja": "高グルコース誘導性のエクソソームcircRNA_DLGAP4が、m6A修飾を安定化させることでマクロファージ極性化を調節するという研究。糖尿病性腎症（DKD）は慢性炎症と進行性線維化を特徴とする。メサンギウム細胞（MCs）はエクソソームを介して免疫細胞と活発に通信するが、DKD進行におけるマクロファージ極性化制御やエピトランスクリプトームネットワークへの具体的役割は不明である。"
       },
       {
-        "title": "Tissue-specific consequences of impaired RNA surveillance converge on mitochondrial homeostasis.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126671/",
-        "abstract": "RNA surveillance pathways maintain transcriptome integrity by eliminating aberrant, excess, and non-functional RNAs, yet it remains unclear whether distinct tissues exhibit equivalent requirements for RNA quality control. Here, we investigated the tissue-specific consequences of impaired RNA surveillance using a Drosophila allelic series of the RNA exosome subunit Rrp40. Comparative transcriptomic analyses revealed that neuronal-enriched head tissue and muscle-enriched thorax tissue exhibit largely distinct molecular programs following reduced RNA exosome activity despite disruption of the same RNA surveillance machinery. Antisense RNAs emerged as particularly sensitive targets of RNA exosome dysfunction, accumulating preferentially in neuronal tissue and largely without corresponding changes in overlapping sense transcript abundance, consistent with greater sensitivity of neuronal tissue to impaired RNA surveillance. Although tissue-specific transcriptomic alterations diverged substantially, multiple analyses converged on mitochondrial homeostasis as a shared vulnerability. Reduced RNA exosome activity was associated with widespread dysregulation of nuclear-encoded mitochondrial genes, mitochondrial dynamics pathways, and mitochondrial RNA regulatory programs, accompanied by progressive defects in mitochondrial organization, membrane potential, and ATP production. Progressive mitochondrial dysfunction was accompanied by age-dependent proteostatic stress pathways, including localized accumulation of p62-positive structures and ubiquitinated proteins and increased K48-linked ubiquitination. Together, these findings demonstrate that tissue context shapes the molecular consequences of impaired RNA surveillance while revealing mitochondrial homeostasis as a convergent vulnerability arising from transcriptome instability. More broadly, our findings suggest that distinct tissue-specific defects in RNA regulation converge on common cellular vulnerabilities that ultimately shape tissue homeostasis.",
+        "title": "Therapeutic Nanozyme-Exosome Hybrid Attenuates Oxidative Stress and Neuroinflammation to Promote Regeneration and Functional Recovery after Spinal Cord Injury.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131351/",
+        "abstract": "Spinal cord injury (SCI) often involves extensive secondary damage, which remains a major concern. The accumulation of reactive oxygen species (ROS) creates a pro-inflammatory environment, leading to progressive tissue damage and the activation of reactive astrocytes and fibroblasts, which subsequently contribute to scar (glial and fibrotic) formation. In this study, we investigated the antioxidant efficacy and potential mechanism of action of a zinc-selenium-manganese (Zn-Se-Mn)-based nanozyme (NZY) in an oxidative environment in SCI, a key driver of secondary damage. The NZY was synthesized as a Zn-Se-Mn complex, essential for its enzymatic mimetic activity, and exhibited a particle size of ∼30 nm. Fluorescence, pXRD, SEM-EDX, and SEM further characterized the synthesized NZY. The NZY demonstrated strong superoxide dismutase and catalase-like activity and showed excellent biocompatibility. To achieve sustained release and improve tissue penetration, the NZY was loaded into milk-derived exosomes (NZY-L-Exo). The cytoprotective effects of the NZY and NZY-L-Exo against oxidative stress were evaluated in macrophage cells by ROS quantification, and NF-кB nuclear localization by immunoassay, and in N2A cells using a neurite outgrowth assay. Sustained release and tissue distribution were confirmed using in vivo imaging system analysis. In a mouse SCI contusion model, NZY-L-Exo treatment significantly reduced the expression of pro-inflammatory cytokines (TNF-α, IL-1β, IL-6, and CCL3), demonstrating a strong inhibitory effect on oxidative and inflammatory signaling. The neutrophil-mediated reduction in oxidative stress was confirmed using neutrophil and endothelial markers, MPO/CD31. The tight junction markers ZO-1 and occludin, analyzed by immunohistochemistry, suggest that NZY-L-Exo protects against oxidative stress-induced disruption of the blood-spinal cord barrier (BSCB). The improved axonal regeneration in the glial and fibrotic scar was confirmed in the NZY-L-Exo-treated condition. Further, locomotor functional recovery was observed in the NZY-L-Exo-treated mice. Thus, we conclude that NZY-L-Exo shows promising therapeutic potential for SCI treatment in the mouse model.",
         "source": "PubMed",
-        "doi": "10.1261/rna.081310.126",
+        "doi": "10.1021/acsami.6c23322",
         "keyword": "Exosomes",
-        "title_ja": "RNA監視機構の障害による組織特異的な影響はミトコンドリア恒常性に収束する。",
-        "summary_ja": "RNA surveillanceは異常・過剰・非機能性RNAを除去しトランスクリプトームの完全性を保つが、組織間でのRNA品質管理要求の差異は不明である。本研究ではRNA exosomeサブユニットRrp40のDrosophilaアレルシリーズを用い、RNA surveillance障害の組織特異的影響を検討した。比較トランスクリプトーム解析により、RNA exosome活性低下時、神経 enriched な頭部組織と筋 enriched な胸部組織は同一機構の障害にもかかわらず大きく異なる分子プログラムを示した。アンチセンスRNAは特に感受性の高い標的となり、神経組織で優先的に蓄積し、センス転写産物量の変化を伴わなかった。組織特異的変化は大きく異なる一方、複数解析はミトコンドリア恒常性が共通の脆弱性であることを示した。RNA exosome活性低下は核コードミトコンドリア遺伝子、ミトコン"
+        "title_ja": "治療用ナノ酵素-エクソソームハイブリッドは酸化ストレスと神経炎症を軽減し、脊髄損傷後の再生と機能回復を促進する。",
+        "summary_ja": "脊髄損傷（SCI）では二次損傷が問題となる。本研究では、抗酸化作用を持つ亜鉛-セレン-マンガン（Zn-Se-Mn）系ナノザイム（NZY、約30nm）を合成し、スーパーオキシドジスムターゼ様・カタラーゼ様活性と生体適合性を確認した。持続放出と組織浸透性向上のためNZYを乳由来エクソソームに搭載した（NZY-L-Exo）。マクロファージやN2A細胞でROS低減・NF-κB核移行抑制・神経突起伸長を確認し、in vivoイメージングで持続放出と組織分布を検証した。マウスSCI挫傷モデルでNZY-L-Exoは炎症性サイトカイン（TNF-α、IL-1β、IL-6、CCL3）を有意に抑制し、MPO/CD31解析で好中球介在性酸化ストレス軽減、ZO-1・オクルディン解析で血液脊髄関門保護を示した。グリア性・線維性瘢痕における軸索再生と運動機能回復も認め、NZY-L-ExoはSCI治療に有望である。"
+      },
+      {
+        "title": "Exosome Dosages in Regenerative Dentistry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130744/",
+        "abstract": "Among cell-free regenerative approaches, exosomes have garnered substantial attention due to their capacity to replicate the paracrine effects of stem cells while mitigating the risks associated with cell-based therapies. Despite rapid progress in exosome production, characterisation, and delivery, a critical barrier to clinical translation remains the lack of standardised and biologically justified dosing strategies.",
+        "source": "PubMed",
+        "doi": "10.3290/j.ohpd.c_2845",
+        "keyword": "Exosomes",
+        "title_ja": "再生歯科におけるエクソソームの投与量",
+        "summary_ja": "本論文は、細胞を用いない再生医療アプローチの一つとして注目されるエクソソームについて論じている。エクソソームは幹細胞のパラクライン効果を再現しつつ、細胞療法に伴うリスクを軽減できる点から関心を集めている。エクソソームの産生・特性評価・デリバリー技術は急速に進歩しているものの、臨床応用への重大な障壁として、標準化され生物学的に正当化された投与量戦略が欠如している点が残されている。"
       }
     ],
     "農学": [],
@@ -134,5 +242,5 @@
     "産業": [],
     "ビジネス": []
   },
-  "summary": "本日の注目5トピック：\n\n1. **TRPP2によるPD-1耐性機序**：TRPP2がPD-L1を安定化しエクソソーム放出を促進、頭頸部癌の抗PD-1耐性に寄与。免疫チェックポイント阻害薬抵抗性の新規バイオマーカー・治療標的として重要。\n\n2. **大腸癌肝転移のニッチ形成**：転移は腫瘍到達前から始まる多段階プロセスで、原発腫瘍由来エクソソームが肝前転移ニッチを形成。精密治療への転換が期待される。\n\n3. **乳癌へのエクソソームDDS**：生体適合性・低免疫原性を活かしたdrug deliveryの可能性。工学課題と臨床実装の障壁を整理し、実用化への道筋を示す。\n\n4. **植物由来exosome様ナノ粒子**：白花蛇舌草由来HELNsが大腸炎を軽減し腸内細菌叢を改善。経口投与可能な新規治療素材として注目。\n\n5. **骨格筋sEV放出のredox制御**：分化状態がROS依存性sEV放出を規定。筋恒常性維持と全身代謝連関の理解に貢献。\n\n共通テーマとして、エクソソーム/sEVが診断・治療両面で急速に注目されており、がん免疫・転移・炎症性疾患への応用が進む。"
+  "summary": "**注目すべき5トピック**\n\n1. **NK細胞輸注とCpG併用（血液悪性腫瘍）**：移植後NK DLIにCpGを加える戦略は、再発抑制と生存改善を狙う免疫療法の新機軸。ランダム化比較による検証が今後の鍵。\n\n2. **TRPP2によるPD-L1安定化とエクソソーム排出（頭頸部癌）**：抗PD-1抵抗性の機序解明として重要。TRPP2阻害がPD-L1のエクソソーム輸送を断ち、免疫療法感受性を回復する可能性。\n\n3. **クルクモールによるIDO1阻害とNK細胞再活性化（子宮頸癌）**：天然化合物が免疫抑制微小環境を解除し抗PD-L1療法を増強。併用療法の臨床開発が期待される。\n\n4. **無認可エクソソーム治療のDTC市場拡大（米国）**：587クリニック・355事業者という実態は規制上の重大な警鐘。有効性・安全性の科学的検証と規制整備が急務。\n\n5. **ナノザイム-エクソソームハイブリッド（脊髄損傷）**：酸化ストレスと神経炎症を同時に標的とする新規治療コンセプト。二次損傷抑制による機能回復への橋渡し研究として注目。\n\n以上、免疫療法の抵抗性機序解明と新規治療開発、および未規制製品の安全性確保が本日の主要潮流である。"
 }

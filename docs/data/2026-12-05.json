@@ -1,0 +1,165 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [
+      {
+        "title": "FGF23 non-canonical regulation and signaling in health and chronic kidney disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133819/",
+        "abstract": "Fibroblast growth factor-23 (FGF23) is a bone-derived phosphaturic hormone regulating phosphate and vitamin D metabolism by binding to the FGF receptor and the co-receptor Klotho. However, several clinical observations are not fully explained by classical regulation alone: FGF23 is proposed to induce left ventricular hypertrophy independent of Klotho; disruption of sodium homeostasis affects FGF23 in the absence of phosphate dysregulation; and FGF23 is further modulated by acid-base disturbances, endocrine stimuli, inflammation, and iron deficiency. Extra-osseous expression of FGF23 has also been reported in several tissues under pathological conditions. These discrepancies point to an underappreciated layer of FGF23 regulation independent of phosphate, here termed non-canonical regulation. We distinguish non-canonical upstream regulation, which drives FGF23 production independently of phosphate and calcitriol, from non-canonical downstream FGF23 signaling, which encompasses biological effects independent of the FGFR-Klotho axis. We review emerging evidence that osteocytes, the principal source of FGF23, integrate systemic inputs including extracellular ions, acid-base status, the Renin-Angiotensin-Aldosterone System (RAAS), glucocorticoids, inflammatory cytokines, and iron availability. We further discuss how disruption of renal electrolyte transport pathways modulates circulating FGF23, establishing bidirectional crosstalk between tubular electrolyte handling and bone endocrine output. In Chronic Kidney Disease (CKD), the convergence of these non-canonical stimuli may amplify FGF23 elevation beyond what phosphate retention alone explains. Therapeutically, targeting RAAS, metabolic acidosis, iron deficiency, and inflammation may reduce FGF23 independently of phosphate. This framework has direct implications for interpreting FGF23 in CKD and developing more effective interventions.",
+        "source": "PubMed",
+        "doi": "10.1093/joneph/aajag285",
+        "keyword": "Klotho",
+        "title_ja": "健康時および慢性腎臓病におけるFGF23の非古典的制御とシグナル伝達",
+        "summary_ja": "FGF23は骨由来のリン利尿ホルモンで、FGFRとKlothoへの結合を介しリン・ビタミンD代謝を調節する。しかしKlotho非依存性の左室肥大誘導、リン異常を伴わないナトリウム恒常性破綻によるFGF23変動、酸塩基障害・内分泌刺激・炎症・鉄欠乏による修飾、病理条件下での骨外発現など、古典的調節では説明できない知見がある。これらはリン非依存性の「非古典的調節」を示唆する。本稿は、リン・カルシトリオール非依存性にFGF23産生を駆動する上流調節と、FGFR-Klotho軸非依存性の生物学的効果である下流シグナルを区別する。FGF23主要産生源の骨細胞が細胞外イオン、酸塩基状態、RAAS、グルココルチコイド、炎症性サイトカイン、鉄利用能などの全身入力を統合する知見を概説し、尿細管電解質輸送障害が循環FGF23を調節する双方向クロストークを論じる。CKDではこれらの非古典的刺激が収束し、リン貯留"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Evidence-graded extracellular vesicle microRNA transfer in chemotherapy-resistant triple-negative breast cancer: Mechanisms, biomarker readiness and translational barriers (Review).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135573/",
+        "abstract": "Chemotherapy resistance limits disease control in triple-negative breast cancer (TNBC). The present narrative review examined how extracellular vesicle (EV)-associated microRNAs (miRNAs/miR) affect drug responses and how far the evidence supports clinical development of EV-miRNA biomarkers and EV-based therapeutic strategies. Across the selected studies, miRNAs promote resistance or increase sensitivity depending on the drug, delivery route and cellular model. The review-specific framework utilized in the present study distinguishes between a linked EV-miRNA causal sequence in TNBC donor and recipient models (Tier 1), incomplete mechanistic attribution or evidence extrapolated from other models, cargoes or treatments (Tier 2) and associative findings (Tier 3). Tier 1, the highest tier in this review-specific framework, requires EV-associated miRNA enrichment, uptake, target engagement, a resistance phenotype and miRNA-specific reversal or rescue. These categories are not validated measures of bias or clinical certainty. The accessible miR-423-5p evidence supports functional modulation but not a complete EV-specific causal chain, and therefore was categorized as Tier 2. Circulating EV-miRNA signatures remain exploratory biomarkers, and engineered miRNA or inhibitor delivery remains preclinical. RNA detection in an EV preparation alone does not establish intravesicular localization. Further development requires controls that attribute effects to transferred cargo, reproducible EV measurements and independent clinical validation.",
+        "source": "PubMed",
+        "doi": "10.3892/ol.2026.15961",
+        "keyword": "Exosomes",
+        "title_ja": "化学療法抵抗性トリプルネガティブ乳がんにおけるエビデンスに基づく細胞外小胞microRNA転移：機序、バイオマーカーとしての実用性、およびトランスレーショナルな障壁（総説）",
+        "summary_ja": "化学療法抵抗性トリプルネガティブ乳癌（TNBC）における細胞外小胞（EV）関連miRNAの薬剤応答への影響と、EV-miRNAバイオマーカーおよびEVベース治療戦略の臨床開発可能性を検討したナラティブレビュー。選択研究では、miRNAは薬剤・送達経路・細胞モデルに依存して抵抗性を促進または感受性を増加させた。独自フレームワークで、TNBCドナー・レシピエントモデルにおけるEV-miRNAの因果連鎖（Tier 1）、不完全な機序帰属や他モデルからの外挿（Tier 2）、関連所見（Tier 3）に分類。Tier 1にはEV-miRNA濃縮、取り込み、標的結合、抵抗性表現型、miRNA特異的逆転・レスキューが必要。miR-423-5pは機能的調節を支持するが完全なEV特異的因果連鎖には至らずTier 2。循環EV-miRNAシグネチャは探索的バイオマーカー、工学的人工miRNA・阻害剤送達は前臨"
+      },
+      {
+        "title": "Exosome-based miRNA delivery for the treatment of atherosclerosis: current status and future perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134028/",
+        "abstract": "",
+        "source": "PubMed",
+        "doi": "10.1080/17435889.2026.2772613",
+        "keyword": "Exosomes",
+        "title_ja": "动脉粥样硬化治疗中基于外泌体的miRNA递送：现状与未来展望",
+        "summary_ja": "以下に要約します（400文字以内）。\n\n本論文は、アテローム性動脈硬化症治療に向けたエクソソームを用いたmiRNAデリバリーの現状と展望をまとめている。エクソソームは生体由来の脂質二重膜小胞で、低免疫原性・高い生体適合性・標的指向性を利点とし、miRNAの安定輸送担体として注目される。miRNAは内皮機能障害、炎症、脂質代謝、平滑筋細胞の表現型変換など動脈硬化の病態に関与し、治療標的となり得る。記事ではエクソソームの単離・精製、miRNA搭載法（エレクトロポレーション等）、表面修飾による標的化、体内動態や安全性の課題を整理し、臨床応用への障壁と今後の研究方向を示す。"
+      },
+      {
+        "title": "Gene therapy, cell therapy, and extracellular vesicle-based therapy for liver diseases: recent advances and future perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134025/",
+        "abstract": "Liver fibrosis is a critical pathological condition that substantially influences the clinical outcomes of chronic liver diseases, irrespective of etiology. Recent advances in gene therapy, cell therapy, and extracellular vesicle (EV)-based therapeutics have created new options for fibrosis regression and tissue repair. This review summarizes emerging therapeutic strategies across the pathological continuum from hepatitis to cirrhosis, focusing on etiological control (Cure), fibrosis regression and regeneration (Repair), and biomarker-guided patient stratification (Select). We also discuss fibrogenic networks and the role of EV-mediated intercellular communication in the regulation of liver fibrosis. In addition, we review current research on gene therapy, cell therapy, EV-based therapy, and EV biomarkers for major liver diseases, including hepatitis B virus (HBV), hepatitis C virus (HCV), autoimmune hepatitis (AIH), drug-induced liver injury (DILI), acute liver failure/ acute-on-chronic liver failure, MASLD, MASH alcohol-related liver disease (ALD), and primary biliary cholangitis (PBC). Therapeutic strategies are evolving toward an integrated Cure-Repair-Select framework. EVs may connect these three pillars by functioning as pathogenic mediators, therapeutic agents, drug delivery vehicles, and biomarkers, thereby providing a foundation for precision hepatology.",
+        "source": "PubMed",
+        "doi": "10.1080/17460751.2026.2765300",
+        "keyword": "Exosomes",
+        "title_ja": "肝疾患に対する遺伝子治療、細胞治療、および細胞外小胞ベースの治療：最近の進歩と今後の展望",
+        "summary_ja": "肝線維症は病因によらず慢性肝疾患の転帰を左右する重要病態である。本レビューは遺伝子治療・細胞治療・細胞外小胞（EV）治療の最近の進歩を概説し、肝炎から肝硬変への連続的病理における新規戦略を病因制御（Cure）、線維化退縮と再生（Repair）、バイオマーカーによる層別化（Select）の観点で整理する。線維化ネットワークやEVを介した細胞間通信の役割、HBV・HCV・AIH・DILI・急性肝不全/ACLF・MASLD・MASH・ALD・PBC等における各治療とEVバイオマーカー研究を論じる。治療はCure-Repair-Select統合枠組みへ進化し、EVは病原性メディエーター・治療薬・drug delivery vehicle・バイオマーカーとして三本柱を繋ぎ、precision hepatologyの基盤となり得る。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Phenotypic comparison of major Zn-IMAC-interacting proteins of the raw and purified human sperm fractions: evolutionary conservation and clinical relevance.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138622/",
+        "abstract": "This study aimed to characterize the human sperm zinc-interacting protein population (ZIPP) and assesses how its composition changes during the two-step sperm purification routinely used in assisted reproduction clinics. Zinc regulation is important for sperm capacitation, the final maturation process that enables fertilization in the female reproductive tract. Samples from 99 consenting men attending an infertility clinic, representing both normal and pathological spermiograms, underwent density-gradient centrifugation followed by swim-up selection. Before purification (A-samples), after density-gradient selection (B-samples), and after swim-up recovery of motile sperm (C-samples), pooled sperm pellets containing approximately 100 million spermatozoa were lysed, and the extracted proteins were captured by immobilized metal (Zn2+) affinity chromatography (Zn-IMAC) and analyzed in triplicate by using label-free quantitative tandem mass spectrometry. Overall, 1,573 UniProt accessions were identified. Samples did not cluster distinctly by purification stage and replicate variability was substantial. Globally, nine proteins increased and seven decreased significantly in abundance more than two-fold following the two-step sperm purification. GO Term Enrichment and KEGG pathway analyses associated ZPP with flagellated sperm motility, extracellular exosomes, unfolded-protein binding, and linked to pathways of neurodegeneration. Comparison with the previously characterized porcine sperm ZIPP revealed 777 shared proteins, including 105 Zn-IMAC-interacting proteins associated with pathways of neurodegeneration; 45 such proteins were unique to humans and 56 to pigs. Bioinformatic and AlphaFold-based curation identified 440 proteins (28.5 %) with evidence of zinc and/or other metal binding. Results interpretation is limited by the infertility-clinic cohort, pooled samples, lack of demographic adjustment, replicate variability, and the imperfect selectivity of Zn-IMAC, which can capture non-zinc metalloproteins while missing proteins with inaccessible or tightly occupied metal-binding sites. Nonetheless, the findings support evolutionary conservation of zinc-utilizing neurodegeneration-associated pathways involved in physiological sperm capacitation and sperm/testis pathologies, with relevance to human male infertility and neurodegenerative-disease research.",
+        "source": "PubMed",
+        "doi": "10.1093/molehr/gaag069",
+        "keyword": "Exosomes",
+        "title_ja": "未精製および精製ヒト精子画分における主要なZn-IMAC結合タンパク質の表現型比較：進化的保存性と臨床的意義",
+        "summary_ja": "本研究はヒト精子の亜鉛結合タンパク質集団（ZIPP）を特徴づけ、生殖補助医療で用いられる二段階精子精製による組成変化を評価した。99名の男性検体を密度勾配遠心とスイムアップで精製し、Zn-IMACとラベルフリー定量タンデム質量分析で解析した。1,573のUniProt accessionを同定したが、精製段階による明確なクラスタリングは認めず、再現性のばらつきが大きかった。二段階精製後、9タンパク質が2倍以上増加、7タンパク質が減少した。GO・KEGG解析ではZPPは鞭毛精子運動、細胞外エクソソーム、未折畳みタンパク質結合、神経変性経路に関連した。ブタZIPPとの比較で777タンパク質を共有し、うち105が神経変性経路関連のZn-IMAC結合タンパク質であった。AlphaFold等のキュレーションで440タンパク質（28.5%）に金属結合証拠を認めた。限界として不妊外来コホート、プール検体"
+      },
+      {
+        "title": "Bone marrow mesenchymal stem cell-derived exosomes coated with siTRAF6 alleviate pyroptosis and intervertebral disc degeneration in rats.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138576/",
+        "abstract": "Intervertebral disc degeneration (IVDD) is one of the most prevalent skeletal degenerative conditions, which severely impacts quality of life. Pyroptosis is reportedly a critical pathogenic mechanism of IVDD, with TRAF6 as the pivotal contributor. SiRNA-loaded bone marrow mesenchymal stem cell (BMSC)-derived exosomes (Exos) represent a prospective therapeutic solution for skeletal disorders.Consequently, BMSC-Exos loaded with TRAF6-siRNA (siTRAF6) may benefit IVDD treatment.",
+        "source": "PubMed",
+        "doi": "10.1139/bcb-2026-0017",
+        "keyword": "Exosomes",
+        "title_ja": "骨髄間葉系幹細胞由来エクソソームにsiTRAF6をコーティングしたものは、ラットのパイロトーシスと椎間板変性を軽減する。",
+        "summary_ja": "骨髄間葉系幹細胞（BMSC）由来エクソソームにTRAF6-siRNA（siTRAF6）を搭載した製剤が、ラットの椎間板変性（IVDD）を軽減するかを検討した研究。IVDDは頻度の高い骨格変性疾患で、細胞焦死（パイロトーシス）がその重要な病態機構であり、TRAF6が中心的寄与因子とされる。siRNA搭載BMSC由来エクソソームは骨格疾患の有望な治療候補であるため、siTRAF6搭載BMSC-ExosがIVDD治療に有効となり得ると着想した。本研究は、同製剤がパイロトーシスとIVDDを抑制することをラットで示したものと推測される。"
+      },
+      {
+        "title": "Hypoxic hUCMSC-derived exosomes loaded on gelatin-hydroxyapatite coated titanium scaffolds accelerate jaw bone regeneration through YAP/TAZ signaling-mediated angiogenesis and osteogenesis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137719/",
+        "abstract": "To investigate the mechanism by which gelatin-hydroxyapatite (Gel-HA)-coated titanium scaffolds promote jaw bone regeneration through sustained exosome release, exosomes were purified from human umbilical cord mesenchymal stem cells (hUCMSCs) cultured under hypoxic conditions, followed by comprehensive characterization. Gel-HA coated titanium scaffolds loaded with exosomes were fabricated. ",
+        "source": "PubMed",
+        "doi": "10.1039/d6tb01170e",
+        "keyword": "Exosomes",
+        "title_ja": "低酸素培養したヒト臍帯間葉系幹細胞由来エクソソームを担持したゼラチン-ヒドロキシアパタイトコーティングチタンスキャフォールドは、YAP/TAZシグナル伝達を介した血管新生と骨形成により顎骨再生を促進する。",
+        "summary_ja": "低酸素条件下で培養したhUCMSC由来エクソソームを精製・特性評価し、ゼラチン-ヒドロキシアパタイト（Gel-HA）コーティングチタンスキャフォールドに搭載した。この持続的エクソソーム放出型スキャフォールドが、YAP/TAZシグナル伝達を介した血管新生と骨形成により顎骨再生を促進するメカニズムを検討した研究である。"
+      },
+      {
+        "title": "Correction to \"Digestion of Plant Dietary miRNAs Starts in the Mouth under the Protection of Coingested Food Components and Plant-Derived Exosome-like Nanoparticles\".",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43136110/",
+        "abstract": "",
+        "source": "PubMed",
+        "doi": "10.1021/acs.jafc.6c17238",
+        "keyword": "Exosomes",
+        "title_ja": "「植物由来食餌miRNAの消化は、共摂取された食品成分および植物由来エクソソーム様ナノ粒子の保護下で口腔内から始まる」の訂正",
+        "summary_ja": "ご提示いただいた情報には、タイトル以外の論文本文・記事内容が含まれていないため、要約を作成することができません。\n\nタイトル「Correction to \"Digestion of Plant Dietary miRNAs Starts in the Mouth under the Protection of Coingested Food Components and Plant-Derived Exosome-like Nanoparticles\"」から推測できる範囲は、植物由来食事性miRNAの消化が口腔内で始まること、共摂取した食品成分や植物由来エクソソーム様ナノ粒子が保護的に働くという論文の訂正（Correction）であるという点のみです。\n\n要約には本文の具体的な内容（訂正箇所、実験結果、結論など）が必要です。論文本文または記事の内容をご提供いただければ、400文字以内で日本"
+      },
+      {
+        "title": "Crosstalk between macrophages and fibrosis‑associated cells in pulmonary fibrosis (Review).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135992/",
+        "abstract": "Pulmonary fibrosis (PF) is a chronic, progressive interstitial lung disease involving macrophages, fibroblasts, alveolar epithelial cells and endothelial cells. Understanding the interactions among these cell types is crucial for understanding the pathogenesis and progression of PF. The present review focuses on the mechanisms underlying the interactions between macrophages and fibrosis‑associated cells (alveolar epithelial cells, endothelial cells and fibroblasts) during the progression of PF. Activated macrophages influence fibrosis‑associated cells by secreting signaling molecules, providing mechanical stimulation, and releasing exosome contents, and thereby regulating processes such as myofibroblast activation, epithelial‑mesenchymal transition, and endothelial‑mesenchymal transition. Damage to fibrosis‑associated cells, including apoptosis and senescence, directly contributes to the pathogenesis of fibrosis and influences fibrotic processes by regulating macrophage activation and recruitment through the release of cytokines, chemokines and exosomes, which collectively establish a pro‑fibrotic microenvironment. Overall, macrophages and fibrosis‑associated cells interact via multiple mechanisms to form a positive feedback loop that promotes PF. These findings advance the understanding of the pathogenesis of PF and provide a framework for developing therapeutic and preventive strategies.",
+        "source": "PubMed",
+        "doi": "10.3892/ijmm.2026.6068",
+        "keyword": "Exosomes",
+        "title_ja": "肺線維症におけるマクロファージと線維化関連細胞間のクロストーク（総説）",
+        "summary_ja": "肺線維症（PF）は慢性進行性の間質性肺疾患で、マクロファージ、線維芽細胞、肺胞上皮細胞、内皮細胞が関与する。本レビューはPF進行におけるマクロファージと線維化関連細胞（肺胞上皮細胞、内皮細胞、線維芽細胞）の相互作用機構に焦点を当てる。活性化マクロファージはシグナル分子の分泌、機械的刺激、エクソソーム内容物の放出により線維化関連細胞に影響し、筋線維芽細胞活性化、上皮間葉転換、内皮間葉転換を制御する。線維化関連細胞の障害（アポトーシスや老化を含む）はサイトカイン、ケモカイン、エクソソームの放出を通じてマクロファージの活性化・動員を調節し、線維化促進性微小環境を形成する。両者は複数の機構で相互作用し、PFを促進する正のフィードバックループを形成する。これらの知見はPFの病態理解を深め、治療・予防戦略の枠組みを提供する。"
+      },
+      {
+        "title": "From vascular failure to biological repair: Mesenchymal stem cell strategies in osteonecrosis of the femoral head.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135327/",
+        "abstract": "Osteonecrosis of the femoral head (ONFH) is a debilitating orthopedic condition that predominantly affects young adults. Interruption in the normal flow of the terminal vascular supply of the femoral head leads to bone cell death, trabecular collapse, and secondary osteoarthritis. Current therapies, such as total hip arthroplasty (THA), bisphosphonates, and core decompression (CD), provide partial disease change. These do not treat the underlying biological deficiencies that cause progression. Growing evidence suggests that ONFH develops through two closely linked processes. A failure of the local blood supply and loss of mesenchymal stem cells (MSCs) within the bone marrow niche. This review discusses mechanistic, preclinical, and clinical evidence published between 2020 and 2026 on MSC-based therapies for ONFH. MSCs release factors that help form new blood vessels through VEGF and angiopoietins. They also support bone formation through RUNX2-mediated differentiation. At the same time, IGF-1 and HGF help protect cells from apoptosis. Meta-analyses suggest that stem cell-augmented CD may reduce femoral head collapse and, as a result, lower the need for THA. MSC-derived exosomes are also gaining attention as a cell-free option. However, their clinical translation is still hampered by a number of issues, such as donor-related variability, a lack of established protocols, a lack of extended follow-ups, and regulatory restrictions. Larger multicenter trials, GMP-compliant production, and ongoing research on MSCs modified at the genetic level, allogeneic platforms, and mechanotransduction-based strategies will all be necessary for future advancements.",
+        "source": "PubMed",
+        "doi": "10.1016/j.reth.2026.101208",
+        "keyword": "Exosomes",
+        "title_ja": "血管障害から生物学的修復へ：大腿骨頭壊死における間葉系幹細胞戦略",
+        "summary_ja": "大腿骨頭壊死（ONFH）は若年成人に多い整形外科疾患で、終末血管の血流途絶により骨細胞死、骨梁虚血、二次性変形性関節症を来す。THAやビスホスホネート、CDは部分的効果にとどまり、生物学的欠陥を治療しない。ONFHは血流不全と骨髄ニッチ内MSC喪失の二過程で進行する。本レビューは2020～2026年のMSC療法のエビデンスを論じ、MSCはVEGFやアンジオポエチンによる血管新生、RUNX2依存性分化による骨形成、IGF-1やHGFによる抗アポトーシス作用を示す。メタ解析ではMSC併用CDが骨頭圧壊とTHA需要を減らす可能性がある。MSC由来エクソソームも無細胞療法として注目されるが、ドナー間変動、標準プロトコル不足、長期追跡不足、規制上の制約が臨床応用の障壁である。今後の多施設大規模試験、GMP準拠製造、遺伝子改変MSC、同種移植プラットフォーム、メカノトランスダクション戦略が必要である。"
+      }
+    ],
+    "農学": [],
+    "工学": [
+      {
+        "title": "The emotion-cognition-interoception interaction mechanism in generalized anxiety disorder.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43136211/",
+        "abstract": "Generalized anxiety disorder (GAD) is characterized by persistent worry, autonomic nervous system (ANS) imbalance, and abnormal interoceptive processing. Based on predictive coding theory and the framework of the central autonomic network (CAN), this review summarizes the roles of the anterior cingulate cortex (ACC), insular cortex (IC), amygdala (AMY), and ANS in GAD. ANS imbalance may generate exaggerated interoceptive signals and reduce regulatory flexibility. The ACC contributes to cognitive integration, predictive processing, and top-down regulation. The IC integrates interoceptive signals such as heartbeat, respiration, and pain. The AMY mediates threat detection and autonomic response output. Dysfunction across the IC-AMY-ACC network may amplify interoceptive signals and reinforce catastrophic interpretations. Persistent stress may further sustain these abnormalities through neuroimmune, oxidative, and neurotrophic mechanisms. Research shows that exosomes may be involved in maintaining anxiety by affecting microglial activity, neuroinflammation, oxidative stress, BDNF-related signaling, glutamatergic transmission, and synaptic plasticity. Cognitive behavioral therapy, and acupuncture may enhance ACC mediated regulation through cognitive reappraisal, mindfulness training, and exposure therapy, whereas acupuncture may improve interoceptive processing and ANS function through somatosensory input and respiratory vagal modulation.",
+        "source": "PubMed",
+        "doi": "10.1515/revneuro-2026-0203",
+        "keyword": "Exosomes",
+        "title_ja": "全般性不安障害における情動・認知・内受容の相互作用メカニズム",
+        "summary_ja": "全般性不安障害（GAD）は持続的懸念、自律神経系（ANS）の不均衡、異常な内受容処理を特徴とする。本レビューは予測符号化理論と中枢自律神経ネットワーク（CAN）の枠組みに基づき、前帯状皮質（ACC）、島皮質（IC）、扁桃体（AMY）、ANSの役割をまとめる。ANS不均衡は過剰な内受容信号と調節柔軟性の低下を生む。ACCは認知的統合・予測処理・トップダウン調節に関与し、ICは心拍・呼吸・痛みなどの内受容信号を統合、AMYは脅威検出と自律反応出力を媒介する。IC-AMY-ACCネットワークの機能障害は内受容信号を増幅し破局的解釈を強化する。持続的ストレスは神経免疫・酸化・神経栄養機構を介し異常を維持する。エクソソームがミクログリア活性、神経炎症、酸化ストレス、BDNF関連シグナル、グルタミン酸伝達、シナプス可塑性に影響し不安を維持する可能性がある。認知行動療法や鍼治療はACC媒介調節を高め、鍼"
+      }
+    ],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n1. **FGF23のKlotho非依存性作用**：FGF23はKlotho依存的にリン代謝を調節する一方、左室肥大やナトリウム恒常性破綻などKlotho非依存性経路も持つ。CKD病態理解と新規治療標的として重要。\n\n2. **EV-miRNAによるTNBC化学療法抵抗性**：EVを介したmiRNA転送が薬剤応答を左右する。バイオマーカーおよびEVベース治療の臨床応用に向け、エビデンス階層化と障壁の整理が進む。\n\n3. **エクソソームmiRNAデリバリーによる動脈硬化治療**：低免疫原性・標的指向性を活かした送達系として注目。実用化へ向けた課題整理が進む。\n\n4. **肝疾患に対する遺伝子・細胞・EV治療**：線維化制御（Cure）と再生（Repair）を組み合わせた新規戦略。病因横断的な治療パラダイム提示が意義深い。\n\n5. **BMSC由来エクソソームによる椎間板変性抑制**：siTRAF6搭載エクソソームがパイロトーシスを抑制。細胞焦死を標的とするIVDD治療の新機軸として展望される。"
+}

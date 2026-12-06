@@ -1,0 +1,106 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Gamma-delta T cells in neuroblastoma: Exploiting MHC-independent recognition to overcome the barriers of high-risk disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43038762/",
+        "abstract": "Neuroblastoma is the most frequent extracranial solid tumor in children and the main cause of early childhood cancer deaths. Relapse occurs in more than half of high-risk patients despite rigorous multimodal therapy, and four-year overall survival in relapsed disease is approximately 20%. Anti-GD2 monoclonal antibodies and GD2-directed CAR T cell treatment have advanced the field, although neither has eliminated neuroblastoma's immune resistance. Current immunotherapy has three interrelated challenges. GD2 heterogeneity lets antigen-negative subclones escape and cause recurrence. Inhibitory cytokines, regulatory T cells, and myeloid-derived suppressor cells dominate the TME. MHC class I downregulation frequently renders traditional αβ T cell methods ineffective, even with the target antigen present. Gamma-delta (γδ) T cells offer a distinct mechanism. They recognize tumor targets without antigen presentation by sensing stress-induced ligands through NKG2D and DNAM-1 and phosphoantigens through butyrophilin proteins BTN3A1 and BTN2A1. This recognition holds regardless of MHC class I status. In conjunction with anti-GD2 antibodies, CD16 expression boosts antibody-dependent cellular cytotoxicity. In neuroblastoma lesions, γδ T cells are the primary antitumoral fraction in tumor-infiltrating lymphocyte products, indicating compatibility with the disease's immune system. This study examines neuroblastoma immunotherapy failure mechanisms and innovative γδ T cell platforms, such as non-engineered allogeneic products, composite γδ T plus NK cell techniques, and CAR- and AbTCR-modified designs. A biomarker-driven patient selection paradigm and product standardization, in vivo persistence, and TME suppression are examined. NCT05400603, the first trial of adoptive transfer of ex vivo-expanded allogeneic γδ T cells in a population that includes pediatric neuroblastoma patients, is crucial for proving the mechanism.",
+        "source": "PubMed",
+        "doi": "10.1016/j.tranon.2026.103122",
+        "keyword": "NK cell therapy",
+        "title_ja": "神経芽腫におけるガンマデルタT細胞：MHC非依存性認識を活用した高リスク疾患の障壁克服",
+        "summary_ja": "神経芽腫は小児で最多の頭蓋外固形腫瘍で、高リスク例の半数以上が再発し、再発時の4年全生存率は約20%である。抗GD2抗体やGD2 CAR-Tは進展をもたらしたが免疫抵抗性は残る。課題はGD2不均一性による抗原陰性クローンの逃避、抑制性サイトカイン・制御性T細胞・骨髄由来抑制細胞が優位なTME、MHCクラスI発現低下によるαβT細胞療法の無効化である。γδT細胞はNKG2DやDNAM-1を介したストレス誘導リガンド、BTN3A1/BTN2A1を介したホスホ抗原を認識し、MHC非依存的に腫瘍を攻撃する。CD16発現により抗GD2抗体併用でADCCも増強する。神経芽腫病変ではTIL中の主要な抗腫瘍分画がγδT細胞であり親和性が高い。本稿は非遺伝子改変同種γδT、γδT+NK併用、CAR/AbTCR修飾などの新規プラットフォームと、バイオマーカー選択、標準化、生体内持続性、TME抑制を論じる。小児"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Integrating network pharmacology, single-cell transcriptomics, and in silico knockout to explore the potential mechanism of taohong siwu decoction in osteoporosis: A computational approach focusing on the CXCL chemokine signaling axis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976568/",
+        "abstract": "Osteoporosis causes irreversible bone loss and microstructural damage, and elevates fracture risk, imposing a heavy public health burden on elderly and postmenopausal women. Conventional therapies have adverse side effects and poor compliance, and largely ignore bone marrow immune homeostasis. Taohong Siwu Decoction, a classic blood-activating herbal formula, promotes mesenchymal stem cell osteogenesis via Vascular Endothelial Growth Factor-activated Focal Adhesion Kinase signaling; however, its immunomodulatory mechanism against osteoporosis remains unclear.",
+        "source": "PubMed",
+        "doi": "10.1016/j.compbiolchem.2026.109521",
+        "keyword": "NK cell therapy",
+        "title_ja": "ネットワーク薬理学、単一細胞トランスクリプトミクス、およびインシリコノックアウトを統合して、骨粗鬆症における桃紅四物湯の潜在的メカニズムを探索する：CXCLケモカインシグナル軸に焦点を当てた計算的手法",
+        "summary_ja": "本論文は、骨粗鬆症に対する桃紅四物湯の免疫調節機構を、ネットワーク薬理学、単一細胞トランスクリプトミクス、in silicoノックアウトを統合した計算手法で解明することを目的とする。骨粗鬆症は不可逆的な骨量減少と微小構造障害を引き起こし、高齢者や閉経後女性に重い公衆衛生負担を与える。従来療法は副作用や服薬遵守の問題があり、骨髄免疫恒常性を軽視している。桃紅四物湯はVEGF活性化FAKシグナルを介し間葉系幹細胞の骨形成を促進するが、抗骨粗鬆症免疫調節機構は未解明である。本研究はCXCLケモカインシグナル軸に着目する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Exosomal proteomic profiling from specimen-derived blood reveals enriched prognostic biomarkers in colorectal cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43068536/",
+        "abstract": "Additional biomarkers are needed to improve prognostic assessment and support individualized clinical management in colorectal cancer (CRC). This study aimed to identify exosomal proteins enriched in specimen-derived blood and explore their prognostic relevance in CRC.",
+        "source": "PubMed",
+        "doi": "10.1016/j.tranon.2026.103129",
+        "keyword": "Exosomes",
+        "title_ja": "検体由来血液のエクソソームプロテオミクスプロファイリングにより、大腸がんにおける予後バイオマーカーの濃縮が明らかになった。",
+        "summary_ja": "大腸癌（CRC）の予後評価と個別化臨床管理の改善には新たなバイオマーカーが必要である。本研究は、検体由来血液中に濃縮されたエクソソームタンパク質を同定し、CRCにおける予後的意義を探索することを目的とした。エクソソームプロテオミクスプロファイリングにより、予後バイオマーカーとして有用なタンパク質の同定を目指す研究である。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+        "abstract": "Exosomal microRNAs (miRNAs) play an important role in the development of autoimmune diseases and the regulation of immune responses. Exosomes are biologically active extracellular vesicles that facilitate intercellular communication by transferring lipids, miRNAs and proteins between cells. MiRNAs play essential roles in maintaining physiological homeostasis by regulating gene expression, immune cell differentiation, inflammatory signaling, and immune tolerance. Dysregulated miRNA expression or function may contribute to autoimmune disorders, including multiple sclerosis, type 1 diabetes mellitus, rheumatoid arthritis, as well as systemic lupus erythematosus. Disease-associated miRNA profiles are being explored for their potential use in disease prediction, diagnosis, prognosis, and monitoring treatment responses. Combined with clinical and molecular indicators, these profiles may improve differential diagnosis and distinguish diseases with overlapping clinical manifestations. The selective packaging of miRNAs into exosomes involves complex mechanisms, including sequence motifs, lipid metabolism, and RNA-binding proteins. Their encapsulation within extracellular vesicles may enhance stability in biological fluids, although diagnostic specificity and clinical utility require further validation. This review discusses the therapeutic applications of engineered exosomes, with particular emphasis on miRNA-loaded vesicles, which have demonstrated promising effects in preclinical models by modulating inflammatory pathways and restoring immune homeostasis. however, several challenges must be addressed before their clinical application, including off-target effects, inefficient tissue targeting, variations in vesicle composition, difficulties in large scale production, and concerns regarding reproducibility and regulatory approval. Overcoming these barriers through standardized production, safety assessments and clinical validation is essential for advancing exosome-based miRNA therapies.",
+        "source": "PubMed",
+        "doi": "10.1007/s12026-026-09893-w",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームmiRNAによる自己免疫疾患調節のメカニズムとトランスレーショナルな知見",
+        "summary_ja": "エクソソームmiRNAは細胞間コミュニケーションを媒介し、遺伝子発現や免疫細胞分化、炎症シグナル、免疫寛容を制御する。その発現異常は多発性硬化症、1型糖尿病、関節リウマチ、全身性エリテマトーデスなどの自己免疫疾患に関与する。疾患関連miRNAプロファイルは予測・診断・予後・治療反応モニタリングへの応用が期待され、臨床・分子指標と組み合わせることで鑑別診断の改善が可能である。miRNAのエクソソームへの選択的取り込みには配列モチーフ、脂質代謝、RNA結合タンパク質が関与し、生物学的液中での安定性を高める。本レビューはmiRNA搭載エクソソームの治療応用を論じ、前臨床モデルでの炎症経路調節・免疫恒常性回復効果を示す一方、オフターゲット効果、組織標的化の非効率性、小胞組成の不均一性、大規模生産の困難さ、再現性・規制承認の課題を指摘し、標準化生産・安全性評価・臨床検証の必要性を強調する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Curcumin inhibits angiogenesis in endometriosis by regulating miR-495-3p expression in M2 macrophage-derived sEVs.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976742/",
+        "abstract": "Endometriosis (EMs) is a common and challenging condition affecting women of reproductive age. Local vascularisation of ectopic lesions is a key driver of disease progression, and effective anti-angiogenic therapies remain limited. Curcumin has shown therapeutic efficacy against endometriotic lesions; however, the mechanism underlying its inhibition of angiogenesis remains unclear.",
+        "source": "PubMed",
+        "doi": "10.1016/j.intimp.2026.117615",
+        "keyword": "sEVs",
+        "title_ja": "クルクミンはM2マクロファージ由来sEVにおけるmiR-495-3p発現を調節することにより子宮内膜症の血管新生を阻害する。",
+        "summary_ja": "クルクミンは子宮内膜症（EMs）病変に対し治療効果を示すが、血管新生抑制の機序は不明であった。本研究は、M2マクロファージ由来small extracellular vesicles（sEVs）内のmiR-495-3p発現をクルクミンが調節することで、EMsの血管新生を抑制する機序を明らかにした。異所性病変の局所血管新生は疾患進行の鍵であり、抗血管新生療法は限られている。クルクミンがM2マクロファージ由来sEVsのmiR-495-3pを介して血管新生を阻害することを示し、EMs治療の新たな分子標的としての可能性を提示した。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の注目5トピック：①神経芽腫におけるγδT細胞療法。MHC非依存的な認識機構を活かし、GD2不均一性や抑制性微小環境といった高リスク神経芽腫の免疫抵抗性を克服する可能性があり、既存CAR-Tの限界を補う新戦略として期待される。②桃紅四物湯の骨粗鬆症に対する免疫調節機構を、ネットワーク薬理学・単一細胞解析・in silicoノックアウト統合によりCXCLケモカイン軸を中心に解明する計算研究。漢方の作用機序解明と新規標的同定に寄与する。③大腸癌検体由来血漿エクソソームのプロテオミクス解析。予後バイオマーカーの濃縮的同定により個別化臨床管理の改善が期待される。④自己免疫疾患におけるエクソソームmiRNAの機序・翻訳的知見。多発性硬化症や関節リウマチ等で免疫寛容制御に関与し、診断・治療標的として有望。⑤クルミンの子宮内膜症血管新生抑制機序として、M2マクロファージ由来sEVs内miR-495-3p調節を同定。sEVsを介した新規治療標的の可能性を示す。全体として、エクソソーム/sEVsを介した細胞間コミュニケーションと免疫調節が共通潮流であり、がん・自己免疫・代謝疾患横断的なバイオマーカー・治療応用への展開が今後期待される。"
+}

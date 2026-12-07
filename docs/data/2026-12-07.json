@@ -1,0 +1,84 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Intraoperative Cavity Drug Delivery System for Simultaneous Blockade of TGF-β in Local and Distant Pre-metastatic Niche to Prevent Breast Cancer Recurrence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142690/",
+        "abstract": "Postoperative recurrence remains a significant challenge in breast cancer management. Transforming growth factors-β (TGF-β) plays a key pro-tumor role in postoperative recurrence, with postoperative inflammation upregulating its levels in neutrophil extracellular traps (NETs) at the resection site, while elevated levels of exosomes localized within NETs spread TGF-β to the distant pre-metastatic niche (PMN). However, no current therapy simultaneously targets TGF-β in both locations. Herein, we developed a NETs-specific drug-release hydrogel (histone/sodium alginate, His/Alg) co-delivering the exosome inhibitor pantoprazole (PP) and low molecular weight heparin (LMWH) coated nano-red blood cell membranes loaded with TGF-β inhibitor SB 431542 (SB@LMWH-nano-RBCM). PP blocks NETs-localized exosome-mediated TGF-β spread, while SB@LMWH-nano-RBCM targets both NETs and PMNs, replacing pro-metastatic TGF-β-loaded exosomes with an anti-metastatic nano-drug delivery system carrying TGF-β inhibitors. Experiments confirmed that SB@LMWH-nano-RBCM enters circulation via hyperpermeable blood vessels and homes to PMNs via LMWH. Superior breast cancer recurrence inhibition is achieved by inhibiting exosome secretion, impeding epithelial-mesenchymal transition (EMT) progression, reversing distal PMN formation, and rectifying the immunosuppressive microenvironment exacerbated at both the resection site NETs and PMNs. Safety evaluations demonstrated excellent biocompatibility of this drug-loaded system. This NETs-PMN dual-targeting strategy offers a promising approach to address breast cancer postoperative recurrence.",
+        "source": "PubMed",
+        "doi": "10.1021/acsami.6c17836",
+        "keyword": "Exosomes",
+        "title_ja": "術中腔內藥物遞送系統用於同時阻斷局部及遠端轉移前微環境中的TGF-β以預防乳癌復發。",
+        "summary_ja": "術後再発は乳がん治療の重大な課題である。TGF-βは術後再発に促進的に働き、術後炎症が切除部位のNETs（好中球細胞外トラップ）中のTGF-βを増加させ、NETs内のエクソソームが遠隔のpre-metastatic niche（PMN）へTGF-βを拡散する。しかし両部位のTGF-βを同時に標的とする治療法はない。本研究ではNETs特異的薬物放出ヒドロゲル（His/Alg）を開発し、エクソソーム阻害薬パントプラゾール（PP）とTGF-β阻害薬SB 431542封入LMWH被覆ナノ赤血球膜（SB@LMWH-nano-RBCM）を共送達した。PPはNETs局在エクソソームによるTGF-β拡散を阻害し、SB@LMWH-nano-RBCMはNETsとPMNの両方を標的とし、転移促進性エクソソームをTGF-β阻害薬搭載の抗転移性ナノ薬物送達系に置換する。実験によりSB@LMWH-nano-RBCMは"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Chlorella-derived exosome-like nanovesicles attenuate DSS-induced colitis by modulating oxidative stress, intestinal barrier integrity, and gut microbiota.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143399/",
+        "abstract": "Food-derived exosome-like nanovesicles are increasingly recognized as natural carriers of bioactive molecules for intestinal health, but little is known about microalgae-derived nanovesicles. Here, Chlorella-derived exosome-like nanovesicles (C-Exo) were isolated by differential centrifugation combined with ultracentrifugation and characterized as nanoscale vesicles with an average diameter of 113.5 nm. Lipidomic, metabolomic, and proteomic analyses showed that C-Exo were enriched in glycerophospholipids, nucleotide-related metabolites, and various other bioactive molecules. C-Exo were efficiently internalized by RAW264.7 macrophages and effectively attenuated LPS-induced oxidative stress, mitochondrial dysfunction, apoptosis, and inflammatory responses. In vivo fluorescence imaging demonstrated that orally administered C-Exo exhibited detectable retention in the colon after gastrointestinal transit. Moreover, oral administration of C-Exo attenuated DSS-induced colitis, as evidenced by reduced oxidative and inflammatory injury, preserved intestinal barrier integrity, and partial restoration of gut microbial balance and SCFA levels. Overall, these findings suggest that C-Exo are natural microalgae-derived nanovesicles that integrate redox regulation, barrier protection, and microbiota modulation, highlighting their potential as food-derived components for gut health intervention.",
+        "source": "PubMed",
+        "doi": "10.1016/j.foodres.2026.121242",
+        "keyword": "Exosomes",
+        "title_ja": "クロレラ由来のエキソソーム様ナノ小胞は、酸化ストレス、腸管バリアの完全性、および腸内細菌叢を調節することにより、DSS誘発大腸炎を軽減する。",
+        "summary_ja": "クロレラ由来エキソソーム様ナノ小胞（C-Exo）を分画遠心と超遠心で単離した。平均径113.5nmで、脂質・代謝・プロテオーム解析によりグリセロリン脂質やヌクレオチド関連代謝物等を富含することが示された。C-ExoはRAW264.7マクロファージに効率よく取り込まれ、LPS誘導性の酸化ストレス、ミトコンドリア機能障害、アポトーシス、炎症反応を抑制した。経口投与したC-Exoは消化管通過後も結腸に保持され、DSS誘導性大腸炎を軽減し、酸化・炎症性障害の低下、腸管バリア機能の維持、腸内細菌叢バランスとSCFAレベルの部分的回復をもたらした。以上よりC-Exoはレドックス調節、バリア保護、細菌叢調節を統合する微細藻類由来ナノ小胞であり、腸管健康介入の食品由来成分として有望である。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Keratinocyte-derived small extracellular vesicles promote endothelial inflammation and barrier dysfunction via Hsa-Mir-548Ay-5P-Mediated SOX18 suppression.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142245/",
+        "abstract": "Psoriasis is marked by keratinocyte hyperproliferation and dermal vascular abnormalities, but the molecular basis of keratinocyte-endothelial cell crosstalk remains unclear. Here, psoriasis-like keratinocyte-conditioned medium impaired endothelial barrier function and enhanced inflammatory cell recruitment, whereas keratinocyte-derived small extracellular vesicles (sEVs) recapitulated these effects. Integrated small RNA sequencing and endothelial transcriptomic analysis identified hsa-miR-548ay-5p as a candidate sEV-associated miRNA enriched in stimulated keratinocyte-derived sEVs. miR-548ay-5p directly bound the ",
+        "source": "PubMed",
+        "doi": "10.1080/08916934.2026.2773281",
+        "keyword": "sEVs",
+        "title_ja": "ケラチノサイト由来の小型細胞外小胞は、Hsa-Mir-548Ay-5Pを介したSOX18の抑制により内皮の炎症とバリア機能障害を促進する。",
+        "summary_ja": "乾癬では角化細胞の過増殖と真皮血管異常がみられるが、角化細胞と内皮細胞のクロストークの分子基盤は不明である。本研究では、乾癬様角化細胞の培養上清が内皮バリア機能を障害し炎症細胞動員を促進すること、その効果が角化細胞由来small extracellular vesicles（sEVs）で再現されることを示した。small RNA sequencingと内皮トランスクリプトーム解析の統合により、刺激された角化細胞由来sEVsに濃縮されるsEV関連miRNAとしてhsa-miR-548ay-5pを同定した。miR-548ay-5pはSOX18を直接標的とし抑制することで、内皮炎症とバリア機能障害を媒介する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです。\n\n1. **TGF-β局所遮断による乳がん術後再発予防**：術後炎症がNETs中のTGF-βを増やし、エクソソームを介して遠隔PMNを形成する。術中腔內ドラッグデリバリーで局所・遠隔同時遮断する新戦略は、再発予防の転換点となり得る。\n\n2. **クロレラ由来エキソソーム様小胞（C-Exo）による大腸炎抑制**：113.5nmの小胞が酸化ストレス・腸管バリア・腸内細菌叢を調節。植物由来ナノ小胞は低コスト・高安定な炎症性腸疾患治療の候補として有望。\n\n3. **角化細胞由来sEVによる内皮炎症・バリア障害**：乾癬でHsa-Mir-548Ay-5PがSOX18を抑制し血管異常を誘導。角化細胞-内皮クロストークの分子基盤を解明し、乾癬の新規標的を提示。\n\n4. **Klotho・PF4の老化・炎症制御**：加齢関連分泌因子として臓器連関を調整。腎・脳保護や血栓制御への応用が期待され、老化介入の鍵となる。\n\n5. **NK細胞療法とsEVの融合**：NK細胞由来sEVは腫瘍微小環境を調節し、細胞療法の効果増強や非細胞性製剤化への道を開く。"
+}

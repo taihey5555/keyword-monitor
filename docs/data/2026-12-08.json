@@ -1,0 +1,226 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [
+      {
+        "title": "Continued presence and functionality of PF4-antibodies 4.5 years after VITT diagnosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42966246/",
+        "abstract": "Vaccine-induced Immune Thrombotic Thrombocytopenia (VITT) is characterized by thrombocytopenia and thrombosis, mediated by platelet-activating platelet factor 4 (PF4) antibodies following adenoviral COVID-19 vaccination. While initially considered transient, recent VITT cases revealed prolonged anti-PF4 seropositivity (~0.3-3 years, and in one case ~4 years).",
+        "source": "PubMed",
+        "doi": "10.1016/j.bcmd.2026.103051",
+        "keyword": "PF4",
+        "title_ja": "VITT診断から4.5年後におけるPF4抗体の持続的な存在と機能",
+        "summary_ja": "VITTはアデノウイルスベクターCOVID-19ワクチン接種後、血小板活性化PF4抗体を介して血小板減少と血栓症を来す病態である。当初一過性と考えられていたが、最近の症例では抗PF4抗体陽性が約0.3～3年、1例では約4年持続した。本論文はVITT診断4.5年後もPF4抗体の存在と機能が持続していることを報告する。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Dual-chemokine-engineered induced pluripotent stem cell-derived macrophages remodel myeloid-driven immunosuppression in metastatic brain tumors.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148568/",
+        "abstract": "Immunosuppressive myeloid remodeling represents a major barrier to effective immunotherapy in brain metastases. We identify a CXCL chemokine imbalance as a key feature of the immunosuppressive tumor microenvironment (TME) in brain metastases. To target this dysregulation, we developed a macrophage-based cellular therapy by genetically engineering induced pluripotent stem cell-derived macrophages (iMacs) to express CXCL10 (iMac-C10) and a CXCL1-neutralizing single-chain variable fragment (scFv; iMac-C1). Engineered iMacs modulated the TME, with dually engineered iMacs (iMac-C10/C1) exhibiting the most potent antitumor activity in mouse melanoma-brain-metastatic models that mimic clinical settings. Treatment with iMac-C10/C1 resulted in tumor suppression and was associated with increased T cell and natural killer (NK) cell infiltration and reduced accumulation of myeloid-derived suppressor cells (MDSCs). These immunological changes were accompanied by transcriptional signatures indicative of enhanced inflammatory and antitumor immune responses. Our findings establish dual chemokine modulation via iMac cellular therapy as a promising strategy to overcome immunosuppressive TME in brain metastases.",
+        "source": "PubMed",
+        "doi": "10.1016/j.stem.2026.11.007",
+        "keyword": "NK cell therapy",
+        "title_ja": "デュアルケモカイン工学による人工多能性幹細胞由来マクロファージは、転移性脳腫瘍における骨髄系細胞主導の免疫抑制を再構築する。",
+        "summary_ja": "脳転移における免疫抑制性骨髄系細胞のリモデリングは免疫療法の主要な障壁である。本研究はCXCLケモカインの不均衡が脳転移の免疫抑制性腫瘍微小環境（TME）の鍵となる特徴であることを同定した。この異常を標的とするため、iPS細胞由来マクロファージ（iMacs）にCXCL10を発現させ（iMac-C10）、CXCL1中和単鎖可変断片（scFv；iMac-C1）を遺伝子導入したマクロファージベースの細胞療法を開発した。二重改変iMacs（iMac-C10/C1）は臨床に類似したマウスメラノーマ脳転移モデルで最も強力な抗腫瘍活性を示し、TMEを調節した。iMac-C10/C1投与は腫瘍抑制をもたらし、T細胞およびNK細胞浸潤の増加と骨髄由来抑制細胞（MDSC）蓄積の減少を伴った。これらの免疫学的変化は炎症性・抗腫瘍免疫応答の亢進を示す転写シグネチャを伴っていた。iMac細胞療法による二重ケモカイン"
+      },
+      {
+        "title": "The trio effect: bacteriophage nanovaccine co-delivering alpha-galactosylceramide orchestrates iNKT-dendritic cells-CD8+ T cells antitumor immunity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43136368/",
+        "abstract": "A phage-based nanovaccine co-delivering a tumor-associated antigen and the iNKT cells agonist alpha-galactosylceramide (α-GalCer) was designed to harness the synergy between innate and adaptive immunity. Upon intravenous administration in C57/BL6 female mice previously engrafted with B16-Ovalbumin (OVA) melanoma, efficient delay of tumor growth was observed. Biodistribution studies in these mice revealed rapid dissemination of the nanovaccine, with accumulation in the tumor tissue. Cytofluorimetric analysis of tumor infiltrating cells revealed the expansion of both iNKT cells and OVA-specific CD8⁺ T cells. The simultaneous delivery of antigen and lipid adjuvant by the same vector induced dendritic cell (DC) activation and was critical for maximizing the anti-tumor response. ",
+        "source": "PubMed",
+        "doi": "10.1080/2162402X.2026.2770980",
+        "keyword": "NK cell therapy",
+        "title_ja": "三重效应：噬菌体纳米疫苗共递送α-半乳糖神经酰胺协调iNKT-树突状细胞-CD8+ T细胞抗肿瘤免疫。",
+        "summary_ja": "ファージを基盤としたナノワクチンに、腫瘍関連抗原とiNKT細胞アゴニストのα-ガラクトシルセラミド（α-GalCer）を共送達させ、自然免疫と獲得免疫の相乗効果を狙った設計。B16-OVAメラノーマ移植C57/BL6雌マウスへの静脈内投与で腫瘍増殖の有意な遅延を認めた。体内分布解析ではナノワクチンが速やかに拡散し腫瘍組織へ集積。腫瘍浸潤細胞のフローサイトメトリー解析でiNKT細胞とOVA特異的CD8⁺ T細胞の増殖を確認。同一ベクターによる抗原と脂質アジュバントの同時送達が樹状細胞（DC）活性化を誘導し、抗腫瘍応答の最大化に重要であった。"
+      },
+      {
+        "title": "Rewiring resistance in solid tumors: CAR-NK strategies for immune evasion and tumor microenvironmental barriers.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43072454/",
+        "abstract": "Clinical translation of adoptive cellular immunotherapy in solid tumors remains constrained by a hierarchical resistance architecture comprising antigen heterogeneity, extracellular matrix (ECM) mediated transport barriers, immune suppression, and spatial exclusion. Although chimeric antigen receptor (CAR)-T cell therapies have demonstrated durable clinical responses in hematological malignancies, their efficacy in solid tumors remains limited by impaired cellular trafficking, restricted tissue penetration, heterogeneous intratumoral distribution, and profound microenvironmental suppression. Natural killer (NK) cells complement CAR-T therapy through major histocompatibility complex (MHC) independent tumor recognition, improved targeting of antigen-low tumor cells, and dynamic interactions with the tumor microenvironment. Building on these complementary properties, we introduce a Resistance-Solution Mapping Framework (RSMF) that systematically links major resistance barriers with engineering strategies designed to overcome them, while reframing engineered CAR-NK cells as programmable, living drug delivery systems. Unlike conventional reviews that catalogue engineering technologies, this framework evaluates how multi-antigen targeting, cytokine armoring, chemokine receptor engineering, and related approaches can modulate cellular pharmacokinetics, including tumor-directed trafficking, target-site accumulation and functional persistence within complex solid tumor ecosystems. We further critically assess the predictive value and translational limitations of advanced preclinical platforms, including patient-derived organoids and xenograft models, for evaluating immune-cell trafficking, matrix penetration, metabolic fitness, and therapeutic durability. Collectively, this review provides a systems-level roadmap integrating cellular engineering, tumor transport biology, and drug delivery principles to guide the rational development of next-generation CAR-NK therapies for overcoming multifactorial resistance in solid tumors.",
+        "source": "PubMed",
+        "doi": "10.1016/j.addr.2026.116005",
+        "keyword": "NK cell therapy",
+        "title_ja": "固形腫瘍における抵抗性の再配線：免疫回避と腫瘍微小環境の障壁に対するCAR-NK戦略",
+        "summary_ja": "固形腫瘍における養子細胞免疫療法の臨床応用は、抗原不均一性、細胞外マトリックス（ECM）による輸送障壁、免疫抑制、空間的排除からなる階層的抵抗構造により制限されている。CAR-T療法は血液悪性腫瘍で奏効するが、固形腫瘍では細胞遊走障害、組織浸透制限、不均一な腫瘍内分布、微小環境抑制により効果が限定的である。NK細胞はMHC非依存性の腫瘍認識、抗原低発現細胞への標的化、腫瘍微小環境との動的相互作用によりCAR-Tを補完する。本レビューは主要な抵抗障壁とそれを克服する工学戦略を体系的に結びつけるResistance-Solution Mapping Framework（RSMF）を提唱し、CAR-NK細胞をプログラマブルな生きた薬物送達システムとして再定義する。多抗原標的化、サイトカインアーモリング、ケモカイン受容体工学等が細胞薬物動態をいかに調節するかを評価し、患者由来オルガノイドや異種移植"
+      },
+      {
+        "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+        "url": "http://arxiv.org/abs/2612.10964v1",
+        "abstract": "Amid persistent shortages in mental health services, large language models (LLMs) have emerged as promising tools for psychological counseling support. However, achieving principled, framework-aligned counseling remains challenging: existing LLM-synthesized datasets lack situational fidelity and professional intervention annotations, while standard prompting or supervised fine-tuning alone struggles to internalize structured therapeutic decision-making. To address this gap, we construct CBTDialog, a counseling dialogue dataset focused on Cognitive Behavioral Therapy (CBT), curated from recorded human-to-human counseling sessions and clinical teaching demonstrations and containing 81,486 utterances across counselor-client dialogues. Grounded in an authoritative CBT assessment tool and textbook, we provide a structured intervention annotation schema comprising two complementary dimensions: CBT skills capturing intervention goals and dialogue strategies describing how these goals are pursued. Building on this structured representation, we develop CBT-Counselor, a counselor model trained via two-stage supervised fine-tuning and reinforcement alignment to explicitly plan and constrain generation under CBT principles. Experiments validate the effectiveness of our approach in improving both CBT intervention competence and counseling response quality.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "認知行動療法カウンセリングのための構造化介入モデリングと強化学習アラインメント",
+        "summary_ja": "メンタルヘルスサービス不足の中、LLMは心理カウンセリング支援の有望なツールだが、枠組みに沿った原則的なカウンセリングの実現は課題である。既存のLLM合成データセットは状況の忠実性や専門的介入アノテーションを欠き、通常のプロンプティングや教師ありファインチューニングのみでは構造的治療意思決定の内面化が困難である。そこで著者らは、認知行動療法（CBT）に焦点を当てたカウンセリング対話データセットCBTDialogを構築した。これは人間同士のカウンセリング記録と臨床教育デモからキュレーションされ、81,486発話を含む。権威あるCBT評価ツールと教科書に基づき、介入目標を捉えるCBTスキルと目標追求の対話戦略という2次元の構造的介入アノテーションスキーマを提供する。この構造表現に基づき、2段階の教師ありファインチューニングと強化学習アラインメントで訓練され、CBT原則の下で明示的に計画・生成を"
+      },
+      {
+        "title": "A compartmental radiobiological model of vascular damage and indirect cell death in hypofractionated radiotherapy",
+        "url": "http://arxiv.org/abs/2612.10932v1",
+        "abstract": "There is experimental evidence that high doses of radiation, like those delivered in Stereotactic Body Radiation Therapy (SBRT), cause significant tumor vascular damage. This damage leads to capillary collapse, localized cell starvation and subsequent indirect cell death. Incorporating these indirect mechanisms into radiobiological response models may assist in the interpretation of experimental data, and could be useful in the optimization of hypofractionated schedules. Some early studies have investigated the modeling of vascular damage. These models were rather mechanistic and computationally demanding, capable of providing interesting insights, but with limited direct applicability in the analysis of preclinical/clinical data. In this work, we extend a phenomenological compartmental dose-response model developed originally by Jeong, Shoghi and Deasy (and well validated with clinical data by them and other groups in follow-up studies) to investigate reoxygenation, and we include the potential effect of vascular damage by radiation. We do so by including time-dependent compartment capacities capturing the collapse and the subsequent recovery of the tumor vascular system, with compartment dynamics that are dose dependent. The model assumptions were validated using a previous mechanistic model of vascular damage based on numerically solving the reaction-diffusion equation of oxygen in tissues. Then, the model was fitted to experimental in vivo data of indirect tumor cell death from single-fraction treatments with doses ranging from 10 to 30 Gy. The model accurately reproduces the post-irradiation temporal drop in surviving fraction attributed to vascular collapse. This model provides a simple, computationally efficient framework to analyze the role of vascular damage in the response to hypofractionation.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "低分割放射線治療における血管損傷と間接的細胞死の区画別放射線生物学的モデル",
+        "summary_ja": "高線量照射（SBRT等）は腫瘍血管に著しい損傷を与え、毛細血管の虚脱、局所的細胞飢餓、間接的細胞死を引き起こす。こうした間接機構を放射線生物学的応答モデルに組み込むことは、実験データの解釈や寡分割スケジュールの最適化に有用となり得る。既存の血管損傷モデルは機構的だが計算負荷が高く、前臨床・臨床データ解析への直接適用は限定的であった。本研究では、Jeong、Shoghi、Deasyが開発し臨床データで検証済みの現象論的コンパートメント線量応答モデルを拡張し、再酸素化と血管損傷の影響を組み込んだ。時間依存のコンパートメント容量が腫瘍血管系の虚脱と回復を表現し、その動態は線量依存性である。モデル仮定は酸素の反応拡散方程式を数値解法する既存の機構的血管損傷モデルで検証され、10〜30 Gyの単回照射による間接的腫瘍細胞死のin vivo実験データに適合された。本モデルは血管虚脱に起因する照射後の生"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation",
+        "url": "http://arxiv.org/abs/2612.10903v1",
+        "abstract": "Millimeter-wave (mmWave) networks suffer from severe blockage, which reconfigurable intelligent surfaces (RISs) can mitigate by creating virtual line-of-sight paths. Operating RISs as a shared infrastructure pool that is dynamically assigned to the base stations of a multi-cell network is attractive, but the resulting allocation problem is combinatorial and NP-hard, and vehicular mobility outdates any allocation within seconds. We propose a proactive framework that couples generative trajectory forecasting with relational graph reinforcement learning. Displacement forecasts of the vehicles, obtained from a recurrent encoder-decoder or a conditional variational autoencoder, enter a heterogeneous graph neural network (GNN) as node and edge attributes. The GNN selects all active RISs in a single forward pass via a Plackett-Luce distribution and associates them with base stations through a bilinear head, both guided by a diminishing-returns marginal-gain heuristic. In Manhattan-grid simulations at 26 GHz with about 1000 vehicles, the proposed policy outperforms iterative greedy allocation, most strongly under tight infrastructure budgets, and approaches an idealized upper bound at large budgets, while forecasting substantially reduces the coverage decay within a 10 s holding window. A decision takes only milliseconds on a GPU, orders of magnitude faster than greedy search on a CPU.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "スケーラブルなmmWave RIS割り当てのための生成軌道予測と関係グラフ強化学習",
+        "summary_ja": "ミリ波（mmWave）ネットワークは深刻なブロッケージに悩まされ、再構成可能知能表面（RIS）が仮想見通し線路を形成することで緩和できる。複数セルネットワークの基地局に動的に割り当てる共有インフラプールとしてRISを運用するのは魅力的だが、割り当て問題は組合せ的でNP困難であり、車両移動により数秒で無効化される。本研究は生成的軌道予測と関係グラフ強化学習を結合した先制的フレームワークを提案する。再帰的エンコーダ・デコーダまたは条件付き変分オートエンコーダから得た車両変位予測を、異種グラフニューラルネットワーク（GNN）にノード・エッジ属性として入力する。GNNはPlackett-Luce分布により単一フォワードパスで全アクティブRISを選択し、双線形ヘッドで基地局と関連付ける。26 GHz、約1000台のマンハッタングリッドシミュレーションで、提案方策は反復貪欲割り当てを上回り、特にインフ"
+      },
+      {
+        "title": "PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics",
+        "url": "http://arxiv.org/abs/2612.10805v1",
+        "abstract": "Sequentially scanned, photon-limited 3D+t fluorescence microscopy combines asynchronous slice acquisition, nonstationary Poisson-Gaussian noise, cumulative photobleaching, and scan-correlated noise. We propose PhoST-Field, a self-supervised continuous 4D fluorescence restoration method that represents each voxel using its physical coordinates and actual slice acquisition time. An explicit observation model accounts for depth attenuation, dose-driven photobleaching, PSF convolution, exposure, and background, and fits digital measurements with a calibrated nonstationary Poisson-Gaussian likelihood. Correlation-protected 4D block cross-fitting isolates every target block and its correlated neighborhood from the model used for prediction. Low-capacity auxiliary fields and event protection prevent bleaching, attenuation, and background components from absorbing genuine dynamics. PhoST-Field exceeds SINF by 1.74 dB PSNR on fixed data with a high-SNR 3D+t reference and by 0.67 dB on FMD. In downstream live-cell imaging tasks, it achieves a segmentation F1 of 0.838 and reduces 3D tracking error by 17.4%, demonstrating improved restoration, calibration, and downstream dynamic fidelity.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "PhoST-Field：非平稳光子统计下的自监督连续4D荧光去噪",
+        "summary_ja": "連続走査型の光子制限3D+t蛍光顕微鏡は、非同期スライス取得、非定常Poisson-Gaussianノイズ、累積的光褪色、走査相関ノイズを伴う。提案手法PhoST-Fieldは、各ボクセルを物理座標と実際のスライス取得時刻で表現する自己教師あり連続4D蛍光復元法である。明示的観測モデルが深さ減衰、線量依存的光褪色、PSF畳み込み、露光、背景を考慮し、校正済み非定常Poisson-Gaussian尤度でデジタル測定を適合する。相関保護4Dブロック交差適合により、対象ブロックと相関近傍を予測モデルから分離する。低容量補助場とイベント保護が、褪色・減衰・背景成分による真のダイナミクス吸収を防ぐ。PhoST-Fieldは高SNR参照付き固定データでSINFを1.74dB上回り、FMDで0.67dB上回る。下流の生細胞イメージングでsegmentation F1 0.838、3D追跡誤差17.4%削"
+      },
+      {
+        "title": "Anomalous plasmon mode shifts induced by varying nonlocal Coulomb interaction",
+        "url": "http://arxiv.org/abs/2612.10762v1",
+        "abstract": "Plasmons are collective excitations of the electron density whose frequencies depend sensitively on the Coulomb interaction. In this work, we establish a unified criterion for determining the direction of plasmon frequency shifts under changes in the Coulomb interaction. Within the random phase approximation at fixed independent-particle polarizability, the first-order frequency shift of an isolated, lossless plasmon in a real-hopping model has the sign determined by the quadratic form of the Coulomb perturbation evaluated on the mode's induced charge density. Uniformly weakening a positive-definite Coulomb interaction or reducing its repulsive on-site terms alone redshifts every such mode, whereas weakening the intersite repulsion can produce an anomalous blueshift. We show how momentum and the charge distribution within the unit cell determine the shift direction in periodic chains and demonstrate, using a Fibonacci quasicrystal, that the criterion also applies in complicated real-space structures without translational symmetry.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "非局所クーロン相互作用の変化によって誘起される異常なプラズモンモードシフト",
+        "summary_ja": "本論文は、プラズモン周波数のCoulomb相互作用変化に対するシフト方向を決定する統一基準を確立した。固定した独立粒子分極率の下、乱雑位相近似内で、実ホッピング模型の孤立無損失プラズモンの一次周波数シフトの符号は、モードの誘起電荷密度上で評価したCoulomb摂動の二次形式で決まる。正定値Coulomb相互作用の一様な弱化やオンサイト反発項のみの低減は全モードを赤方偏移させる一方、サイト間反発の弱化は異常な青方偏移を生じ得る。周期鎖では運動量と単位胞内電荷分布がシフト方向を決定することを示し、Fibonacci準結晶を用いて、並進対称性のない複雑な実空間構造にも本基準が適用可能であることを実証した。"
+      },
+      {
+        "title": "Balanced metric potentials at the large complex structure limit",
+        "url": "http://arxiv.org/abs/2612.10751v1",
+        "abstract": "We show that semi-discrete optimal transport on the essential skeleton determines the logarithmic exponents of the diagonal entries of the balanced matrix for almost all Calabi-Yau hypersurfaces in projective space at the large complex structure limit. We consider the family $\\prod_i z_i=τP(z)$ in $\\mathbb{P}^{n-1}$, where $P$ is homogeneous of degree $n$ and its zero locus is transverse to every coordinate stratum. At fixed monomial degree $k$, we prove that the monomial basis becomes asymptotically orthogonal as $τ\\to0$ and that the diagonal entries of the normalised balanced matrix satisfy $H_{αα}=|τ|^{k f_α+o(1)}$. The weights $f_α$ are uniquely determined by requiring that their minimum be zero and that the Laguerre cells indexed by the monomials have equal volume on the skeleton. They are independent of $P$ and can be computed without solving the balanced equation on a smooth fibre. For elliptic curves, this construction proves the conjectured formula for the exponents. As $k\\to\\infty$, the weights converge uniformly to the Legendre dual of the semi-flat metric potential.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "大規模複素構造極限における均衡計量ポテンシャル",
+        "summary_ja": "本論文は、大複素構造極限における射影空間内の殆どのCalabi-Yau超曲面に対し、essential skeleton上の半離散最適輸送がbalanced行列の対角成分の対数指数を決定することを示す。族∏ᵢzᵢ=τP(z)（Pはn次斉次で零点が座標層に横断的）を考察し、固定単項式次数kでτ→0のとき単項式基底が漸近直交し、正規化balanced行列の対角成分がH_αα=|τ|^{k f_α+o(1)}を満たすことを証明する。重みf_αは最小値0かつ単項式対応Laguerreセルのskeleton上の体積が等しい条件で一意に定まり、Pに依存せず滑らかなファイバー上のbalanced方程式を解かずに計算可能である。楕円曲線では指数の予想公式を証明し、k→∞で重みは半平坦計量ポテンシャルのLegendre双対に一様収束する。"
+      },
+      {
+        "title": "PRESS: Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images",
+        "url": "http://arxiv.org/abs/2612.10692v1",
+        "abstract": "In digital pathology, hematoxylin and eosin (H&E) images reveal the shapes and positions of individual nuclei, yet nuclei from different cell subtypes can look alike. Spatial transcriptomics helps distinguish these subtypes by measuring gene expression at spots, each covering a small group of cells at a known location. However, dense spot profiling is costly, so some studies collect a single pooled RNA profile per region of interest (ROI). This profile can indicate which subtypes are present but cannot locate their nuclei. Using RNA only to label existing masks leaves segmentation dependent on visual morphology. A subtype that dominates an individual ROI may still be omitted from the prompt list if it rarely dominates during training. We present Pooled Regional Gene Expression for Nuclear Instance Segmentation and Subtyping in H&E Images (PRESS). PRESS uses each ROI's pooled RNA profile and a labeled single-cell reference to select subtype prompts that guide the segmentation and labeling of individual nuclei in the paired H&E image. Its minority-aware adapter gives the dominant subtype in a training ROI extra weight when that subtype seldom dominates other ROIs. We evaluate PRESS by pooling Xenium RNA counts per ROI while retaining individual nuclear annotations. Across five inference runs, PRESS achieves mean subtype macro-F1 scores of 31.51% in breast, 29.60% in ovary, and 23.84% in pancreas. With visual weights and candidate boxes fixed, regional guidance improves macro-F1 over image-only inference in all three organs. For the three ovarian subtypes with the fewest annotated training nuclei, minority-aware training and checkpoint selection raise macro-F1 from 9.48% with composition-only training to 21.15%.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "報道発表：H&E画像における核インスタンスセグメンテーションとサブタイピングのための領域別遺伝子発現のプール",
+        "summary_ja": "本論文は、H&E画像における核のインスタンスセグメンテーションとサブタイピングのため、ROIごとのプールされたRNA発現プロファイルを活用するPRESSを提案する。空間トランスクリプトミクスは高コストなため、ROI単位のプールRNAプロファイルと単一細胞リファレンスからサブタイププロンプトを選択し、対応するH&E画像中の個々の核のセグメンテーションとラベリングを導く。マイノリティ対応アダプタは、他ROIで稀にしか優勢でないサブタイプに重み付けする。Xenium RNAカウントをROI単位でプールし評価した結果、サブタイプmacro-F1は乳腺31.51%、卵巣29.60%、膵臓23.84%を達成。領域ガイダンスは3臓器すべてで画像のみの推論を上回った。卵巣の少数サブタイプでは、マイノリティ対応学習とチェックポイント選択によりmacro-F1が9.48%から21.15%へ向上した。"
+      },
+      {
+        "title": "LibEnc: A Liberty-Native Inductive Encoder for AI-EDA Pipelines",
+        "url": "http://arxiv.org/abs/2612.10689v1",
+        "abstract": "Standard-cell information is increasingly used by AI-EDA frameworks, yet existing cell representations are tied to the task or the flow that produces them. As libraries evolve through Design-Technology Co-Optimization, updating a flow-supervised or transductive representation requires repeated design-flow execution or another round of training. We present LibEnc, a self-supervised inductive encoder for combinational cells that follows Liberty's structure: the lookup tables of each pin are aggregated into a pin-level vector, and pin vectors are fused with the cell's function and static scalars into a fixed-size embedding. Once pretrained, the encoder remains frozen and embeds unseen cells and libraries through inference alone. On a 28nm library, lightweight probes recover area, leakage, and delay more accurately from its frozen embeddings than from those of LLM baselines and the prior Liberty encoder, and the same encoder transfers without retraining to unseen 14nm and 7nm libraries while embedding a full library over 40$\\times$ faster than the LLM baselines. In netlist-level PPA prediction, LibEnc gives the lowest error on area, arrival time, and total power both before and after a new $V_{th}$ variant enters the library, with neither the encoder nor the predictor retrained. LibEnc therefore supplies cell embeddings that downstream models reuse as libraries evolve.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "LibEnc：面向AI-EDA流水线的Liberty原生归纳编码器",
+        "summary_ja": "標準セル情報はAI-EDAで広く使われるが、既存のセル表現はタスクや生成フローに依存し、DTCOによるライブラリ更新には再実行や再学習が必要だった。LibEncはLiberty構造に沿う自己教師あり帰納的エンコーダで、各ピンのルックアップテーブルをピン単位ベクトルに集約し、セル機能・静的スカラーと融合して固定長埋め込みを生成する。事前学習後は凍結し、推論のみで未知セル・ライブラリを埋め込める。28nmでは軽量プローブが面積・リーク・遅延をLLMベースラインや既存Libertyエンコーダより高精度に復元し、14nm・7nmへ再学習なしで転移、全ライブラリ埋め込みはLLM比40倍超高速。ネットリストPPA予測でも新Vthバリアント追加前後で最小誤差を示し、下流モデルが再利用可能なセル埋め込みを提供する。"
+      },
+      {
+        "title": "Local Causal Discovery from Multiple Interventional Datasets with Latent Variables",
+        "url": "http://arxiv.org/abs/2612.10686v1",
+        "abstract": "Local causal discovery aims to identify the direct causes and effects of a target variable without reconstructing the entire causal graph. Most existing local methods focus on a single observational dataset, whereas methods for multiple interventional datasets with latent variables primarily seek global graph recovery. We study local causal discovery from multiple hard-intervention datasets with unknown intervention targets and latent variables, allowing interventions on the target itself. We propose Multi-Intervention Local Causal Structure Learning (MILCS), a recursive two-stage method that learns local structures within dataset-specific Markov blankets and integrates them across datasets. By exploiting intervention-induced differences among these structures, MILCS prunes spurious adjacencies and refines endpoint marks to obtain a partially oriented local structure around the target. We establish its correctness under standard causal discovery assumptions and a conservative intervention family. Synthetic experiments demonstrate accurate local discovery with substantially fewer conditional independence tests than global baselines, while applications to protein-signaling and single-cell perturbation data demonstrate its practical effectiveness.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "潜在変数を含む複数の介入データセットからの局所的因果発見",
+        "summary_ja": "本論文は、未知の介入対象と潜在変数を含む複数のハード介入データセットから、対象変数の直接的な原因と結果を特定する局所的因果発見法を研究する。既存手法は単一の観測データや大域的なグラフ復元に焦点を当てていた。提案手法MILCSは、データセット固有のマルコフブランケット内で局所構造を学習し、データセット間で統合する再帰的二段階法である。介入に起因する構造間の差異を利用して、偽の隣接を除去し端点マークを精緻化することで、対象周辺の部分的に方向付けられた局所構造を得る。標準的な因果発見の仮定と保守的介入族の下で正当性を確立し、合成実験で大域ベースラインより大幅に少ない条件付き独立性テストで高精度を示し、タンパク質シグナル伝達や単一細胞摂動データへの応用で実用性を示した。"
+      },
+      {
+        "title": "Topology-Enforced Charge Fluctuations at Atom-Free Inversion Centers",
+        "url": "http://arxiv.org/abs/2612.10602v1",
+        "abstract": "Topological bounds constrain the integrated quantum metric of an insulator. Its spatial distribution within the unit cell remains undetermined. We show that in a noninteracting lattice band insulator, an odd number of occupied Wannier orbitals at an atom-free inversion center enforces a nonzero corner charge fluctuation in a window around the center. The signed sum of amplitudes between inversion partners fixes the inversion index, and their squared magnitudes bound the window fluctuation. In a first-principles-derived model of $γ$-graphyne, the bound guarantees about 7% of the ring-center fluctuation and 9% at each bond center in the undeformed Stiefel-Whitney insulator. At the trivial endpoint the bound vanishes and the fluctuation stays finite. Site-resolved occupation snapshots measure the fluctuation directly. In real Slater states, two- and four-site correlations can recover inversion parity from a connected set of pair amplitudes. The position of Wannier charge thus determines a local signature of bulk quantum geometry.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "原子無反転中心におけるトポロジーに強制された電荷揺らぎ",
+        "summary_ja": "トポロジカル束縛は絶縁体の積分量子計量を制約するが、その単位胞内空間分布は未決定である。本研究は、非相互作用格子バンド絶縁体において、原子を含まない反転中心に奇数個の占有Wannier軌道があると、中心周辺の窓で非零のコーナー電荷揺らぎが強制されることを示す。反転パートナー間の振幅の符号付き和が反転指数を定め、その二乗振幅が窓揺らぎを束縛する。γ-グラフィンの第一原理由来モデルでは、未変形Stiefel-Whitney絶縁体において環中心揺らぎの約7%、各結合中心で9%をこの束縛が保証する。自明端点では束縛は消えるが揺らぎは有限に留まる。サイト分解占有スナップショットは揺らぎを直接測定する。実Slater状態では2体・4体相関が連結した対振幅集合から反転パリティを回復できる。Wannier電荷の位置がバルク量子幾何の局所的特徴を決定する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Exosomes and obstructive sleep apnea: basic science and future prospect.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147455/",
+        "abstract": "Obstructive sleep apnea is a prevalent as well as a complicated disorder which is characterized by recurrent collapse of upper airway during sleeping, causing temporary hypoxia along with fragmented sleep. Though polysomnography has remained the standard for diagnosis, continuous positive airway pressure being the treatment of choice has significant limitations showing that there is need for new methods for diagnosis as well as treatment. In this connection, exosomes appear to be effective mediators of intercellular communications.",
+        "source": "PubMed",
+        "doi": "10.1007/s11325-026-03863-0",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームと閉塞性睡眠時無呼吸：基礎科学と将来の展望",
+        "summary_ja": "閉塞性睡眠時無呼吸（OSA）は、睡眠中の上気道の反復性虚脱を特徴とし、一時的な低酸素症と睡眠の断片化を引き起こす一般的かつ複雑な疾患である。ポリソムノグラフィーが診断の標準であり、持続陽圧呼吸療法が治療の第一選択だが、いずれも大きな限界があり、新たな診断・治療法の必要性が示されている。これに関連して、エクソソームは細胞間コミュニケーションの有効な媒介者として注目されている。"
+      },
+      {
+        "title": "Microneedle-integrated SERS lateral flow assay for minimally invasive detection of exosomes from interstitial fluid.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147203/",
+        "abstract": "Cancer immunotherapy has transformed oncology, with programmed death-ligand 1-positive exosomes (PD-L1",
+        "source": "PubMed",
+        "doi": "10.1039/d6an01041e",
+        "keyword": "Exosomes",
+        "title_ja": "マイクロニードル統合SERSラテラルフローアッセイによる間質液由来エクソソームの低侵襲検出",
+        "summary_ja": "本論文は、間質液（ISF）中のPD-L1陽性エクソソームを低侵襲的に検出するため、マイクロニードルとSERS（表面増強ラマン散乱）を統合したラテラルフローアッセイを開発した。癌免疫療法の効果予測においてPD-L1陽性エクソソームは重要なバイオマーカーだが、従来の血漿由来検出は侵襲性や感度の課題があった。本研究ではマイクロニードルでISFを採取し、SERS標識による高感度検出をラテラルフロー系で実現。最小侵襲でPD-L1陽性エクソソームを定量可能なプラットフォームを提示し、免疫療法モニタリングへの応用可能性を示した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "The multifaceted role of lncRNA LUCAT1 in human cancers: a review of molecular mechanisms and therapeutic potential.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145308/",
+        "abstract": "Long noncoding RNAs (lncRNAs) are key regulators of cancer biology, and lung cancer-associated transcript 1 (LUCAT1) has emerged as an oncogenic lncRNA in multiple malignancies. This review examines the roles of LUCAT1 through ceRNA-dependent and ceRNA-independent mechanisms. As a competing endogenous RNA, LUCAT1 sponges tumor-suppressive microRNAs, promoting proliferation, epithelial-mesenchymal transition, angiogenesis, metabolic reprogramming, and resistance to cell death. Independently, it interacts with RNA-binding proteins, transcriptional regulators, and chromatin-modifying complexes, and may mediate exosome-based intercellular communication. LUCAT1 may also confer ferroptosis resistance and metabolic adaptation by modulating antioxidant defense, iron homeostFurthermore, bioinformaasis, lipid metabolism, and mitochondrial function. Enhanced glycolysis, altered lipid metabolism, and angiogenic signaling can generate a hypoxic, nutrient-depleted, lactate-rich, and immunosuppressive microenvironment, facilitating immune evasion and resistance to immune checkpoint blockade. Finally, LUCAT1 is appraised as a potential diagnostic biomarker, while current evidence remains largely retrospective, cell-line-based, xenograft-derived and functional validation are needed to establish causal mechanisms and clinical utility.",
+        "source": "PubMed",
+        "doi": "10.1080/15384047.2026.2771636",
+        "keyword": "Exosomes",
+        "title_ja": "lncRNA LUCAT1がヒトがんにおいて果たす多面的な役割：分子メカニズムと治療の可能性に関するレビュー",
+        "summary_ja": "本レビューは、oncogenic lncRNAであるLUCAT1の多面的役割を、ceRNA依存性・非依存性機構の両面から検討している。ceRNAとして腫瘍抑制性microRNAをスポンジし、増殖、上皮間葉転換、血管新生、代謝リプログラミング、細胞死抵抗性を促進する。一方、RNA結合タンパク質や転写調節因子、クロマチン修飾複合体と相互作用し、エクソソームを介した細胞間通信にも関与する。また抗酸化防御、鉄恒常性、脂質代謝、ミトコンドリア機能を調節し、ferroptosis抵抗性や代謝適応をもたらす。解糖系亢進や血管新生シグナルは低酸素・栄養枯渇・乳酸豊富な免疫抑制性微小環境を形成し、免疫回避や免疫チェックポイント阻害抵抗性に寄与する。LUCAT1は診断バイオマーカー候補だが、エビデンスは主に後方視的・細胞株・異種移植由来であり、因果機構と臨床的有用性には機能検証が必要である。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n1. **VITTにおけるPF4抗体の長期持続**：アデノウイルスベクターCOVID-19ワクチン後の血栓症・血小板減少症（VITT）で、PF4抗体が診断後4.5年持続し機能することも示された。一過性とされた病態の長期管理・フォローアップ体制の再考を迫る重要な知見である。\n\n2. **iPS由来マクロファージによる脳転移TMEリモデリング**：CXCLケモカイン不均衡を標的とし、二重ケモカイン改変iPSマクロファージで骨髄系免疫抑制を解除する戦略。固形腫瘍・脳転移への細胞療法の新展開が期待される。\n\n3. **ファージナノワクチンによる三者協調抗腫瘍免疫**：α-GalCer共送達でiNKT－樹状細胞－CD8+T細胞を連動活性化。自然免疫と獲得免疫の相乗効果を狙う設計で、汎用性の高いワクチンプラットフォームとして注目される。\n\n4. **CAR-NKによる固形腫瘍抵抗性の克服**：抗原不均一性・ECM障壁・免疫抑制・空間的排除という階層的抵抗に対し、CAR-NKの改変戦略を整理。固形腫瘍への養子細胞療法の実用化に向けた指針となる。\n\n5. **マイクロニードル×SERSによるエクソソーム検出**：間質液中PD-L1陽性エクソソームを低侵襲検出する新技術。癌免疫療法の効果予測バイオマーカーとして臨床応用が期待される。"
+}

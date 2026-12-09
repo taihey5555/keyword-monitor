@@ -1,0 +1,257 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Adaptive g-NK Cells Selectively Eliminate CNS-Reactive B and T Cells From Patients With Multiple Sclerosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153588/",
+        "abstract": "Adaptive NKG2C",
+        "source": "PubMed",
+        "doi": "10.1212/NXI.0000000000200671",
+        "keyword": "NK cell therapy",
+        "title_ja": "適応型g-NK細胞は多発性硬化症患者から中枢神経反応性B細胞およびT細胞を選択的に除去する。",
+        "summary_ja": "適応型NKG2C陽性g-NK細胞が、多発性硬化症（MS）患者のCNS反応性B細胞・T細胞を選択的に排除することを示した研究。g-NK細胞は抗体依存性細胞傷害（ADCC）を介し、自己反応性リンパ球を標的化。MS患者由来細胞で選択的除去が確認され、新規細胞療法の可能性を示唆。"
+      },
+      {
+        "title": "Prime-pull nanoparticle vaccine mobilizes lymph node T cells to reprogram immunologically cold tumors.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153525/",
+        "abstract": "Despite offering paradigm-shifting promise, therapeutic cancer vaccines have underperformed in solid tumors due to poor T-cell priming and infiltration as well as cold, immune suppressive tumor microenvironments (TMEs). To address this, we developed a \"prime-pull\" vaccination strategy that centers on a pathogen-inspired lipid nanoparticle (NP) system co-encapsulating physically distinct but functionally synergistic innate immune agonists of the Stimulator of Interferon Genes (STING) and Toll-like Receptor 4 (TLR4) pathways. The \"prime\" phase consists of locally administered, lymph node-directed NPs that activate dendritic cells (DCs) to prime tumor-specific T cells. The subsequent \"pull\" phase involves systemic administration of tumor-homing NPs to remodel the TME cytokine milieu and drive production of proinflammatory cytokine gradients that recruit effector T cells. We evaluated immune infiltration, activation, and T-cell trafficking across multiple aggressive murine tumor models, including B16F10 melanoma, Panc02 pancreatic cancer, and 4T1 triple-negative breast cancer. Prime-pull treatment significantly increased CD8+ T-cell infiltration into tumors, with enhanced activation. Innate immune remodeling was also observed, including enrichment of DCs, macrophages, and natural killer (NK) cells. The efficacy of prime-pull therapy relied on T cells primed and recruited from lymph nodes. The coordinated prime-pull regimen yielded 75% curative responses in B16F10 tumor-bearing mice when coupled with immune checkpoint blockade. These findings demonstrate that a spatiotemporally tuned strategy using dual-adjuvant, dual-delivery NPs can activate and recruit lymph node-primed T cells to cold tumors, overcoming a key bottleneck in cancer vaccine efficacy by effectively completing the cancer-immunity cycle.",
+        "source": "PubMed",
+        "doi": "10.1158/2326-6066.CIR-26-0204",
+        "keyword": "NK cell therapy",
+        "title_ja": "プライム・プル型ナノ粒子ワクチンがリンパ節T細胞を動員し、免疫学的に冷たい腫瘍を再プログラムする。",
+        "summary_ja": "本論文は、固形腫瘍に対する治療用がんワクチンの効果不足を解決するため、STING経路とTLR4経路の異なるが相乗的な自然免疫アゴニストを共封入した脂質ナノ粒子（NP）を用いる「プライム・プル」ワクチン戦略を開発した。プライム相ではリンパ節指向性NPを局所投与し樹状細胞（DC）を活性化して腫瘍特異的T細胞を誘導する。プル相では腫瘍指向性NPを全身投与し、腫瘍微小環境（TME）のサイトカイン環境を改変して炎症性ケモカイン勾配を形成しエフェクターT細胞を動員する。B16F10メラノーマ、Panc02膵がん、4T1トリプルネガティブ乳がんで評価したところ、CD8+ T細胞の腫瘍浸潤と活性化が有意に増加し、DC、マクロファージ、NK細胞の enrichment も認められた。効果はリンパ節由来T細胞に依存し、免疫チェックポイント阻害剤併用時にはB16F10で75%の治癒反応を示した。二重アジュバント"
+      },
+      {
+        "title": "TGF-β superfamily and the microenvironment of acute myeloid leukemia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152905/",
+        "abstract": "Acute myeloid leukemia (AML) develops within a complex bone marrow microenvironment that actively influences leukemic-cell survival, immune escape, metabolic adaptation, and treatment response. The transforming growth factor-beta (TGF-β) superfamily comprises several ligand subfamilies, including TGF-βs, bone morphogenetic proteins (BMPs), growth differentiation factors (GDFs), activins, inhibins, and anti-Müllerian hormone (AMH). In AML, members of this superfamily participate in immune regulation, stromal remodeling, leukemic stem-cell maintenance, metabolic adaptation, and therapy resistance. This review summarizes evidence linking TGF-β superfamily signaling to the cellular and metabolic components of the AML microenvironment, with particular emphasis on macrophages, natural killer cells, dendritic cells, myeloid-derived suppressor cells, mesenchymal stromal cells, osteoblast-lineage cells, adipocytes, cancer-associated fibroblasts, regulatory lymphocytes, platelets, and neural components of the bone marrow niche. We also examine glucose, lipid, cholesterol, and amino-acid metabolism and distinguish mechanisms directly demonstrated in AML from findings derived from other hematological or solid-tumor models. Finally, we discuss therapeutic strategies targeting TGF-β superfamily signaling and the current levels of mechanistic, preclinical, and clinical evidence. Defining ligand-, receptor-, and compartment-specific functions may help identify biologically appropriate combinations of TGF-β pathway modulation with established AML therapies.",
+        "source": "PubMed",
+        "doi": "10.1007/s12032-026-03523-z",
+        "keyword": "NK cell therapy",
+        "title_ja": "TGF-βスーパーファミリーと急性骨髄性白血病の微小環境",
+        "summary_ja": "急性骨髄性白血病（AML）は骨髄微小環境内で発症し、白血病細胞の生存、免疫逃避、代謝適応、治療反応に影響する。TGF-βスーパーファミリーにはTGF-βs、BMPs、GDFs、アクチビン、インヒビン、AMHが含まれ、AMLでは免疫調節、間質リモデリング、白血病幹細胞維持、代謝適応、治療抵抗性に関与する。本レビューは、マクロファージ、NK細胞、樹状細胞、MDSC、間葉系間質細胞、骨芽細胞系細胞、脂肪細胞、CAF、制御性リンパ球、血小板、骨髄ニッチの神経成分など、AML微小環境の細胞・代謝構成要素とTGF-βシグナルの関連をまとめる。グルコース、脂質、コレステロール、アミノ酸代謝も検討し、AMLで直接示された機序と他モデル由来の知見を区別する。最後にTGF-βスーパーファミリー標的治療とエビデンスレベルを論じ、リガンド・受容体・区画特異的機能の解明が既存AML治療との適切な併用同定に寄与する可"
+      },
+      {
+        "title": "The immunopharmacology of oral squamous cell carcinoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152680/",
+        "abstract": "Oral squamous cell carcinoma (OSCC) creates a highly immunosuppressive microenvironment that impairs tumor recognition, dampens lymphocyte function, promotes myeloid and stromal dysfunction, and reduces the durability of therapeutic responses. This review critically assesses the druggable pathways, established and emerging therapies, mechanisms involved in resistance, predictive biomarkers, and immune-related toxicity within the immunopharmacology of OSCC. PD-1/PD-L1 blockade represents only one component of immune modulation. Treatment response is influenced by antigen-presentation defects, regulatory T cells, dysfunctional natural killer cells, tumor-associated macrophages, myeloid-derived suppressor cells, cancer-associated fibroblasts, cytokine and chemokine signaling, hypoxia, adenosine production, and metabolic competition. Therapeutic strategies targeting alternative checkpoints, cytokine pathways, myeloid recruitment and polarization, innate immune sensing, metabolic suppression, and co-stimulation have demonstrated variable preclinical and clinical activity. Primary and acquired resistance result from antigen loss, oncogenic signaling, immune exclusion, recruitment of suppressive myeloid cells, and metabolic adaptation across many tumors. Mixed head and neck cancer patient populations, limited numbers of OSCC cases, non-comparative study designs, insufficient pharmacokinetic/pharmacodynamic evaluation, and computationally derived associations limit interpretation. Future trials should include paired tumor, blood, and saliva analyses, spatial profiling, validated biomarkers, serial target-engagement measurements, and mechanism-based combinations.",
+        "source": "PubMed",
+        "doi": "10.1080/1750743X.2026.2774611",
+        "keyword": "NK cell therapy",
+        "title_ja": "口腔鳞状细胞癌的免疫药理学。",
+        "summary_ja": "口腔扁平上皮癌（OSCC）は高度に免疫抑制的な微小環境を形成し、腫瘍認識の障害、リンパ球機能の低下、骨髄系・間質系細胞の機能不全を引き起こし、治療応答の持続性を減弱させる。本レビューはOSCCの免疫薬理学における標的可能経路、既存・新興治療、抵抗性機序、予測バイオマーカー、免疫関連毒性を評価する。PD-1/PD-L1阻害は免疫調節の一要素に過ぎず、治療応答は抗原提示異常、制御性T細胞、機能不全NK細胞、腫瘍関連マクロファージ、骨髄由来抑制細胞、癌関連線維芽細胞、サイトカイン・ケモカインシグナル、低酸素、アデノシン産生、代謝競合に影響される。代替チェックポイント、サイトカイン経路、骨髄系細胞の動員・極性化、自然免疫センシング、代謝抑制、共刺激を標的とする戦略は可変的な前臨床・臨床活性を示す。原発性・獲得性抵抗性は抗原喪失、癌遺伝子シグナル、免疫排除、抑制性骨髄系細胞の動員、代謝適応に起因する"
+      },
+      {
+        "title": "LeaRes: Agentic Airway Flow Simulation at Population Scale",
+        "url": "http://arxiv.org/abs/2612.13594v1",
+        "abstract": "Patient-specific simulation of airway flow could inform the pulmonological assessment of ventilation and the design of inhaled therapies, but it has stayed in specialist laboratories because every step from a clinical scan to a simulation needs expert work. We present LeaRes, a cloud platform in which the analysis is requested in ordinary language and the case is carried from computed-tomography (CT) intake through segmentation, reconstruction, simulation and reporting, with an automatic check after each stage. The flow engine is a lattice Boltzmann solver on Cartesian voxel grids, which need no manual meshing. On the SimInhale benchmark it agreed with a published unsteady Reynolds-averaged solution along three measurement paths and on six planes. The pipeline was then run in batch on 46 routine clinical CT scans: the checks accepted 45 reconstructions, whose distal trees were regularised automatically to 30-120 outlets each, and the cohort was simulated at 15 and 30 litres per minute. Airway calibres decreased at the rate of the Weibel cast through the fifth generation and levelled off from the seventh, as in independent in vivo CT measurements. Doubling the flow rate raised the pressure drop by a factor of 3.8 (cohort median); the resistances of the truncated trees, 1.0 and 1.9 cmH$_2$O/(L/s), are not whole-airway resistances, and on one geometry halving the grid spacing lowered the pressure drop by 38%, so the absolute values are upper estimates. The friction factor followed a power law in Reynolds number, two to three times the Poiseuille value at a Reynolds number of 100 and at the level, though not the slope, of the estimate of Pedley and co-workers. At 30 litres per minute the turbulent kinetic energy in the mid generations differed by an order of magnitude between patients, a variability that a single idealised geometry cannot show.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "LeaRes：群体规模下的智能体气道流动模拟",
+        "summary_ja": "LeaResは、通常言語で依頼された気道流れ解析をCT取得からセグメンテーション、再構成、シミュレーション、報告まで自動検査付きで実行するクラウドプラットフォームである。流体エンジンには手動メッシュ不要の直交ボクセル格子上の格子ボルツマン解法を採用し、SimInhaleベンチマークで非定常RANS解と一致した。46例の臨床CTにバッチ適用し45例が検査を通過、末梢樹は30～120出口に自動正規化され毎分15・30Lで解析された。気道径は第5世代までWeibel鋳型の割合で減少し第7世代以降頭打ちとなった。流量倍増で圧力損失は3.8倍（中央値）となり、絶対値は上限推定である。摩擦係数はレイノルズ数の冪則に従い、Re=100でPoiseuille値の2～3倍だった。30L/分で中間世代の乱流運動エネルギーは患者間で桁違いに異なり、単一理想形状では示せない多様性が確認された。"
+      },
+      {
+        "title": "Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency",
+        "url": "http://arxiv.org/abs/2612.13423v1",
+        "abstract": "Drawing several samples and combining them is standard test-time practice. When outputs are sets (entity mentions, relation triples, labels, keyphrases), combining means keeping the candidates that appear in more than a fraction $θ$ of samples, and practice defaults to $θ= 1/2$. Across 246 model-dataset cells from 29 checkpoints of the main grid and five kinds of set-valued output, the F1-optimal threshold lies below one half in 192. The reason is that a sample frequency is not a probability of correctness: every task family we measure is overconfident. Sampling sharpness accounts for the extra miscalibration of instruction-tuned models wherever tuned and base samplers can be matched: temperature and instruction tuning are two routes to sharpness, and matching tuned and base checkpoints on sharpness removes the apparent tuning gap (on the same points, from +0.099 to +0.001 across 17 base/instruct pairs). We show that if precision is proportional to frequency, the unknown scale of the overconfidence cancels from the optimal threshold, which becomes a fixed point that needs only the number of gold items. Estimating that number from the samples gives $θ_{\\mathrm{self}}$, a rule with zero labels and zero parameters; on our grid it beats a grid search on ten labeled examples (+0.013 F1, interval above zero). It falls short when models over-produce, as on several real-world tasks; correcting the gold count from ten inputs removes most of that loss: the resulting $θ_ρ$ beats grid search on our grid (+0.017) and on six real-world tasks in biomedical, e-commerce, legal, privacy, job-posting and content-moderation text (+0.009; intervals above zero), with no item-level labels. On these tasks, what aggregation buys over a greedy decode is precision: it rises in all 89 cells.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "サンプル頻度は確率ではない：集合値自己整合性のためのラベル不要な閾値",
+        "summary_ja": "複数サンプリングの統合は標準的なテスト時手法である。集合値出力では頻度がθ超の候補を保持し、慣例的にθ=1/2とするが、246のモデル・データセット組のうち192でF1最適閾値は1/2未満だった。理由はサンプル頻度が正解確率ではないことで、測定した全タスク族は過信傾向にある。サンプリングの鋭さがinstruction-tunedモデルの較正誤差を説明し、温度とinstruction tuningは鋭さへの二経路で、鋭さを揃えるとtuning差は+0.099から+0.001へ消える。精度が頻度に比例すれば過信の未知スケールは最適閾値から相殺され、gold数のみ必要な不動点となる。サンプルからgold数を推定するθ_selfはラベル・パラメータ不要で、10例のgrid searchを上回る(+0.013 F1)。過剰生成時は劣るが、10入力からgold数を補正したθ_ρはgrid search"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "[The new faces of allorecognition in kidney transplantation].",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152573/",
+        "abstract": "Understanding of the pathophysiology of renal transplant rejection has long been limited to direct and indirect allorecognition pathways. This review summarises recent advances in allorecognition in renal transplantation, incorporating experimental, translational and clinical data from the literature over the past five years. Regarding direct recognition, immunopeptidome data highlight the narrowness of the repertoire targeted by the allogeneic response. The recently described inverted direct pathway, whereby donor T cells help recipient B cells, accounts for the early production of donor-specific antibodies (DSA). On the innate side, two allorecognition mechanisms have been identified: the 'missing self' activates natural killer (NK) cells and contributes to microvascular inflammation, and the SIRPα/CD47 mismatch activates monocytes and is associated with acute rejection and graft fibrosis. These findings are changing the immunological paradigm. They open up new avenues for therapeutic targets and risk stratification.",
+        "source": "PubMed",
+        "doi": "10.1684/ndt.2026.210",
+        "keyword": "NK cell therapy",
+        "title_ja": "腎移植における同種認識の新たな局面",
+        "summary_ja": "腎移植拒絶の病態理解は従来、直接・間接同種認識経路に限られていた。本レビューは過去5年の実験・トランスレーショナル・臨床データを統合し、最近の進展をまとめる。直接認識では、免疫ペプチドーム解析により同種反応の標的レパートリーが狭いことが示された。新たに記載された逆直接経路では、ドナーT細胞がレシピエントB細胞を助け、ドナー特異的抗体（DSA）の早期産生を説明する。自然免疫側では2つの同種認識機構が同定された。「missing self」はNK細胞を活性化し微小血管炎症に寄与し、SIRPα/CD47ミスマッチは単球を活性化し急性拒絶や移植片線維化と関連する。これらの知見は免疫学的パラダイムを変え、治療標的やリスク層別化の新たな道を開く。"
+      },
+      {
+        "title": "Collective ordering regulates escape in confined active systems",
+        "url": "http://arxiv.org/abs/2612.13672v1",
+        "abstract": "How does collective organization control the escape of active particles from confinement? We investigate this question for microswimmers confined in spherical domains with a narrow aperture. Cell-cell interactions drive the population into a dense, MIPS-like condensed phase that fundamentally reshapes the escape dynamics. The condensate generates two dynamically coupled subpopulations: slowly swimming cells trapped in the condensed phase and fast, freely swimming cells that escape efficiently through the aperture. Continuous non-equilibrium evaporation of the condensate therefore acts as a source of escaping swimmers, producing non-exponential escape kinetics governed by the lifetime of the condensed phase. Once the condensate is depleted, the dynamics cross over to simple exponential decay, characteristic of independent escape. We show how this collective-to-independent transition depends on density, confinement geometry and cell-wall interactions. These results reveal condensate evaporation as a mechanism for regulating escape in confined active matter and provide a physical framework for the collective release of microbial parasites through opercula, where motile zoospores emerge from spherical sporangia.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "集団的秩序が閉じ込められたアクティブ系の脱出を制御する",
+        "summary_ja": "集団的秩序が閉じ込められたアクティブ系の脱出を制御する仕組みを、狭い開口部を持つ球状領域に閉じ込めたマイクロスイマーで研究した。細胞間相互作用が集団を高密度なMIPS様凝縮相へ導き、脱出動態を根本的に変える。凝縮相は遅い遊泳細胞と開口部から効率よく脱出する速い自由遊泳細胞の二つの動的に結合した亜集団を生む。凝縮相の連続的な非平衡蒸発が脱出細胞の供給源となり、凝縮相の寿命に支配された非指数関数的脱出動態を生じる。凝縮相が枯渇すると独立脱出に特徴的な指数関数的減衰へ移行する。この集団的から独立的への転移が密度・閉じ込め形状・細胞壁相互作用に依存することを示す。凝縮相の蒸発が閉じ込めアクティブマターの脱出制御機構であることを明らかにし、球状胞子嚢から遊走性遊走子が放出される微生物寄生体の集団的放出の物理的枠組みを提供する。"
+      },
+      {
+        "title": "Improved Bounds for Two Unit Disk Covering Problems",
+        "url": "http://arxiv.org/abs/2612.13642v1",
+        "abstract": "We improve the known bounds for two problems of covering finite point sets in the plane by open unit disks. Let $σ$ and $\\widehatσ$ be the largest integers $n$ such that every $n$-point set can be covered by pairwise disjoint unit disks and, respectively, by unit disks covering each point exactly once. We prove $12\\leσ\\le42$ and $18\\le\\widehatσ\\le137$. Previously, $σ\\le49$ and $17\\le\\widehatσ\\le656$ were known, and $σ\\le43$ was shown in a recent extended abstract. The bound $σ\\ge12$ had been claimed, but the published argument relies on an incorrect numerical estimate. The upper bounds are witnessed by a 43-point and a 138-point configuration, designed using contact conditions on the four points of a lattice cell and verified non-coverable by exact computation. For the lower bounds, we strengthen Inaba's argument, which shows by an area estimate that any ten points are covered by some translate of the densest packing. We replace area by nonnegative weights: the relative positions of a closest pair are split into finitely many cases, each with weights found by linear programming and verified in integer arithmetic.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "2つの単位円板被覆問題に対する改良された上界",
+        "summary_ja": "本論文は、平面上の有限点集合を開単位円板で被覆する2問題の既知の限界を改善する。σを任意のn点集合が互いに素な単位円板で被覆可能な最大n、σ̂を各点をちょうど1回被覆する単位円板で被覆可能な最大nとすると、12≤σ≤42、18≤σ̂≤137を証明。従来はσ≤49、17≤σ̂≤656で、最近σ≤43が示されていた。σ≥12は主張されていたが公表証明は数値評価の誤りに依存。上界は格子セルの4点の接触条件で設計した43点・138点配置を厳密計算で非被覆検証。下界は稲葉の議論を強化し、面積評価を非負重みに置換。最近接対の相対位置を有限場合分けし、線形計画法で重みを求め整数演算で検証する。"
+      },
+      {
+        "title": "Percolation and contact correlations in fractal polymer networks",
+        "url": "http://arxiv.org/abs/2612.13591v1",
+        "abstract": "How many spatial contacts between monomers are needed to connect a folded polymer on the scale of its entire contour? We address this question by considering networks of polymer contacts, excluding the bonds along the backbone. As a reference, we introduce polymer Poisson--binomial networks, a class of inhomogeneous random graphs in which contacts are formed independently with probability $P(s)=c_N/s^γ$, where $s$ is the contour separation and $c_N$ fixes the mean contact degree $\\langle k\\rangle$. The exponent $γ=1$ marks the boundary between two regimes: for $γ\\leq1$, the network becomes locally tree-like with Poissonian degree statistics and exhibits Erdős--Rényi-like percolation, whereas for $γ>1$, the underlying contour geometry remains relevant in the thermodynamic limit. Using fractional Brownian conformations and randomized contact networks with identical distributions of contact lengths, we show that spatial correlations strongly suppress the growth of the largest connected component. We demonstrate analytically that the geometry of spatial contacts gives rise to a finite conditional probability of triangle closure, even when individual contact probabilities become vanishingly small. This leads to a nearly universal linear growth of the fraction of cycle-closing contacts at small mean degrees, $f_{\\rm cyc}\\simeq15\\langle k\\rangle/64$, in contrast to the cubic onset $f_{\\rm cyc}^{\\rm ER} \\simeq (4/3)\\left(\\langle k\\rangle-1\\right)^3$ above the percolation threshold in the Erdős--Rényi graph. Finally, analysis of single-cell Hi-C data reveals a substantially weaker suppression of connectivity in experimental chromatin networks, suggesting a role of coarse-graining and sparse contact sampling.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "フラクタル高分子ネットワークにおけるパーコレーションと接触相関",
+        "summary_ja": "折り畳まれたポリマー全体を接続するのに必要なモノマー間の空間的接触数を、主鎖結合を除く接触ネットワークとして解析した。参照モデルとして、接触が輪郭距離sに依存して確率P(s)=c_N/s^γで独立に形成されるポリマーPoisson–binomialネットワークを導入した。γ=1が境界で、γ≤1では局所的に木状でPoisson次数統計を示しErdős–Rényi型パーコレーションを示すが、γ>1では輪郭幾何が熱力学的極限でも重要となる。分数Brownian配置と同一接触長分布のランダム化ネットワークを用い、空間相関が最大連結成分の成長を強く抑制することを示した。接触確率が微小でも三角形閉包の条件付き確率が有限となることを解析的に示し、小平均次数でサイクル閉包接触の割合がほぼ普遍的に線形増加する（f_cyc≃15⟨k⟩/64）ことを導いた。単一細胞Hi-Cデータ解析では実験的クロマチンネットワ"
+      },
+      {
+        "title": "The ATLAS High-Granularity Timing Detector for the HL-LHC: project status and results",
+        "url": "http://arxiv.org/abs/2612.13524v1",
+        "abstract": "The HGTD is a novel detector introduced by ATLAS to augment the new all-silicon Inner Tracker (ITk) in the pseudorapidity range from 2.4 to 4.0, adding the capability to measure charged-particle trajectories in time as well as in space. Two double-sided layers of silicon sensors will provide precision timing information for charged particles, with a resolution as good as 30 ps per track. This information will help assign each track to the correct vertex, recovering the ATLAS reconstruction performance at HL-LHC by enhancing the experiment's pile-up rejection and also providing bunch-by-bunch luminosity measurements. Readout cells have a size of 1.3mm x 1.3 mm, leading to a highly granular detector with 3.6 million channels. Low-Gain Avalanche Detectors (LGAD) technology has been chosen as it provides enough gain to reach the large signal over noise ratio needed while maintaining rapid signal rise time. The requirements and overall specifications of the HGTD will be presented as well as the technical design and the project status. The R&D efforts on the detector components and construction, supported by laboratory and test beam results, will also be described.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "HL-LHC向けATLAS高粒度タイミング検出器：プロジェクトの現状と成果",
+        "summary_ja": "ATLASはHL-LHCに向け、全シリコン内部飛跡検出器ITkを補完する新型HGTDを開発中である。擬ラピディティ2.4～4.0の領域で荷電粒子の飛跡を時間方向にも測定し、二層の両面シリコンセンサーで30 ps/飛跡の時間分解能を実現する。これによりパイルアップ除去性能を高め、各飛跡を正しい頂点に割り当てて再構成性能を回復するとともに、バンチ毎のルミノシティ測定も可能とする。読み出しセルは1.3mm×1.3mmで、360万チャンネルの高精細検出器となる。LGAD技術を採用し、高速信号立ち上がりを保ちつつ必要十分な利得を得る。本発表では要求仕様、技術設計、プロジェクト状況、検出器構成要素の研究開発と建設、実験室・テストビーム結果を報告する。"
+      },
+      {
+        "title": "Local Latent Recovery in Infinite Gaussian Mixtures: Sharp Near-Polynomial Rates",
+        "url": "http://arxiv.org/abs/2612.13478v1",
+        "abstract": "In infinite Gaussian location mixtures with compactly supported mixing distributions, the mixture density can be estimated at nearly parametric rates, whereas global recovery of the mixing distribution under optimal transport distances is generally limited to logarithmic rates. We show that this global limitation need not govern the recovery of local mixing features. Our analysis rests on a sharp global inverse bound for the sub-Gaussian Orlicz-Wasserstein distance, which is particularly sensitive to small amounts of mass displaced over long distances. For a countably discrete true mixing distribution, this bound yields much stronger control of local features: the fitted mass away from the true support, the mass of a separated block of atoms, and the mass, center, and spread within the cell of an isolated atom. With fixed positive separation and, where relevant, mass bounded away from zero, a Hellinger error of at most $\\varepsilon$ yields local error bounds of the form $\\exp(-c\\log(1/\\varepsilon)/\\log\\log(1/\\varepsilon))$. Consequently, any polynomial Hellinger estimation rate yields a near-polynomial local recovery rate $\\exp(-c\\log n/\\log\\log n)$. We illustrate this transfer for nonparametric maximum likelihood estimators and Dirichlet process mixture posteriors and establish analogous guarantees for cells constructed from the fitted mixing distribution. Matching lower bounds establish the sharpness of the global inverse bound and the near-polynomial minimax order in every fixed dimension. When the common covariance is unknown, density closeness alone still yields near-polynomial recovery of masses and centers, but not local spread. With an isolated atom, selecting the covariance of largest trace within a density confidence set also recovers the covariance and local spread at near-polynomial rates, which are minimax sharp in dimension one.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "無限ガウス混合における局所潜在回復：鋭い準多項式レート",
+        "summary_ja": "無限ガウス位置混合モデル（台がコンパクトな混合分布）では、混合密度はほぼパラメトリックなレートで推定できる一方、最適輸送距離の下での混合分布の大域的復元は対数レートに限られる。本論文は、この大域的限界が局所的な混合特徴の復元を支配する必要はないことを示す。解析の鍵は、sub-Gaussian Orlicz-Wasserstein距離に対する鋭い大域的逆上界であり、長距離に移動した少量の質量に特に敏感である。可算離散な真の混合分布に対し、この上界は局所特徴（真の台から離れた適合質量、分離した原子ブロックの質量、孤立原子のセル内の質量・中心・広がり）のより強い制御を与える。分離が正で質量がゼロから離れる場合、Hellinger誤差εに対しexp(-c log(1/ε)/log log(1/ε))型の局所誤差界が得られ、多項式Hellingerレートからnear-polynomialな局所復元レ"
+      },
+      {
+        "title": "The mitochondria paradox: where Boltzmann and Clausius temperatures separate",
+        "url": "http://arxiv.org/abs/2612.13454v1",
+        "abstract": "Molecular thermometers report mitochondria up to 10 K hotter than their surroundings, while heat conduction with the available metabolic power allows at most microkelvins. The paradox rests on reading the thermometer as the temperature of the water around it. Ratiometric thermometers instead read the population statistics of the probe molecule, and quenching or lifetime methods, such as the dye reporting mitochondria near 50 $^\\circ$C, measure its escape rates, i.e., dynamical activity. In an agitated system, driven by non-thermal kicks from the respiratory machinery, both can read \"hot\" while the heat that the agitation delivers to the surrounding water stays tiny: it saturates for strong agitation and is suppressed at the mechanical contact for slow, persistent driving. In a three-state probe, a reading 8 K above the bath goes with $3\\times10^{-8}$ pW of heat per probe molecule. Mitochondria may read hot, but in the sense of their thermometers' populations and activity, not in the sense of heat: the matrix water stays at the temperature of the cell.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ミトコンドリアのパラドックス：ボルツマン温度とクラウジウス温度が分離する場所",
+        "summary_ja": "分子温度計はミトコンドリアが周囲より最大10 K高温と報告するが、利用可能な代謝電力による熱伝導では高々マイクロケルビンしか許されない。このパラドックスは、温度計の読みを周囲の水の温度と解釈することに起因する。比測定型温度計はプローブ分子の集団統計を、消光法や寿命法（ミトコンドリアを約50 °Cと報告する色素など）はその脱励起速度、すなわち動的活性を測る。呼吸機構からの非熱的キックで駆動される撹拌系では、両者が「高温」を示しても、撹拌が周囲の水に与える熱は微小で、強い撹拌では飽和し、遅く持続的な駆動では機械的接触で抑制される。三状態プローブでは、浴より8 K高い読みはプローブ分子あたり3×10⁻⁸ pWの熱に対応する。ミトコンドリアは高温と読めるが、それは熱ではなく温度計の集団分布と活性の意味であり、マトリックスの水は細胞の温度に保たれる。"
+      },
+      {
+        "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
+        "url": "http://arxiv.org/abs/2612.13449v1",
+        "abstract": "We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: (i) a 4B model on local hardware passes 125/125 on an enterprise certification battery over three production corpora, with zero confabulated values; (ii) the production system nearly doubles cross-domain bridge discovery over flat retrieval at the 2B edge class, with the advantage largest exactly where on-premises deployments operate; (iii) on a 1,000-question public multi-hop benchmark, the production configuration -- local 35B on the agentic path -- is the best of four path x model cells (85.15% content accuracy), matching the companion paper's frontier-API cell (84.95%) at zero per-token cost; zero of 4,000 answers are classified ungrounded; (iv) on two held-out corpora never seen -- enterprise SEC filings and research papers -- the same 4B system reaches 83.3% correct-or-partial, nine times the bare 4B (9.2%) and 6.3 points above flat retrieval, with zero confabulated values. Verifiability on the adversarial TAT-QA sample: 89% of correct answers traceable to source, versus 56% for conventional retrieval. All measurements come from one deployment across seven domains, with no per-domain tuning.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ノエシス：作り話をせずに企業知識を検索——あらゆるモデル規模での会話、分野横断的な統合、数値推論",
+        "summary_ja": "Noesisは決定論優先の実運用向け検索システムで、企業RAGの4領域（マルチターン会話、別管理KB間のクロスドメイン統合、財務文書の数値推論、根拠付き単発業務）で評価された。既存RAG/GraphRAGは実企業クエリで10%超のconfabulation（捏造値）を生むが、Noesisはローカル4Bモデルが3コーパスの認証試験で125/125合格・捏造ゼロ。2Bエッジ級でクロスドメイン橋渡し発見がフラット検索の約2倍、オンプレ運用域で優位最大。1,000問マルチホップ公開ベンチでローカル35Bエージェント経路が4経路中最高85.15%（フロンティアAPIの84.95%に匹敵、トークンコストゼロ）、4,000回答中ungroundedゼロ。未見のSEC開示・論文でも4Bが83.3%正解/部分正解（素の4Bの9.2%の9倍、フラット検索比+6.3pt、捏造ゼロ）。TAT-QAで正解の89%が"
+      }
+    ],
+    "農学": [],
+    "工学": [
+      {
+        "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+        "url": "http://arxiv.org/abs/2612.13502v1",
+        "abstract": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified against ground truth. The agent receives the group's inputs (raw instrument files, public data or a simulator), domain-specific software and a time limit, and chooses its own method. A verifier reruns the agent's code and compares the outputs with sealed references, using expert-validated outcome checks. Every task with a known answer has a reference solution that reaches it from the same inputs and tools. Of seven frontier models, the best passes 24.3% of single attempts, and 31 tasks are passed by none. The models mostly process the raw data and run the scientific software correctly. They fail at scientific reasoning, the chain of decisions that turns processed data into a correct result, which is the core skill the benchmark measures. In two cases agents produced results the contributing experts did not have. One corrected the experts' own reference. It found a magnetic ground state for a uranium nitride lower in energy than the one the reference used, and we replaced the reference after reproducing it. Another reproduced 4 of 6 target patterns in a human heart-cell model, in one unattended 8-hour run, on a problem that the lab which posed it has not solved. We release the tasks, verifier outputs and review records, and invite the scientific community to contribute tasks from their own fields.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "AI4Sci-Bench：AIエージェントのためのエンドツーエンド科学タスク",
+        "summary_ja": "AI4Sci-Benchは、10以上の大学・研究所・国立研究所の科学者らと構築した100のエンドツーエンド解析タスクのベンチマークである。各タスクは貢献グループが自研究で実施する解析で、生命科学、化学・材料、臨床・集団健康、物理、数学、神経科学に及ぶ。エージェントは生データ、領域特化ソフトウェア、制限時間を与えられ手法を自ら選択する。検証器はコードを再実行し、封印参照解と専門家検証済みの判定で比較する。7つのフロンティアモデルのうち最良でも単回試行の通過率は24.3%、31タスクは全モデル未達だった。モデルは生データ処理やソフトウェア実行は概ね正確だが、処理データを正解へ導く科学的推論の連鎖で失敗する。エージェントが専門家未取得の結果を出した例も2件あり、一つは窒化ウランの参照解をより低エネルギーな磁気基底状態で修正させた。タスク・検証出力・レビュー記録を公開し、コミュニティからのタスク提"
+      }
+    ],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Phytochemicals, exosomal crosstalk, and nanocarriers in Multidrug-resistant breast cancer: translational challenges and future perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153278/",
+        "abstract": "Multidrug resistance (MDR) remains a major obstacle to breast cancer chemotherapy, driven by ATP-binding cassette transporter overexpression, apoptosis evasion, enhanced DNA repair, and tumor microenvironment remodeling. Exosomes mediate intercellular communication and may transfer resistance-associated molecules, including P-glycoprotein and oncogenic non-coding RNAs, from resistant to sensitive breast cancer cells, promoting resistance across tumors. Phytochemicals, including alkaloids, flavonoids, and terpenoids, have shown potential to counter MDR through transporter inhibition, modulation of PI3K/AKT signaling, apoptosis induction, and suppression of cancer stem cells. However, clinical translation is constrained by poor phytochemical bioavailability, with plasma concentrations often below those used in vitro, reliance on two-dimensional cell models, inconsistent exosome isolation methods, and conflicting evidence regarding synergistic effects. Exosomal transfer of P-glycoprotein also remains contested because of possible contamination by non-exosomal vesicles. Nanotechnology-based delivery systems may improve solubility, enable stimuli-responsive release, and enhance tumor targeting, but challenges involving scalability, batch reproducibility, and regulatory approval persist. This review synthesizes current evidence and highlights translational gaps in phytochemical-based strategies against MDR breast cancer. Future studies should prioritize patient-derived organoids, AI-assisted nanoformulation design, standardized reference compounds, multicentre validation, biomarker-guided clinical trials, and transparent reporting of negative findings to strengthen the evidence base and assess durable clinical benefit.",
+        "source": "PubMed",
+        "doi": "10.1080/20415990.2026.2774684",
+        "keyword": "Exosomes",
+        "title_ja": "多剤耐性乳がんにおける植物化学物質、エクソソームを介したクロストーク、およびナノキャリア：トランスレーショナルな課題と将来の展望",
+        "summary_ja": "多剤耐性（MDR）乳癌の化学療法における主要な障壁は、ABCトランスポーター過剰発現、アポトーシス回避、DNA修復亢進、腫瘍微小環境リモデリングである。エクソソームは細胞間通信を媒介し、P糖タンパク質やoncogenic non-coding RNAを耐性細胞から感受性細胞へ伝達し、腫瘍全体の耐性を促進する。アルカロイド、フラボノイド、テルペノイド等のフィトケミカルは、トランスポーター阻害、PI3K/AKTシグナル調節、アポトーシス誘導、癌幹細胞抑制を通じMDRに対抗する可能性を示す。しかし、バイオアベイラビリティの低さ、二次元細胞モデルへの依存、エクソソーム単離法の不一致、相乗効果に関する相反するエビデンスが臨床応用を制限する。P糖タンパク質のエクソソーム移行も非エクソソーム小胞混入のため議論中である。ナノキャリアは溶解性改善、刺激応答性放出、腫瘍標的化を可能にするが、スケーラビリティ、"
+      },
+      {
+        "title": "Regulatory landscape of medical practice involving extracellular vesicles in Japan.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150971/",
+        "abstract": "Extracellular vesicles (EVs), including exosomes, are nanometer-sized vesicles that play key roles in intercellular communication and are being investigated for therapeutic applications. However, to the best of our knowledge, no EV-based products have been approved in the major countries. Over recent years, private practice involving industry-provided stem cell culture supernatant (SCCS) reagents labeled as \"Research-Use-Only\" or in-house dispensed SCCS has expanded and is often advertised as \"exosome therapy,\" raising concerns relating to safety risks. In Japan, the Act on the Safety of Regenerative Medicine comprehensively regulates medical technologies using unapproved regenerative medicines; however, the clinical use of unapproved EV-based products or SCCS reagents in private practice falls outside the scope of this act and is predominantly left to the discretion of physicians. The government issued warnings to medical practitioners to ensure the safe clinical use of unapproved EV-based products or SCCS reagents, and to industries to comply with existing laws when marketing and selling these products. Recent discussions among governments and academic societies have highlighted the need for appropriate regulation of the clinical use of unapproved EV-based products or SCCS reagents in private practice. Research and development efforts are progressing to establish quality-control strategies for EV-based pharmaceutical products. This report aims to provide an overview of Japan's current regulatory landscape and research progress and contribute to a constructive international dialogue on the development of specific regulations for unapproved EV-based products and SCCS reagents.",
+        "source": "PubMed",
+        "doi": "10.1016/j.reth.2026.101209",
+        "keyword": "Exosomes",
+        "title_ja": "日本における細胞外小胞を用いた医療行為の規制環境",
+        "summary_ja": "細胞外小胞（EV）は細胞間通信を担うナノサイズの小胞で、治療応用が研究されているが、主要国で承認されたEV製品はない。近年、「研究用」表示の幹細胞培養上清（SCCS）試薬や院内調製SCCSを用いた自由診療が「エクソソーム療法」として拡大し、安全性への懸念が生じている。日本では再生医療等安全性確保法が未承認再生医療技術を規制するが、自由診療での未承認EV製品・SCCS試薬の臨床使用は同法の対象外で、主に医師の裁量に委ねられている。政府は安全な臨床使用と販売時の法令遵守を求める警告を発出した。政府・学会間で適切な規制の必要性が議論され、EV医薬品の品質管理戦略の研究も進む。本報告は日本の規制状況と研究進展を概観し、未承認EV製品・SCCS試薬の規制に関する国際的対話に資することを目的とする。"
+      },
+      {
+        "title": "Ordered Porous Layer Interferometry on Tubular Silica Colloidal Crystal Films for Real-Time Drug Screening and Affinity Determination.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43124937/",
+        "abstract": "Drug screening is a pivotal step in pharmaceutical development, and efficient screening methodologies are essential for expediting the identification of drug candidates. However, existing approaches often lack real-time, label-free kinetic monitoring capabilities, thereby hindering comprehensive evaluation of drug-target binding behaviors. Herein, we report a real-time drug screening platform based on tubular silica colloidal crystal (TSCC) films integrated with ordered porous layer interferometry (OPLI). The TSCC films are fabricated on the inner walls of glass tubes via solvent evaporation-induced vertical deposition, exhibiting highly ordered three-dimensional porous structures. Three target immobilization strategies are systematically compared, and the optimal strategy yields the highest target loading and drug binding signal owing to oriented immobilization. The platform enables real-time monitoring of drug-target binding kinetics and allows discrimination between distinct drugs as well as different drug concentrations. Moreover, reliable kinetic analysis is maintained across various matrices, including complex biological samples. This low-cost, label-free, and real-time platform provides a promising tool for drug screening, affinity ranking, and evaluation of combination therapies.",
+        "source": "PubMed",
+        "doi": "10.1021/acs.analchem.6c07031",
+        "keyword": "Exosomes",
+        "title_ja": "管状二氧化硅胶体晶体薄膜上的有序多孔层干涉测量法用于实时药物筛选和亲和力测定",
+        "summary_ja": "本論文は、管状シリカコロイド結晶（TSCC）膜と秩序多孔層干渉法（OPLI）を統合したリアルタイム薬剤スクリーニング基盤を報告する。TSCC膜は溶媒蒸発誘起垂直堆積法によりガラス管内壁に作製され、高度に秩序化した三次元多孔構造を示す。3種の標的固定化戦略を比較し、配向固定化による最適戦略が最高の標的担持量と薬剤結合シグナルを与えた。本基盤は薬剤－標的結合動態のリアルタイム監視を可能にし、異なる薬剤や濃度の識別を実現する。さらに複雑な生体試料を含む各種マトリックスで信頼性の高い動態解析が維持される。低コスト・ラベルフリー・リアルタイムの本基盤は、薬剤スクリーニング、親和性ランキング、併用療法評価に有望なツールを提供する。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Blood-Derived Products in Ophthalmology: Biological Mechanisms, Clinical Evidence, and Translational Perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153088/",
+        "abstract": "Blood-derived products have emerged as a compelling therapeutic paradigm in regenerative ophthalmology, offering a biologically rich alternative to conventional pharmacology for the management of both anterior and posterior segment disease. Available in formulations ranging from fluid eye drops to semi-solid platelet gels, these products mimic the complex bioactive environment of natural tears and tissues, delivering an endogenously balanced mixture of growth factors (GFs), cytokines, vitamins and matrix proteins that promote epithelial healing, neural regeneration and immune modulation. This review synthesises the biological rationale and clinical evidence for autologous and allogeneic preparations, including autologous serum eye drops, platelet-rich plasma, plasma rich in GFs, platelet-rich fibrin, umbilical cord blood serum and platelet lysate. The most consistent evidence for their use on the ocular surface, including results from several small randomised trials, supports their use in severe dry eye disease, whereas their use in neurotrophic keratitis, persistent epithelial defects, limbal stem cell deficiency and chemical burns is supported mainly by reports from uncontrolled case series. In the vitreoretinal field, platelet-based products have been used as adjuncts to vitrectomy, mainly for managing large, chronic, myopic and refractory macular holes, with encouraging closure rates in non-randomised series but inconclusive randomised evidence, and with emerging but still investigational roles in optic disc pit maculopathy and proliferative vitreoretinopathy. While autologous formulations remain limited by inter-individual variability and patients' systemic health, pooled allogeneic strategies may provide standardised, reproducible concentrations of neurotrophic and epitheliotrophic factors, although clinical evidence for these products, including pooled platelet lysate, is still preliminary. Persistent obstacles include the scarcity of large randomised trials, the absence of standardised preparation protocols and fragmented regulatory frameworks that vary widely across countries. A genuine paradigm shift will require not only technological standardisation but also concerted international regulatory harmonisation, alongside next-generation exosome-based, nanoparticle-delivered and personalised biological therapeutics.",
+        "source": "PubMed",
+        "doi": "10.1007/s40123-026-01544-5",
+        "keyword": "Exosomes",
+        "title_ja": "眼科における血液由来製品：生物学的機序、臨床的エビデンス、およびトランスレーショナルな展望",
+        "summary_ja": "血液由来製品は、前眼部・後眼部疾患に対する再生眼科学の治療選択肢として注目されている。涙液様の成長因子、サイトカイン、ビタミン、基質蛋白質を供給し、上皮治癒、神経再生、免疫調節を促す。自己血清点眼、多血小板血漿、PRGF、多血小板フィブリン、臍帯血血清、血小板ライセートなどが含まれる。眼表面では重症ドライアイへの有効性が小規模ランダム化試験で比較的一貫して支持される一方、神経栄養性角膜炎、遷延性上皮欠損、輪部幹細胞不全、化学熱傷では非対照症例報告が主である。網膜硝子体領域では難治性黄斑円孔などへの補助療法として閉鎖率改善が報告されるが、ランダム化エビデンスは不十分である。自己製剤は個体差や全身状態の影響を受け、同種プール製剤は標準化の可能性があるがエビデンスは予備的である。大規模試験の不足、調製法の非標準化、規制の国際的不統一が課題であり、技術標準化と規制調和、次世代のエクソソーム・ナノ粒"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Marine-Inspired Small Extracellular Vesicle-Loaded Wet-Adhesive Hydrogel with Sr2+ Release Enables Immunomodulatory Cartilage Regeneration via Wnt/β-Catenin Inhibition.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43124921/",
+        "abstract": "Effective cartilage repair remains challenging because hydrogel-based strategies must coordinate structural support, sustained delivery of regenerative cues, immune microenvironment remodeling, and pathway-directed chondrogenic regulation. Here, we report a marine-inspired multifunctional hydrogel, termed GMPSE, constructed by incorporating polydopamine nanoparticles (PDA-NPs), strontium ions (Sr2+), and bone marrow mesenchymal stem cell-derived small extracellular vesicle (BMSC-sEV)-enriched preparation into a fish-scale-derived methacrylated gelatin (GelMA). GelMA provides an injectable and photo-cross-linkable matrix for conformal defect filling, PDA-NPs contribute to the adhesive and reactive oxygen species (ROS)-scavenging properties of the formulation, Sr2+ provides sustained ionic stimulation, and BMSC-sEVs serve as cell-free paracrine regulators. GMPSE exhibited a homogeneous porous architecture, favorable injectability, elastic-dominated viscoelastic behavior, lap-shear adhesion on glass substrates, and sustained release of both Sr2+ and BMSC-sEVs. Ex vivo lap-shear testing of porcine cartilage-hydrogel-glass assemblies after 10 min of water immersion yielded a nominal apparent strength of approximately 62.4 kPa for GMPSE. In vitro, GMPSE supported chondrocyte viability, spreading, migration, and three-dimensional survival, reduced intracellular ROS levels, attenuated inflammatory macrophage activation and promoted a repair-associated marker profile, and enhanced BMSC chondrogenic differentiation, as evidenced by increased SOX9, collagen type II, and aggrecan expression. Transcriptomic profiling and pathway-reactivation experiments supported a contribution of canonical Wnt/β-catenin suppression to GMPSE-enhanced chondrogenesis. In an acute osteochondral model, GMPSE promoted defect filling and cartilage-like repair tissue formation, supported subchondral bone repair, and increased CD206-associated staining in the repair region at 12 weeks. Overall, this study presents a marine-derived, wet-adhesive, immunomodulatory, and cell-free bioactive hydrogel platform for minimally invasive cartilage regeneration.",
+        "source": "PubMed",
+        "doi": "10.1021/acsnano.6c13243",
+        "keyword": "sEVs",
+        "title_ja": "海洋仿生小细胞外囊泡负载湿粘附水凝胶通过释放Sr2+抑制Wnt/β-Catenin实现免疫调节性软骨再生",
+        "summary_ja": "本論文は、軟骨修復用の海洋由来多機能ハイドロゲルGMPSEを報告している。魚鱗由来メタクリル化ゼラチン（GelMA）にポリドーパミンナノ粒子（PDA-NPs）、ストロンチウムイオン（Sr2+）、骨髄間葉系幹細胞由来small extracellular vesicle（BMSC-sEV）を組み込み作製した。GelMAは注入・光架橋性マトリックス、PDA-NPsは接着性とROS消去、Sr2+は持続的イオン刺激、BMSC-sEVは無細胞性パラクリン制御を担う。GMPSEは多孔質構造、注入性、粘弾性、接着性、Sr2+とBMSC-sEVの持続放出を示し、水中10分後のブタ軟骨接着強度は約62.4 kPaであった。in vitroで軟骨細胞生存・遊走を支持し、ROS低下、炎症性マクロファージ活性抑制、BMSC軟骨分化（SOX9、II型コラーゲン、アグリカン増加）を促進した。Wnt/β-catenin"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "**注目すべき5トピック（要約）**\n\n1. **適応型g-NK細胞によるMS自己反応性リンパ球の選択的排除**：NKG2C陽性g-NK細胞がADCCを介しCNS反応性B/T細胞を標的化。自己免疫疾患への細胞療法の新機軸として、難治性MSへの臨床応用が期待される。\n\n2. **プライム・プル型ナノ粒子ワクチンによる免疫冷腫瘍の再プログラム**：STING/TLR4アゴニスト共封入NPでリンパ節T細胞を動員。固形腫瘍の免疫療法抵抗性克服に向けた戦略的基盤を提示。\n\n3. **日本におけるEV（エクソソーム）診療の規制動向**：承認EV製品が無い中、「研究用」SCCSを用いた自由診療が拡大。安全性・規制整備の緊急性を示す重要課題。\n\n4. **MDR乳癌におけるエクソソーム・植物化学物質・ナノキャリアの連関**：エクソソームがP-gp等を介し薬剤耐性を媒介。ナノキャリア併用による耐性克服の翻訳的展望を議論。\n\n5. **Sr²⁺放出型海洋由来sEV搭載湿潤接着ハイドロゲルによる軟骨再生**：Wnt/β-カテニン阻害を介した免疫調節型再生。sEVと生体材料融合の軟骨治療への応用可能性を示す。\n\n（合計約480文字）"
+}

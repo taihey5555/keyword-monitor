@@ -1,0 +1,237 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [
+      {
+        "title": "Polymorphisms in the Klotho gene cause early myocardial infarction.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161133/",
+        "abstract": "Klotho gene polymorphisms are known to be involved in kidney diseases, osteoporosis, neurological diseases, hypertension, and cardiovascular (CV) diseases, such as coronary artery disease. Klotho gene polymorphisms rs9536314 and rs9527025 co-segregate and related with a variety of diseases but not investigated in early acute myocardial infarction (MI). In our study, we aimed to investigate the roles of KL rs9536314 and KL rs9527025 polymorphisms in the development of early MI.",
+        "source": "PubMed",
+        "doi": "10.1016/j.repc.2026.06.010",
+        "keyword": "Klotho",
+        "title_ja": "Klotho遺伝子の多型は早期心筋梗塞を引き起こす。",
+        "summary_ja": "Klotho遺伝子多型は腎疾患、骨粗鬆症、神経疾患、高血圧、冠動脈疾患などの心血管疾患に関与することが知られている。rs9536314とrs9527025は共分離し様々な疾患と関連するが、早期急性心筋梗塞（MI）では未検討であった。本研究はKL rs9536314およびKL rs9527025多型の早期MI発症における役割を検討することを目的とした。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Mechanism-Guided Cellular Immunotherapy in Multiple Myeloma: Clinical Strategies, Resistance Biology, and Future Directions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158964/",
+        "abstract": "Cellular immunotherapy has moved multiple myeloma from a model of indefinite multidrug suppression toward the possibility of deep, treatment-free remission after a single immune intervention. The transition is clinically consequential but biologically incomplete: B-cell maturation antigen (BCMA)-directed chimeric antigen receptor (CAR) T cells produce unprecedented response depth, yet relapse, infection, delayed cytopenia, neurotoxicity, manufacturing attrition, and unequal access prevent durable population-level benefit. This review develops a strategy-oriented framework for cellular therapy rather than a catalog of products. It connects target biology, T-cell fitness, disease kinetics, tumor microenvironment, bridging therapy, lymphodepletion, response assessment, resistance, toxicity prevention, and post-infusion surveillance. Approved idecabtagene vicleucel and ciltacabtagene autoleucel are analyzed alongside emerging GPRC5D-, CD38-, SLAMF7-, CD19-, and dual-target constructs; T-cell receptor-engineered cells; marrow-infiltrating lymphocytes; dendritic-cell vaccines; natural killer (NK) and CAR-NK platforms; and allogeneic or in vivo-generated products. Earlier-line deployment may improve cellular fitness and reduce attrition, but it also raises the evidentiary bar for overall survival, treatment burden, fertility, second malignancy risk, and the opportunity cost of displacing effective standard therapy. Future progress will depend less on raising initial response rates than on preventing antigen escape, sustaining polyfunctional immunity, personalizing consolidation, shortening manufacturing, and making cellular therapy deployable beyond a small number of specialized centers. A clinically useful future therefore combines better cells with better sequencing, biomarkers, supportive care, manufacturing, and health-system design.",
+        "source": "PubMed",
+        "doi": "10.1007/s12015-026-11295-2",
+        "keyword": "NK cell therapy",
+        "title_ja": "多发性骨髓瘤中机制导向的细胞免疫治疗：临床策略、耐药生物学及未来方向",
+        "summary_ja": "本論文は、多発性骨髄腫における細胞免疫療法を、製品の羅列ではなく戦略的枠組みとして論じる。BCMA標的CAR-T細胞は前例のない深い奏効をもたらすが、再発、感染、遅発性血球減少、神経毒性、製造上の損失、アクセス格差が集団レベルの利益を妨げる。標的生物学、T細胞適性、疾患動態、腫瘍微小環境、ブリッジング療法、リンパ球除去、奏効評価、耐性、毒性予防、投与後サーベイランスを結びつける。承認済みのidecabtagene vicleucelとciltacabtagene autoleucelに加え、GPRC5D、CD38、SLAMF7、CD19標的や二重標的構築物、TCR改変細胞、骨髄浸潤リンパ球、樹状細胞ワクチン、NK/CAR-NK、同種またはin vivo生成製品を分析する。早期ラインでの使用は細胞適性を改善し損失を減らし得るが、全生存、治療負担、生殖能、二次悪性腫瘍リスク、機会費用に関する証"
+      },
+      {
+        "title": "Optimization of lentiviral transduction in NK92 cells: A comparative study of pseudotyped vectors and transduction enhancers.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43064118/",
+        "abstract": "Chimeric antigen receptor-engineered natural killer (CAR-NK) cell therapy has demonstrated favorable safety profiles and considerable potential for \"off-the-shelf\" applications in cancer immunotherapy. However, because NK cells possess intrinsic antiviral properties, lentiviral vector (LV)-mediated gene delivery into NK cells remains substantially less efficient than in T cells, motivating efforts to optimize transduction conditions. In this study, we performed a preliminary, systematic comparison of the transduction efficiencies of three pseudotyped LVs-vesicular stomatitis virus glycoprotein (VSV-G), baboon endogenous retrovirus (BaEV), and feline endogenous retrovirus (RD114) envelope glycoprotein-in NK92 cells under various infection durations and multiplicity of infection (MOI) conditions. We further evaluated the differential effects of five transduction enhancers (TEs)-polybrene, dextran, protamine sulfate (PS), PAP248-286, and poloxamer F108-on the transduction efficiency of these three pseudotyped LVs. At 24 h, BaEV-LV showed the highest mean transduction efficiency among the three pseudotyped LVs in NK92 cells, whereas RD114-LV showed the lowest. Polybrene enhanced BaEV-LV transduction by approximately 3.6-fold at 1 μg/mL (from 10.40% to 37.07%), with comparable enhancement observed across the tested range of 1-10 μg/mL. PAP248-286 increased RD114-LV transduction from 0.35% to 16.73% at 100 μg/mL, the highest concentration tested. These results provide a preliminary experimental basis for optimizing lentiviral transduction conditions in NK92 cells; further validation using CAR constructs and primary NK cells will be required to assess the applicability of these findings to CAR-NK cell generation.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jviromet.2026.115507",
+        "keyword": "NK cell therapy",
+        "title_ja": "NK92細胞におけるレンチウイルス導入の最適化：シュードタイプベクターと導入エンハンサーの比較研究",
+        "summary_ja": "CAR-NK細胞療法は安全性とoff-the-shelf応用の可能性から注目されるが、NK細胞の抗ウイルス特性によりレンチウイルスベクター（LV）導入効率はT細胞より低い。本研究ではNK92細胞に対し、VSV-G、BaEV、RD114の3種のシュードタイプLVの導入効率を感染時間・MOI別に比較し、さらに5種の導入エンハンサー（polybrene、dextran、PS、PAP248-286、F108）の効果を検討した。24時間時点でBaEV-LVが最高、RD114-LVが最低の効率を示した。Polybreneは1μg/mLでBaEV-LV導入を約3.6倍（10.40%→37.07%）に増強し、1-10μg/mLで同様の効果がみられた。PAP248-286は100μg/mLでRD114-LVを0.35%から16.73%へ増加させた。これらの結果はNK92細胞のLV導入条件最適化の予備的基盤を"
+      },
+      {
+        "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+        "url": "http://arxiv.org/abs/2612.15457v1",
+        "abstract": "Quantum field theory predicts that any two disjoint spatial regions are entangled in the vacuum, regardless of their separation. This structure has not been tested experimentally. We propose a protocol to measure entanglement between local field modes in atomic Bose--Einstein condensates (BECs) and quantum fluids of light, whose long-wavelength acoustic excitations realize a quantum field. The protocol combines existing Gaussian tomography techniques that reconstruct the state of this acoustic field with recent theoretical results on which localized modes are entangled. We assess it on the platforms used in three recent experiments, accounting for thermal noise and finite measurement precision. In the one- and two-dimensional atomic BECs, we find that temperature---rather than measurement precision---is the limiting factor. Subsystems made of many localized modes remain entangled up to 5.4 and 6.8 nK, respectively, and, using a Gaussian error model, we find that their entanglement can be detected at three standard deviations up to 4.8 and 5.6 nK, a factor of two to three below the operating temperatures. Both threshold temperatures are of the order of $\\hbar c_s/k_B R$, with $R$ the size of the modes and $c_s$ the speed of sound, so smaller modes raise the signal. In one dimension, an imaging resolution of about 1$μ$m would bring the detection threshold to 12 nK, close to the 14 nK at which the experiment operates. In a driven-dissipative polariton fluid, whose steady state is not thermal, the requirement is on precision instead. Neglecting the excitonic reservoir and the lattice phonons, and within the same error model, entanglement can be detected at three standard deviations for relative errors in the reconstructed second moments below 13\\%. Our analysis thus provides a quantitative roadmap toward the first direct observation of vacuum entanglement in quantum field simulators.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "真空に耳を傾ける：量子場のエンタングルメントの実験室としての量子流体",
+        "summary_ja": "量子場理論は、任意の2つの disjoint な空間領域が真空中で絡み合うと予測するが、未検証である。本論文は、原子BECや光の量子流体の長波長音響励起が量子場を実現することを利用し、局所場モード間の絡み合いを測定するプロトコルを提案する。既存のガウストモグラフィーと、どの局在モードが絡み合うかに関する最近の理論結果を組み合わせる。3つの最近の実験を想定し、熱雑音と測定精度を考慮して評価した。1次元・2次元原子BECでは、測定精度より温度が制限要因であり、多数の局在モードからなる部分系はそれぞれ5.4、6.8 nKまで絡み合い、3σ検出は4.8、5.6 nKまで可能で、動作温度の2～3分の1である。閾温度はħc_s/k_B R程度で、モードが小さいほど信号が増す。1次元では約1μmの撮像分解能で検出閾値が12 nKとなり、実験の14 nKに近づく。駆動散逸型ポラリトン流体では定常状態が非熱"
+      },
+      {
+        "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+        "url": "http://arxiv.org/abs/2612.15434v1",
+        "abstract": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six models from five providers, plus four other open-source harnesses, on two task suites (8,520 planned cells), under a pre-registered protocol. Every request was metered at a gateway that records each provider's usage and cache accounting. On the second suite, code mode was cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); both intervals exclude zero, both survive Holm correction, and a counterbalanced re-run reproduced them. Neither saving appears on batch 1. We use the study to quantify six pitfalls. (1) Token volume is not cost: pricing tokens without cache accounting reverses the sign of the code-mode effect for three of six models. (2) Cache configuration is part of the treatment: moving the cache breakpoint made the same matrix 3.4 times cheaper. (3) Accounting can be missing: on one compatibility endpoint 128.1M input tokens arrived without a cache split, and our own cost tool over-reported spend. (4) Execution order carries cost: one configuration's cost varied 1.75 to 3.82-fold with its slot. (5) Cost without quality misleads: on one model code mode looked 54% dearer per task but was 101% dearer per solved task, because it solved fewer tasks (46 vs 60 of 62). (6) One suite is not enough: two interleaved collections of identical requests differed by 5.3%, and our pre-registered replication on a second suite failed for all four providers. We give a checklist for cost measurement and release the gateway, logs and analysis code.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "コーディングエージェントのコスト測定における6つの落とし穴：コードモードのプロバイダー横断研究からの証拠",
+        "summary_ja": "本論文は、コーディングエージェントのコスト測定における6つの落とし穴を、5プロバイダー6モデル・2タスクスイート（8,520セル）の事前登録済み比較研究で定量化した。code mode（programmatic tool calling）は第2スイートでDeepSeek -21.8%、gpt-6-luna -16.6%と安価だが、第1バッチでは再現せず。落とし穴は、(1)トークン量≠コスト（キャッシュ会計無視で6モデル中3つで符号反転）、(2)キャッシュ設定が処置の一部（ブレークポイント移動で3.4倍変動）、(3)会計欠落（1エンドポイントで1億2,810万入力トークンにキャッシュ分割なし）、(4)実行順序がコストに影響（1.75〜3.82倍変動）、(5)品質無視のコストは誤導（タスク当たり54%高だが解決当たり101%高、解決数46対60）、(6)単一スイート不十分（同一リクエストでも5"
+      },
+      {
+        "title": "Observing Trust Through Cognitive Distortion Patterns in Human-AI Debate: A Discourse Analytics Dashboard",
+        "url": "http://arxiv.org/abs/2612.15326v1",
+        "abstract": "Understanding how trust evolves in human-AI interaction remains challenging, particularly in reasoning-intensive contexts. We propose a discourse observation dashboard that analyzes cognitive distortion patterns as observable signals related to user trust. Drawing from cognitive behavioral therapy (CBT), the system operationalizes 12 distortion categories (e.g., overgeneralization, mind reading, emotional reasoning) as linguistic features tracked across conversation turns. We use human-AI debate as an initial case study setting, as it makes reasoning structures explicit and observable. The dashboard visualizes distortion trends, highlights dominant thinking patterns, and provides interpretable indicators to support trust analysis.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "人間とAIの議論における認知的歪みパターンを通じた信頼の観察：談話分析ダッシュボード",
+        "summary_ja": "本論文は、人間とAIの対話において信頼がどのように変化するかを理解するため、認知の歪みパターンを観測可能な信号として分析する発話観察ダッシュボードを提案している。認知行動療法（CBT）に基づき、過度の一般化や読心、感情的推論など12種類の歪みカテゴリを言語的特徴として操作化し、会話のターンごとに追跡する。人間とAIの討論を初期ケーススタディとし、推論構造が明示的で観察しやすい点を活用する。ダッシュボードは歪みの傾向を可視化し、支配的な思考パターンを強調し、信頼分析を支援する解釈可能な指標を提供する。"
+      },
+      {
+        "title": "Exploiting partial separability for scalable multivariate optimization of proton therapy plans",
+        "url": "http://arxiv.org/abs/2612.15275v1",
+        "abstract": "Automatic differentiation enables gradient-based optimization in numerous disciplines. However, due to unfavourable memory scaling of reverse-mode differentiation, high-dimensional problems involving physical simulations remain challenging. A pertinent example is treatment planning for proton radiotherapy via pencil-beam scanning, where standard practice is limited to the linear subproblem of beam-intensity modulation. Here we present a systematic approach to multivariate optimization that also incorporates pencil-beam positions, energies, and beam angles. Leveraging the partially separable structure arising from the additivity of pencil-beam doses, we compute gradients in parallel using dual numbers and accumulate them directly, without storing a large Jacobian. Memory usage is therefore effectively independent of the number of pencil beams and uncertainty scenarios. Furthermore, we use dual numbers to construct gradient-enhanced polynomial chaos expansions aimed at more sample-efficient robust optimization. Applied to eight brain-tumour cases, multivariate optimization consistently achieves less overdosing and better robustness for plans with few pencil beams than intensity-only optimization.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "プロトンポセラピー計画のスケーラブルな多変量最適化のための部分分離可能性の活用",
+        "summary_ja": "本論文は、陽子線治療計画における多変量最適化の新手法を提案する。自動微分は勾配ベース最適化を可能にするが、逆モード微分のメモリ消費が高次元問題を困難にする。ペンシルビームスキャンでは従来、ビーム強度変調の線形部分問題に限定されていた。著者らはペンシルビーム位置・エネルギー・ビーム角度を含む多変量最適化を実現する系統的手法を示す。ペンシルビーム線量の加法性に由来する部分分離可能構造を活用し、dual numbersによる並列勾配計算と直接累積により大規模ヤコビアンを保持せず、メモリ使用量をビーム数・不確実性シナリオ数から実質独立させる。さらにdual numbersで勾配強化多項式カオス展開を構築し、サンプル効率の高いロバスト最適化を実現する。8例の脳腫瘍で、多変量最適化はビーム数が少ない計画において強度のみの最適化より過線量低減とロバスト性向上を達成した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+        "url": "http://arxiv.org/abs/2612.15465v1",
+        "abstract": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adaptation (UDA) framework, CellUDA, to improve cross-dataset cell classification. Built upon the mean-teacher paradigm, our method operates directly on cell-instance embeddings, introducing embedding space augmentations and a pseudo-label filtering strategy for selective consistency-weighted learning. These ideas enable more robust domain adaptation with minimal computational overhead and no additional annotations in the new domain. We evaluate our approach on multiple public benchmarks, including CoNSeP, BRCA-M2C, and PanopTILs. Across diverse transfer settings, CellUDA improves macro-F1 score by up to 5.6% over the best baseline, while at the same time speeding up training by at least 5x and reducing peak GPU memory usage by 10-40 GB compared with other UDA baselines. Our code is available at https://github.com/hp10086/CellUDA.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "CellUDA：病理組織画像における細胞分類のための教師なしドメイン適応",
+        "summary_ja": "H&E画像における深層学習ベースの細胞分類は、ドメインシフト下で性能が劣化する。教師ありファインチューニングは病理医による高コストなアノテーションを要するため、本研究では軽量なunsupervised domain adaptation（UDA）フレームワークCellUDAを提案する。mean-teacherパラダイムに基づき、細胞インスタンス埋め込み上で直接動作し、埋め込み空間の拡張とpseudo-label filtering戦略による選択的consistency-weighted learningを導入する。これにより新規ドメインでの追加アノテーションなしに、最小の計算オーバーヘッドで頑健なドメイン適応を実現する。CoNSeP、BRCA-M2C、PanopTILs等の公開ベンチマークで評価し、様々な転移設定でmacro-F1スコアを最大5.6%改善しつつ、訓練を5倍以上高速化し、ピー"
+      },
+      {
+        "title": "Backpressure transport in dynamic networks: a stability criterion and exact Ising-phase thresholds",
+        "url": "http://arxiv.org/abs/2612.15263v1",
+        "abstract": "We study backpressure transport on countable graphs with bounded routing corridors, where an autonomous random environment determines which sites are open. Even on an open route, a particle must wait for the Poisson service clock at each departure site. A comparison flow with a uniform mean surplus yields a joint stationary law with uniformly bounded mean occupations if the time primitives of its centred local divergences are uniformly bounded in $L^1$ under the environment law. Independence of the service clocks from the environment controls correlations between occupations and route availability. Above the variational capacity, finite weighted cuts exclude stationarity and imply almost-sure linear accumulation in a stationary ergodic environment. For the square-lattice Ising heat bath, one-spin relaxation verifies the criterion in each pure phase at every finite inverse temperature above criticality. For small bounded i.i.d. vertex displacements with a density, matching comparison flows and recurrent finite cell patterns give exact thresholds almost surely for Euclidean routing and hop-count routing with horizontal priority on the resulting Delaunay triangulation. At equal inputs their low-temperature plus-phase limits are $μ/3$ and $μ/2$, respectively, where $μ$ is the service-clock rate at each site (the mean time between rings is $1/μ$). The normalised difference between the two pure-phase thresholds is bounded above and below by explicit multiples of the spontaneous magnetisation.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "動的ネットワークにおける背圧輸送：安定性基準と正確なイジング相閾値",
+        "summary_ja": "動的ネットワーク上のバックプレッシャー輸送を、有界な経路回廊を持つ可算グラフ上で研究する。ランダム環境が開いているサイトを決め、粒子は各出発サイトでポアソンサービス時計を待つ。一様平均余剰を持つ比較流により、環境法則下で中心化局所発散の時間原始量がL¹で一様有界なら、平均占有数が一様有界な同時定常法則が得られる。サービス時計と環境の独立性が占有数と経路可用性の相関を制御する。変分容量以上では有限重み付きカットが定常性を排除し、定常エルゴード環境で概確実な線形蓄積を導く。正方格子イジング熱浴では、一スピン緩和が臨界以上の各有限逆温度の各純粋相で基準を満たす。密度を持つ小さい有界i.i.d.頂点変位では、比較流と再帰的有限セルパターンの一致により、得られるドロネー三角形分割上のユークリッド経路および水平優先ホップ数経路で概確実に厳密閾値が得られる。等入力時の低温プラス相極限は各サイトのサービス"
+      },
+      {
+        "title": "Compact-Address SELECT Circuits on Lattices via Coordinate Factorization",
+        "url": "http://arxiv.org/abs/2612.15209v1",
+        "abstract": "Qubitized simulation of lattice Hamiltonians uses block encodings built from local Pauli terms. A SELECT oracle coherently applies the Pauli term specified by a quantum address. On nearest-neighbor hardware, the selected term may act far from the address register, and distributing the full address to every cell duplicates both storage and comparison work. Our circuit decodes each lattice coordinate separately and uses measurement-assisted fanout to share the resulting flags. Each cell combines its coordinate flags with a term-type flag to control the local Pauli operation. For bounded-range, spatially indexed Pauli families with a fixed number of term types on balanced lattices of fixed dimension $d\\geq 2$, the exact nearest-neighbor dynamic Clifford+$T$ construction has circuit depth $O(\\log\\log N)$ and reserves $O(N)$ ancillary sites for $N$ coordinate-type slots. With arbitrary exact single-qubit gates, the circuit depth is $O(1)$. These bounds show how coordinate sharing can limit the depth overhead of repeated SELECT oracle calls in qubitized walks while keeping the ancillary-site budget linear.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "格子上の座標因数分解によるコンパクトアドレス選択回路",
+        "summary_ja": "格子ハミルトニアンの量子化シミュレーションでは、局所パウリ項からなるブロックエンコーディングを用いる。SELECTオラクルは量子アドレスで指定されたパウリ項をコヒーレントに適用するが、最近接ハードウェアでは選択項がアドレスレジスタから遠く作用し得るため、完全なアドレスを各セルへ分配すると記憶と比較の負荷が重複する。本回路は各格子座標を個別にデコードし、測定支援ファンアウトでフラグを共有する。各セルは座標フラグと項種別フラグを組み合わせて局所パウリ操作を制御する。固定次元d≥2の平衡格子上で、項種別数が固定された有界範囲・空間インデックス付きパウリ族に対し、厳密な最近接動的Clifford+T構成は回路深さO(log log N)、N個の座標種別スロットにO(N)の補助サイトを要する。任意の厳密単一量子ビットゲートでは深さO(1)となる。これらの限界は、量子化ウォークにおける繰り返しSELE"
+      },
+      {
+        "title": "Linear Scaling computation of Wannier functions: Applications to amorphous silicon, amorphous silica and Born effective charges",
+        "url": "http://arxiv.org/abs/2612.15205v1",
+        "abstract": "Wannier functions make the electronic structure of a glass chemically readable, but the usual construction starts from eigenvectors and costs O(N^3). I present a general diagonalization-free, linear-scaling construction, applied to amorphous silicon and amorphous SiO2 described by a local-orbital basis. Chebyshev-filtered candidate orbitals span the occupied space: O 2s/2p orbitals in SiO2, bond orbitals in a-Si, where gap states are taken exactly from a shift-invert window. On a 1536-atom SiO2 glass and a 4000 K liquid the method reproduces the exact Wannier functions and the electronic coordination of every atom. It also gives the Wannier functions of the 4096-atom a-Si model on which Stephan, Martin and Drabold first computed their decay. The cost per atom is constant up to 24576 atoms of SiO2, whose 65536 Wannier functions take 20 min on 48 cores. Born charges from the Gamma-point Berry phase, computed for 106 sites, are within 2% of plane-wave results; the atom-centered position operator, common with local orbitals, gives charges 15-17% too small because it drops the on-site s-p dipoles. The Wannier-center decomposition places the angle dependence of the O charge in the O's own Wannier functions and shows that the Wannier functions of long Si-O bonds follow the Si less, which puts five-fold Si at the top of the range of Si charges. In the 1536-atom cell about 14% of every Z* comes from a uniform response of distant Wannier functions.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "ワニエ関数の線形スケーリング計算：アモルファスシリコン、アモルファスシリカおよびボルン有効電荷への応用",
+        "summary_ja": "Wannier関数はガラスの電子構造を化学的に解釈可能にするが、通常の構築は固有ベクトル出発でO(N³)のコストを要する。本論文は対角化不要の線形スケーリング構築法を提示し、局所軌道基底のアモルファスシリコン(a-Si)とアモルファスSiO₂に適用した。Chebyshevフィルター候補軌道が占有空間を張り、SiO₂ではO 2s/2p軌道、a-Siでは結合軌道を用い、ギャップ状態はshift-invert窓から厳密に取得する。1536原子SiO₂ガラスと4000 K液体で厳密なWannier関数と全原子の電子配位数を再現し、Stephanらが初めて減衰を計算した4096原子a-Si模型のWannier関数も得た。原子当たりコストはSiO₂ 24576原子まで一定で、65536個のWannier関数を48コアで20分で計算する。Gamma点Berry位相によるBorn電荷は106サイトで平面波"
+      },
+      {
+        "title": "Structure-preserving learned Maxwell solvers for three-dimensional inverse design",
+        "url": "http://arxiv.org/abs/2612.15160v1",
+        "abstract": "Neural solvers for partial differential equations accelerate wave simulation, but gradient-based inverse design readily exploits their discretization errors, numerical instabilities and violated conservation laws. Here we present SPLG-FDTD, a structure-preserving learned Maxwell solver that embeds discrete exterior calculus into a coarse Yee lattice. It keeps the topological curl matrices exact and learns only the Hodge (metric) operators, which are parameterized through Cholesky factors and capped by the vacuum operator. Discrete Gauss laws, energy conservation, bounded time-step stability and an exact time-reversible adjoint therefore hold by construction for every network output, rather than being encouraged by loss penalties. On unseen dispersive silicon nitride stacks, a 60 nm learned grid requiring 75.6 times fewer cell updates reaches an 8.3% error, outperforming a dispersion-optimized 20 nm grid (13.0%). Design iterations become 65 times cheaper, and optimized devices retain their fine-grid performance to within 0.02, whereas classical coarse-grid designs lose up to 0.10. With this solver we design 16-layer volumetric lenses at numerical aperture 0.7 that focus 51 wavelengths from 420 to 670 nm within 3% of the diffraction limit, and we quantify how stack height limits the achievable group delay. The same metric-learning formulation applies to any explicit staggered-grid wave solver.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "三次元逆設計のための構造保存型学習マクスウェル解法",
+        "summary_ja": "本論文は、偏微分方程式向けニューラルソルバーが逆設計で離散化誤差や不安定性、保存則違反を悪用される問題に対し、構造保存型学習MaxwellソルバーSPLG-FDTDを提案する。離散外積計算を粗いYee格子に埋め込み、位相的curl行列を厳密に保ちつつHodge（計量）演算子のみをCholesky因子でパラメータ化し真空演算子で上限を設けて学習する。これにより離散Gauss則、エネルギー保存、有界時間ステップ安定性、厳密な時間可逆随伴が損失ペナルティなしで構成的に成立する。未見の分散性窒化ケイ素積層で60nm学習格子はセル更新75.6倍削減で誤差8.3%を達成し、分散最適化20nm格子（13.0%）を上回る。設計反復は65倍安価になり、最適化デバイスは微細格子性能を0.02以内で維持する。16層体積レンズを設計し、NA0.7で420–670nmの51波長を回折限界3%以内に集光、積層高さが群"
+      },
+      {
+        "title": "Exact non-Gaussian charge fluctuations of confined electrolytes",
+        "url": "http://arxiv.org/abs/2612.15154v1",
+        "abstract": "In nanoscale electrolytic capacitors, only a few ions store the charge, and non-Gaussian fluctuations are the rule rather than the exception. Here, we determine the full statistics of the time-integrated electrode charge for a dilute electrolyte between blocking electrodes, starting from the stochastic Poisson--Nernst--Planck equations in the weak-noise limit. We show that the cumulant generating function follows from a variational principle: a rare value of the charge is sustained by the minimal dissipation needed to hold an atypical ionic profile against its relaxation. This yields the variance and the fourth cumulant exactly for any ratio $κL$ of the cell size to the Debye length, as well as the full large deviations of thin and thick cells. The fourth cumulant changes sign at $κL\\simeq3.75$, as confirmed by Brownian dynamics simulations: in thick cells, the bulk acts as a reservoir of counterions for the double layers, and the tails become heavier than Gaussian. Non-Gaussian charge fluctuations thus probe the nonlinear dynamics of the double layers without applying a voltage.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "閉じ込められた電解質の厳密な非ガウス電荷揺らぎ",
+        "summary_ja": "ナノスケール電解コンデンサでは少数のイオンのみが電荷を蓄えるため、非ガウス揺らぎが常態である。本研究は、ブロッキング電極間の希薄電解質について、弱ノイズ極限の確率的Poisson–Nernst–Planck方程式から、時間積分された電極電荷の完全な統計を決定した。電荷の希少値は、非典型的イオンプロファイルを緩和に対抗して維持するのに必要な最小散逸によって支えられ、キュムラント生成関数が変分原理に従うことを示す。これにより、セルサイズとDebye長の比κLによらず分散と4次キュムラントが厳密に求まり、薄いセルと厚いセルの大偏差も得られる。4次キュムラントはκL≃3.75で符号を変え、Brownian dynamicsシミュレーションで確認された。厚いセルではバルクが二重層の対イオンリザーバーとして働き、裾がガウスより重くなる。非ガウス電荷揺らぎは電圧を印加せずに二重層の非線形動力学を探る指標"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Singlet oxygen-lighten chemiluminescence assay for ultrasensitive detection of tumor exosomes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160995/",
+        "abstract": "Tumor-derived exosomes are promising noninvasive biomarkers, but their reliable detection in complex biological matrices is hampered by matrix interference, demanding high sensitivity and specificity. Herein, we developed a singlet oxygen lighten chemiluminescence assay (SOLCA) using a magnetic bead-MUC1 aptamer capture probe (MB-Apt",
+        "source": "PubMed",
+        "doi": "10.1016/j.aca.2026.346567",
+        "keyword": "Exosomes",
+        "title_ja": "一重項酸素増強化学発光アッセイによる腫瘍エクソソームの超高感度検出",
+        "summary_ja": "腫瘍由来エクソソームは非侵襲バイオマーカーとして有望だが、複雑な生体マトリックス中での検出はマトリックス干渉により困難で、高感度・高特異性が求められる。本研究では、磁気ビーズ-MUC1アプタマー捕捉プローブ（MB-Apt）を用いた一重項酸素発光化学発光アッセイ（SOLCA）を開発した。"
+      },
+      {
+        "title": "Antigen-specific tolerogenic nanovesicles for immune reprogramming in autoimmune diseases: mechanisms, evidence criteria and translational challenges.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155951/",
+        "abstract": "Autoimmune diseases persist because immune recognition, tissue repair and peripheral tolerance become uncoupled. Current therapies can blunt inflammation, prevent relapses and limit organ damage, but most do so by broad immune inhibition, cytokine blockade or lymphocyte depletion. They rarely correct the antigen-specific circuits that sustain autoreactivity. Antigen-specific immunotherapy therefore sets a sharper therapeutic goal: to restrain pathogenic self-reactive T- and B-cell responses while preserving protective immunity. Nanovesicles, including extracellular vesicles, engineered extracellular vesicles, exosome-mimetic vesicles and selected biomimetic membrane vesicles, are attractive in this setting because they can package antigenic cargo together with membrane-associated context, regulatory nucleic acids and tissue-targeting features. Their promise, however, is also their problem. A vesicle that reduces cytokines or improves an animal disease score is not necessarily tolerogenic, and a tolerogenic effect is not necessarily antigen specific.This narrative review evaluates antigen-specific tolerogenic nanovesicles through that stricter lens. Drawing on English-language preclinical studies, early clinical evidence and relevant extracellular-vesicle guidance available through June 2026, we discuss platform categories, antigen selection and loading, cellular targets of immune reprogramming, disease-specific opportunities in multiple sclerosis, type 1 diabetes, rheumatoid arthritis, systemic lupus erythematosus and inflammatory bowel disease, with celiac disease as a clinical comparator, and the translational tests needed for clinical development. We emphasize where vesicles may offer a real advantage over simpler antigen-delivery or nanomedicine strategies, and where their biological complexity may instead create manufacturing, potency and safety liabilities.",
+        "source": "PubMed",
+        "doi": "10.1080/10717544.2026.2772950",
+        "keyword": "Exosomes",
+        "title_ja": "自己免疫疾患における免疫再プログラミングのための抗原特異的寛容原性ナノ小胞：機序、エビデンス基準およびトランスレーショナルな課題",
+        "summary_ja": "自己免疫疾患では免疫認識・組織修復・末梢トレランスの連関が破綻する。既存治療は広範な免疫抑制やサイトカイン阻害、リンパ球除去により炎症抑制・再発予防・臓器障害抑制を図るが、自己反応性を維持する抗原特異的回路を是正することは稀である。抗原特異的免疫療法は、病原性自己反応性T・B細胞応答を抑制しつつ防御免疫を保持することを目指す。細胞外小胞、工学改変細胞外小胞、エキソソーム模倣小胞、生体模倣膜小胞などのナノ小胞は、抗原性カーゴと膜関連文脈、制御性核酸、組織標的化能を搭載できる点で有望である。しかし、サイトカイン低下や動物病態スコア改善は必ずしもトレランス誘導を意味せず、トレランス効果も抗原特異的とは限らない。本レビューはこの厳格な視点で、2026年6月までの前臨床研究・初期臨床エビデンス・細胞外小胞ガイダンスに基づき、プラットフォーム分類、抗原選択と搭載、免疫再プログラミングの標的細胞、多発性"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Nanoparticle-Stem Cell Interactions: A Critical Appraisal of Mechanistic Evidence and Evidence-Based Directions for Directed Differentiation, Non-Invasive Tracking, and Therapeutic Engineering.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159018/",
+        "abstract": "Combining nanotechnology and stem cell biology on a single platform provides the most active interfaces across regenerative medicine, oncology, and translational bioengineering. The interaction between engineered nanoparticles and different stem cell types-such as MSCs, NSCs, and iPSCs-can vary significantly, affecting cytoprotection and intracellular signalling. Understanding these cell-specific responses, which depend on nanoparticle size/shape, surface chemistry, dose, and exposure regimen, is crucial for translating findings into clinical applications. Over the past five years, metallic and metal-oxide, superparamagnetic iron oxide (SPIONs), carbon-based, lipid nanoparticles (LNPs), polymeric nanofibers, and stem cell-derived extracellular vesicles (EV) have been used to direct lineage-specific differentiation, enable non-invasive tracking of transplanted cells, deliver reprogramming factors and gene-editing machinery, and engineer stem cell-derived exosomes into cell-free nanotherapeutics. This review article critically evaluates the literature by examining the consistency of reported effects across laboratories, the adequacy of nanoparticle characterization, and the statistical and biological power of study designs. It also examines how well in-vitro findings are supported by in-vivo data and proposes specific methodological corrections to address evidentiary gaps, drawing on validated standards from related fields, including nanotoxicology, gene therapy, and tissue engineering. We conclude by evaluating the manufacturing and regulatory barriers that hinder scientific progress and propose a research agenda focused on standardized nanotoxicological benchmarking, functional validation, and harmonized regulatory pathways for nanoparticle-stem cell combination products to translate preclinical promise into clinically relevant evidence.",
+        "source": "PubMed",
+        "doi": "10.1007/s12015-026-11266-7",
+        "keyword": "Exosomes",
+        "title_ja": "ナノ粒子と幹細胞の相互作用：指向性分化、非侵襲的トラッキング、治療工学に向けた機構的エビデンスとエビデンスに基づく方向性に関する批判的評価",
+        "summary_ja": "ナノテクノロジーと幹細胞生物学の融合は、再生医療・腫瘍学・翻訳バイオエンジニアリングにおいて活発な界面を形成する。MSC、NSC、iPSCなど幹細胞種間でナノ粒子相互作用は大きく異なり、細胞保護や細胞内シグナル伝達に影響する。これらの細胞特異的応答はナノ粒子のサイズ・形状、表面化学、用量、曝露条件に依存し、臨床応用には理解が不可欠である。過去5年間、金属・金属酸化物、SPIONs、炭素系、LNP、高分子ナノファイバー、幹細胞由来EVが、系統特異的分化誘導、非侵襲的トラッキング、リプログラミング因子やゲノム編集機構の送達、無細胞ナノ治療への応用に用いられてきた。本レビューは、研究室間での報告効果の一貫性、ナノ粒子特性評価の妥当性、研究デザインの統計的・生物学的検出力を批判的に評価し、in vitro知見のin vivoデータによる裏付けを検討する。ナノ毒性学・遺伝子治療・組織工学の標準に基づ"
+      },
+      {
+        "title": "MicroRNA-Apolipoprotein E Crosstalk in Sporadic Alzheimer's Disease: Mechanisms, Biomarkers, and Sex-Specific Vulnerability.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158987/",
+        "abstract": "Sporadic Alzheimer's disease (sAD) arises from complex interactions between genetic susceptibility, aging, and environmental influences. The apolipoprotein E (APOE) ε4 allele is the strongest genetic risk factor for late-onset Alzheimer's disease, yet its incomplete penetrance suggests that additional regulatory mechanisms modulate disease onset and progression. MicroRNAs (miRNAs), small non-coding RNAs that regulate gene expression post-transcriptionally, have emerged as key modulators of neuronal homeostasis, lipid metabolism and neuroinflammatory signaling. This comprehensive narrative review synthesizes current evidence on the bidirectional relationship between miRNA regulatory networks and APOE-mediated biological pathways. We highlight how miRNAs influence processes central to Alzheimer's pathology, including lipid transport, amyloid processing, synaptic maintenance and immune activation, while APOE isoforms can reciprocally affect miRNA expression and cellular signaling. We further discuss how aging-associated alterations in miRNA regulation may amplify the molecular vulnerabilities associated with APOE ε4. Building on these observations, we propose a conceptual framework in which progressive destabilization of miRNA regulatory networks interacts with APOE-dependent metabolic and inflammatory stress to lower the threshold for neurodegeneration. Particular attention is given to sex-specific risk amplification linked to hormonal changes and their effects on miRNA and APOE signaling pathways. Finally, we examine the potential of circulating and exosomal miRNAs as minimally invasive biomarkers and outline future research directions. Future work should integrate multi-omics and longitudinal cohort studies to clarify the miRNA-APOE axis in Alzheimer's disease.",
+        "source": "PubMed",
+        "doi": "10.1007/s12035-026-06389-4",
+        "keyword": "Exosomes",
+        "title_ja": "散発性アルツハイマー病におけるマイクロRNAとアポリポタンパク質Eのクロストーク：メカニズム、バイオマーカー、性特異的脆弱性",
+        "summary_ja": "孤発性アルツハイマー病（sAD）は遺伝的素因・加齢・環境の相互作用で生じ、APOE ε4対立遺伝子は最大の遺伝的リスク因子だが不完全な浸透率から他の制御機構の関与が示唆される。本レビューはmiRNA制御ネットワークとAPOE媒介経路の双方向関係を統合し、miRNAが脂質輸送・アミロイド処理・シナプス維持・免疫活性化に関与する一方、APOEアイソフォームがmiRNA発現に影響することを示す。加齢に伴うmiRNA制御変化がAPOE ε4の脆弱性を増幅し、miRNAネットワークの不安定化とAPOE依存性の代謝・炎症ストレスが神経変性閾値を低下させる枠組みを提唱する。ホルモン変化に連関する性特異的リスク増幅や、血中・エクソソームmiRNAの低侵襲バイオマーカーとしての可能性、今後のマルチオミクス・縦断研究の必要性を論じる。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Role of extracellular vesicle-derived RNA biomarkers in endometriosis diagnosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160506/",
+        "abstract": "Endometriosis, defined by the presence of endometrial-like tissue outside the uterus, is a chronic estrogen-dependent inflammatory disease that affects approximately 10% of women of reproductive age worldwide and is associated with pelvic pain, severe dysmenorrhea and infertility. Definitive diagnosis remains complicated by subjective overlapping symptoms and requirements for invasive surgical laparoscopy, resulting in an average delay of 4 to 11 years from symptom onset to diagnosis. The transfer of functionally relevant molecules-including miRNAs, lncRNAs, and mRNAs-between cells, which can influence neovascularization, cell proliferation, and inflammatory signalling, is mediated by EVs, particularly small EVs (sEVs). These vesicles have emerged as potential non-invasive biomarkers for endometriosis detection. Preliminary data now indicate that EV-RNA signatures in blood and other body fluids might serve as diagnostic biomarkers of endometriosis, yet their diagnostic accuracy needs to be confirmed in larger and independent patient cohorts. Serum EV-associated miR-320a and miR-22-3p show significant upregulation in patients, while ectopicmiR-199a-3p and miR-125b-5p were validated to increase resistance to progesterone by targeting SCD, TAOK1 and ELOVL6 mRNAs. Furthermore, increased expression of serum EV-associated miR-451a and miR-21, as well as the lncRNAs NEAT1 and H19, has been reported in studies investigating endometriosis. Experimental findings suggest that these RNAs may contribute to processes associated with lesion growth, survival and invasiveness. However, further studies are required to establish their precise roles in the pathogenesis of endometriosis and their clinical significance.",
+        "source": "PubMed",
+        "doi": "10.1016/j.gene.2026.150534",
+        "keyword": "sEVs",
+        "title_ja": "細胞外小胞由来RNAバイオマーカーの子宮内膜症診断における役割",
+        "summary_ja": "子宮外に子宮内膜様組織が存在する慢性エストロゲン依存性炎症性疾患である子宮内膜症は、生殖年齢女性の約10%が罹患し、骨盤痛や月経困難症、不妊と関連する。診断は症状の重複や侵襲的腹腔鏡検査の必要性から困難で、発症から診断まで平均4〜11年を要する。EV、特にsmall EV（sEV）はmiRNA、lncRNA、mRNAなどの機能分子を細胞間で転送し、血管新生や細胞増殖、炎症シグナルに影響を与える。EV-RNAは非侵襲的バイオマーカーとして注目され、血中EV関連miR-320aやmiR-22-3pの上昇、異所性miR-199a-3pやmiR-125b-5pのプロゲステロン抵抗性への関与、miR-451aやmiR-21、lncRNA NEAT1やH19の発現増加が報告されている。これらのRNAは病変の増殖・生存・浸潤に関与する可能性があるが、病因における役割や臨床的意義の確立には更なる研究が必要"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "**注目すべき5トピック（500字以内）**\n\n1. **Klotho遺伝子多型と早期心筋梗塞**：rs9536314/rs9527025の共分離が早期MIリスクに関与する可能性。心血管疾患の遺伝的層別化と予防戦略への貢献が期待される。\n\n2. **多発性骨髄腫の細胞免疫療法**：BCMA標的CAR-Tの深い奏効と、再発・毒性・製造損失・アクセス格差という集団利益の障壁を戦略的枠組みで整理。耐性生物学の解明と次世代療法設計の指針となる。\n\n3. **NK92細胞へのレンチウイルス導入最適化**：CAR-NKのoff-the-shelf応用に向け、VSV-G/BaEV/RD114シュードタイプと導入促進剤を比較。NK細胞の抗ウイルス特性克服は実用化の鍵。\n\n4. **腫瘍エクソソームの超高感度検出**：一重項酸素発光アッセイとMUC1アプタマー磁気ビーズでマトリックス干渉を克服。非侵襲バイオマーカーとしての液性生検実現に寄与。\n\n5. **抗原特異的寛容ナノ小胞**：自己免疫疾患で広範免疫抑制に代わる抗原特異的トレランス再構築を目指す。機構・エビデンス基準・翻訳課題を整理し、精密免疫療法の基盤を提示。\n\n以上は遺伝子診断、細胞療法、検出技術、免疫制御の各領域で臨床翻訳に直結する重要課題である。"
+}

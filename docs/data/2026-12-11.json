@@ -1,0 +1,318 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "The neurocognitive basis of healthy longevity: An integrative review of brain aging and longevity mechanisms.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43068747/",
+        "abstract": "This integrative review examines the biological and neurocognitive mechanisms connecting brain aging, neurocognitive resilience, and healthy longevity. Rather than considering these processes as independent phenomena, it investigates how mechanisms involved in neural maintenance, adaptive plasticity, and systemic longevity regulation may interact across different levels of biological organization. A structured literature search was conducted using Scopus and Google Scholar, covering publications identified between June 2022 and May 2026. Approximately 300 scientific references were examined and classified into three interconnected domains: mechanisms and markers of brain aging and neurocognitive decline; endogenous adaptive mechanisms that may preserve neural function during aging; and evolutionarily conserved molecular pathways associated with longevity and their interactions with the central nervous system. The synthesis focuses on alterations in neural structure and connectivity, energy metabolism, myelination, hippocampal integrity, synaptic plasticity, neuronal excitability, neuroinflammation, calcium homeostasis, and autophagy, together with adaptive mechanisms involving neurogenesis, synaptogenesis, neurotrophic signaling, and metabolic regulation. Particular attention is given to insulin/IGF signaling, IRS2, AMPK, BDNF, FOXO/DAF-16, Klotho, NRSF/REST, mTOR, sirtuins, and NRF2. The resulting synthesis identifies potential mechanistic links between systemic longevity regulation and the preservation of neural homeostasis, suggesting that neurocognitive resilience may represent an important functional dimension of healthy longevity. It also highlights differences in the strength and translational relevance of the available experimental and human evidence. This integrative perspective provides a conceptual foundation for investigating the biological determinants of preserved cognitive function and for developing preventive strategies to support healthy longevity.",
+        "source": "PubMed",
+        "doi": "10.1016/j.arr.2026.103452",
+        "keyword": "Klotho",
+        "title_ja": "健康長寿の神経認知基盤：脳の老化と長寿メカニズムに関する統合的レビュー",
+        "summary_ja": "本総説は、脳老化、神経認知レジリエンス、健康長寿を結ぶ生物学的・神経認知学的メカニズムを統合的に検討する。ScopusとGoogle Scholarを用いた構造化文献検索で約300件を精査し、①脳老化・神経認知低下のメカニズムとマーカー、②老化中の神経機能を保つ内因性適応機構、③長寿関連の進化的に保存された分子経路と中枢神経系の相互作用、の3領域に分類した。神経構造・接続性、エネルギー代謝、髄鞘化、海馬、シナプス可塑性、神経炎症、カルシウム恒常性、オートファジー等の変化と、神経新生、シナプス形成、神経栄養シグナル、代謝調節などの適応機構を統合。特にインスリン/IGFシグナル、IRS2、AMPK、BDNF、FOXO/DAF-16、Klotho、NRSF/REST、mTOR、サーチュイン、NRF2に注目する。全身の長寿調節と神経恒常性維持の機構的連関を示し、神経認知レジリエンスが健康長寿の重要"
+      },
+      {
+        "title": "Klotho within cardio-renal-hepatic-metabolic health: Integrating mineral metabolism, organ crosstalk, and therapeutic opportunities.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42843465/",
+        "abstract": "The cardio-renal-hepatic-metabolic (CRHM) axis represents the bidirectional network through which cardiovascular disease, chronic kidney disease, metabolic dysfunction, and liver disorders propagate injury across organs. Within this network, Klotho has emerged as a context-dependent regulator linking mineral metabolism, metabolic homeostasis, cellular stress, inflammation, and tissue remodelling. Klotho comprises distinct signalling axes: the renal α-Klotho-Fibroblast growth factor (FGF)-23 axis, which governs mineral metabolism, and the hepatic β-Klotho-FGF19/FGF21 axis, regulating energy homeostasis. Declining Klotho availability, particularly with ageing and chronic disease, is associated with excess FGF23, disordered phosphate and vitamin D metabolism, oxidative stress, inflammation, and fibrotic remodelling. Collectively, these contribute to cardiac hypertrophy, vascular calcification, hepatic steatosis, insulin resistance, and progressive renal dysfunction. Importantly, Klotho biology is influenced by tissue context, isoform, disease stage, age and sex. However, human evidence remains largely associative and is derived predominantly from observational studies, and meta-analyses have not established causality. As a biomarker, circulating Klotho faces challenges of assay variability, isoform complexity, and age- and sex-dependent interpretation. Therapeutic strategies, established pharmacological interventions, exercise, recombinant Klotho, Klotho-derived peptides, and gene-based approaches have shown encouraging preclinical and biomarker studies. Still, clinical translation awaits standardized assays, longitudinal cohorts, and mechanism-based randomized trials. Klotho should therefore be viewed as a dynamic marker and modulator of CRHM network integrity, whose significance depends on tissue context, isoform, and disease stage.",
+        "source": "PubMed",
+        "doi": "10.1016/j.arr.2026.103390",
+        "keyword": "Klotho",
+        "title_ja": "心腎肝代謝の健康におけるKlotho：ミネラル代謝、臓器間クロストーク、および治療の可能性の統合",
+        "summary_ja": "心腎肝代謝（CRHM）軸は心血管疾患、慢性腎臓病、代謝異常、肝疾患が相互に臓器障害を伝播する双方向ネットワークである。Klothoはミネラル代謝、代謝恒常性、細胞ストレス、炎症、組織リモデリングを結ぶ文脈依存的な制御因子として注目されている。腎α-Klotho-FGF23軸はミネラル代謝を、肝β-Klotho-FGF19/FGF21軸はエネルギー恒常性を制御する。加齢や慢性疾患に伴うKlotho低下はFGF23過剰、リン・ビタミンD代謝異常、酸化ストレス、炎症、線維化リモデリングを招き、心肥大、血管石灰化、肝脂肪化、インスリン抵抗性、腎機能進行性低下に寄与する。Klotho生物学は組織文脈、アイソフォーム、病期、年齢、性別に影響されるが、ヒトでのエビデンスは主に観察研究による関連性に留まり因果性は未確立である。バイオマーカーとしてはアッセイ変動性やアイソフォーム複雑性、年齢・性別依存性の課"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "The antileukemic efficacy of CAR-NK cells is shaped by clonal expression of inhibitory KIRs and patient-encoded KIR ligands.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163450/",
+        "abstract": "Natural killer (NK) cells are a promising source for chimeric antigen receptor (CAR)-based immunotherapy. While HLA-I-specific inhibitory killer cell immunoglobulin-like receptors (iKIRs) are crucial for NK cell education, their functional role in CAR-NK cells remains poorly understood. Here, using a cord blood-derived CD19CAR-NK platform, we observe major and stable shifts in the iKIR repertoire during manufacturing, leading to a characteristic clonotypic composition in the product. Furthermore, using a series of HLA-I-transfectants expressing single KIR ligands, we established that CAR-NK cell function is significantly inhibited by iKIRs engaging cognate ligands. Unexpectedly, \"mismatched\" iKIRs enhanced CD19CAR-NK-cell function independently of the donor KIR licensing status. Similar patterns were observed in B-ALL patients: CD19CAR-NK cells were inhibited by leukemic blasts in an iKIR-dependent manner, showing progressively stronger inhibition with additional cognate KIR/KIR ligand pairs. Conversely, CD19CAR-NK cell clonotypes expressing \"mismatched\" iKIRs exhibited enhanced antileukemic function. The study reveals that CAR-NK cell products include a spectrum of iKIR clonotypes with widely varying antileukemic function and suggests that the patient's HLA-I genotype constitutes a major determinant of CAR-NK cell efficacy. Altogether, the study adds a new layer to the functionality of CAR-NK cells and provides a rationale to consider iKIR-related checkpoint inhibition in a patient-specific manner.",
+        "source": "PubMed",
+        "doi": "10.1016/j.omta.2026.201912",
+        "keyword": "NK cell therapy",
+        "title_ja": "CAR-NK細胞の抗白血病効果は、抑制性KIRのクローン性発現と患者にコードされたKIRリガンドによって形成される。",
+        "summary_ja": "本論文は、臍帯血由来CD19CAR-NK細胞において、製造過程でiKIRレパートリーが大きく安定して変化し、特徴的なクローン構成が生じることを示した。単一KIRリガンド発現HLA-Iトランスフェクタントを用い、CAR-NK細胞機能が cognate ligand と結合するiKIRにより有意に抑制されることを確立した。一方、「ミスマッチ」iKIRはドナーのKIR licensing状態に依存せずCD19CAR-NK細胞機能を亢進させた。B-ALL患者でも同様に、白血病芽球によるiKIR依存性抑制が認められ、cognate KIR/KIR ligand対の増加に伴い抑制が増強した。逆に「ミスマッチ」iKIR発現クローンは抗白血病機能が亢進した。CAR-NK製品には抗白血病機能が大きく異なるiKIRクローンが含まれ、患者HLA-I遺伝子型が有効性の主要決定因子となることが示唆された。iKIR関"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Identification of novel NK cell-associated targets in severe asthma using integrated bioinformatics analysis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165620/",
+        "abstract": "Although there are standard treatments, severe asthma still imposes a substantial burden on global health. Natural killer (NK) cells are closely related to the severity of asthma, but the precise mechanisms of their action haven't been fully elucidated. This study aims to identify NK cell-related hub genes in severe asthma, providing a theoretical basis for understanding the immune mechanisms and finding potential therapeutic targets.",
+        "source": "PubMed",
+        "doi": "10.1371/journal.pone.0364367",
+        "keyword": "NK cell therapy",
+        "title_ja": "統合バイオインフォマティクス解析による重症喘息における新規NK細胞関連標的の同定",
+        "summary_ja": "重症喘息は標準治療があるものの世界的な負担が大きい。NK細胞は喘息重症度と密接に関連するが、その作用機序は未解明である。本研究は、統合バイオインフォマティクス解析により重症喘息におけるNK細胞関連ハブ遺伝子を同定し、免疫機構の理解と潜在的治療標的の発見に理論的基盤を提供することを目的とする。"
+      },
+      {
+        "title": "Donor-recipient lymphocyte telomere comparisons in long-term survivors of allogeneic hematopoietic cell transplantation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162329/",
+        "abstract": "Following hematopoietic cell transplantation (HCT), replicative demand on transplanted cells leads to telomere attrition. Telomere length comparisons between donors and recipients decades after HCT have not been previously reported. Here we aimed to characterize telomere lengths in long-term survivors of allogeneic HCT. Blood from 30 related donors and recipients at median 36 (range 7-46) years post-HCT were collected. Telomere lengths (TL) in lymphocytes, naïve T cells (NT), memory T cells, B cells, and NK cells were measured via Flow-FISH analysis and compared to age-expected distribution. Somatic mutations in myeloid malignancy-associated genes were concurrently assessed. Lymphocyte TL in recipients were on average 0.64 (±0.54) kB shorter in recipients compared to their donors. A greater proportion of recipients compared to donors had TL below 10th-percentile for age in at least one cell type (70% vs. 27%; p=0.0017). Low recipient TL were most pronounced in NT. Regression analysis showed higher donor age at HCT, but not time since HCT, was associated with lower recipient TL across all cell types. A numerically higher proportion of recipients after myeloablative irradiation, with female donors, and with malignant disorders had TL below 10th percentile. Six recipients with pathogenic ASXL1, TET2, and DNMT3A variants had the lowest median telomere lengths across all lymphocyte cell types. Our study characterizes telomere lengths in long-term HCT survivors across different lymphocyte cell populations, with lower TL in NT. This study provides a foundation for studying telomere dynamics in long-term HCT survivors and its impact on clinical outcomes and clonal disorder susceptibility.",
+        "source": "PubMed",
+        "doi": "10.3324/haematol.2026.301485",
+        "keyword": "NK cell therapy",
+        "title_ja": "同种异体造血细胞移植长期存活者中供者-受者淋巴细胞端粒比较",
+        "summary_ja": "同種造血細胞移植（HCT）後長期生存者におけるリンパ球テロメア長をドナーと比較した研究。HCT後中央値36年（7-46年）経過した30組の血縁ドナー・レシピエントの血液を採取し、Flow-FISH法でリンパ球、ナイーブT細胞（NT）、メモリーT細胞、B細胞、NK細胞のテロメア長（TL）を測定した。レシピエントのリンパ球TLはドナーより平均0.64±0.54kB短く、少なくとも一種類の細胞で年齢別10パーセンタイル未満のTLを示す割合はドナー27%に対しレシピエント70%（p=0.0017）と高率だった。低下はNTで最も顕著であり、HCT時ドナー年齢が高いほどレシピエントTLが低かった。ASXL1、TET2、DNMT3A変異を有する6例でTLが最低値であった。長期生存者のテロメア動態解明の基盤となる知見である。"
+      },
+      {
+        "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+        "url": "http://arxiv.org/abs/2612.17314v1",
+        "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "随伴法による逆微分可能なビームダイナミクスシミュレーションのスケーリング：必要なのは可逆性だけ",
+        "summary_ja": "本論文は、ビーム力学シミュレーションの逆微分をテープレスな随伴法で実現する手法を提案する。従来は全中間状態をテープに保存するためメモリが追跡ステップ数に比例して増大し、ビームラインの長さと忠実度を制限していた。可逆写像を用いれば逆方向パスで各状態を次の状態から逆追跡により復元でき、メモリはステップ数に対し一定となる。シンプレクティック写像は各逆ステップの丸め誤差を抑制する。ImpactXに実装し、既存の高性能実装から記号的に対角化した要素ごとのvector-Jacobian積を導出、CPU・GPUの分散メモリ並列に対応する。追加メモリは格子長に依存せず、粒子あたり6つの随伴値と現要素パラメータの一時値のみ。FODO格子試験ではテープ法がメモリ不足となる格子長以上でも一定で、200パラメータで順逆合計が勾配なしの3.6倍に留まる。IOTAリングでは1000ターン・100万粒子で39四極子を調"
+      },
+      {
+        "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+        "url": "http://arxiv.org/abs/2612.17307v1",
+        "abstract": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs into any geolocator. CLIP matches the query photo against GeoNames descriptions of 15,850 inhabited cells, and the resulting text prior re-scores the candidates that the geolocator proposes with no geotagged training photos and no retraining. A few hyperparameters per model are selected on a labeled validation split under one rule. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. On held-out images from sparse cells, it adds 2.1 to 11.5 points at 750 km and enables GeoCLIP to match or exceed zero-shot open MLLMs that we tested at country scale. Used standalone, the prior is not beaten by any specialized geolocator at 750 km in these sparse cells. Geolocators pull ahead only as training coverage grows, and adding targeted photos to a retrieval database helps only the cells that receive them, confirming that visual coverage still matters at city scale. Ablations verify that the gain comes from the correct place names rather than a population prior. We release coverage-stratified test splits alongside a leakage audit of YFCC4k. Our project page https://dinuransika.github.io/know-where-photos-dont/",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "写真がどこにないかを知る：画像ジオロケーションのための場所知識事前分布",
+        "summary_ja": "世界規模の画像位置推定器は位置情報付き画像から学習するが、MP-16では28%の居住可能セルに写真がなく、59%は写真家が5人以下である。GeoNamesはこの欠落がない。居住セルをGeoNamesの地名で定義し、15,850セルの記述とCLIPで照合する訓練不要の事前分布を構築、任意の位置推定器の候補を再スコアリングする。GeoCLIP、G3、GeoRanker、OSV-5Mで5テストセット中38比較中31を有意改善し、200km以遠で悪化なし。疎セルで750km精度を2.1〜11.5ポイント向上、GeoCLIPは国規模でゼロショットMLLMに匹敵する。地名由来の効果をアブレーションで確認し、被覆層別テスト分割とYFCC4k漏洩監査を公開する。"
+      },
+      {
+        "title": "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark",
+        "url": "http://arxiv.org/abs/2612.17205v1",
+        "abstract": "Kinetic models are central to understanding mechanisms in heterogeneous catalysis, but a model that fits measured data well can still return the wrong barriers. With a real catalyst this cannot be checked, because the true values are unknown. Here, we generate noisy synthetic data typical of kinetic experiments (outlet gas composition, infrared bands and isotope-switch transients) from two mechanisms with known kinetics and DFT-derived energetics: three-step CO oxidation on Pt and seven-step reverse water-gas shift (RWGS) on Rh(211). A traceable pipeline regenerates every result from public notebooks and can create new synthetic experiments. Comparing fits with the truth shows which barriers each setup recovers. Steady-state gas composition determines only the barrier of the rate-controlling step: the RWGS CO$_2^*$ dissociation barrier is recovered to within 0.003 eV, while the water and hydroxyl dissociation barriers end up to 0.6 eV below their true values at an equally good fit. Where the data are collected matters: catalyst loadings concentrated near the CO depletion front carry 3.48-6.77 times more information about the O$_2$ dissociation barrier than the same number spread over the bed. Infrared bands help only where coverage is not saturated. An isotope switch reports surface kinetics only if the labeled surface pool is large and exchanges slowly relative to gas washout; otherwise it measures the residence time of the cell. When the switch does report the kinetics, moving four spectra from the plateau to the rise of the label reduces the error in the desorption rate constant by 43-53%. From these results we derive a checklist for choosing conditions and sampling times and a simple test of whether a reported barrier is determined by the data. The results illustrate that synthetic experiments and identifiability analysis can show what a measurement will reveal before it is made.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "逆ミクロ動力学モデリングにおけるパラメータの識別可能性：合成マルチモーダルベンチマーク",
+        "summary_ja": "不均一触媒の速度論モデルは機構理解の中心だが、データに適合しても誤った障壁値を返し得る。実触媒では真値不明のため検証できない。本研究はPt上の3段階CO酸化とRh(211)上の7段階逆水性ガスシフト(RWGS)について、既知の速度論とDFT由来エネルギーから実験的ノイズを含む合成データ(出口ガス組成、赤外バンド、同位体スイッチ過渡応答)を生成した。公開ノートブックで再現可能なパイプラインを構築し、フィットと真値を比較した。定常ガス組成は律速段階の障壁のみ決定し、RWGSのCO₂*解離障壁は0.003 eV以内で回復する一方、水・水酸基解離障壁は同等のフィットで真値より最大0.6 eV低く見積もられた。データ取得位置も重要で、CO枯渇前線付近に集中した触媒担持はO₂解離障壁に関し3.48–6.77倍の情報を持つ。赤外バンドは被覆率が飽和しない場合のみ有効。同位体スイッチは標識表面プールが大き"
+      },
+      {
+        "title": "Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning",
+        "url": "http://arxiv.org/abs/2612.17192v1",
+        "abstract": "We propose a generalizable, interpretable and unsupervised framework for informal settlement detection and boundary delineation using 2D and 3D building morphology that is transferable across developing cities worldwide. We introduce a Grid Score based on building count and median footprint area, extend it into an Entropic Grid Score (EGS) incorporating Shannon entropy, and further extend the framework into the third dimension through quantile-aligned fusion of building morphology and height-adjusted density. The framework is inherently interpretable, as each mathematical component corresponds to a measurable physical characteristic of settlement morphology, rather than relying on implicitly learned feature representations typical of deep learning models. Departing from conventional fixed-threshold detection, we introduce a percentile-driven ranking strategy that identifies informal settlements through relative morphological extremes, allowing score thresholds to adapt naturally to the urban fabric of each city. Selecting the top $20\\%$ of ranked eligible grid cells and validating against the Mumbai Slum Rehabilitation Authority (SRA) reference boundaries, the baseline Grid Score achieves Intersection over Union (IoU) values of 0.496, 0.568, and 0.617 at 50 m, 100 m, and 200 m resolutions, respectively. The Entropic Grid Score yields corresponding IoUs of 0.527, 0.580, and 0.615, while 3D morphology fusion further elevates them to 0.555, 0.606, and 0.636, with recall reaching $72.9\\%$. These IoU values exceed previously reported Sentinel-2 benchmarks for spectral thresholding (0.4389) and supervised learning (0.5445), although evaluation resolutions differ. Furthermore, combining DBSCAN with the Grid Score enables irregular settlement boundary delineation and identifies candidate settlements absent from historical SRA records.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "2D/3D建物形態と教師なし機械学習による解釈可能な非公式集落検出",
+        "summary_ja": "本論文は、2D/3D建物形態を用いた、発展途上都市間で転用可能な解釈可能・教師なしのインフォーマル集落検出と境界画定の枠組みを提案する。建物数と中央値フットプリント面積に基づくGrid Scoreを導入し、Shannonエントロピーを組み込んだEntropic Grid Score（EGS）へ拡張、さらに建物形態と高さ調整密度の分位整合融合により3次元化する。各数理要素が集落形態の測定可能な物理特性に対応し解釈性が高い。固定閾値ではなく、相対的形態極値により上位20%の格子を選ぶパーセンタイル駆動ランキングを採用し、都市ごとに閾値が適応する。ムンバイSRA境界に対し、Grid ScoreのIoUは50/100/200mで0.496/0.568/0.617、EGSは0.527/0.580/0.615、3D融合は0.555/0.606/0.636（再現率72.9%）で、Sentinel-2のス"
+      },
+      {
+        "title": "Strong ion partitioning at diffuse liquid-liquid interfaces in lattice-Boltzmann electrokinetics",
+        "url": "http://arxiv.org/abs/2612.17116v1",
+        "abstract": "Ions that partition between immiscible liquids can charge the interface between them. The partition is set by the Gibbs transfer energy, which for small ions between water and an organic solvent can reach ten times the thermal energy $k_\\mathrm{B}T$ or more. In lattice-Boltzmann simulations, this energy changes across a diffuse interface a few cells wide, where existing ion fluxes distort the equilibrium or require many ion updates per fluid step. Of four link fluxes compared in a colour-gradient lattice-Boltzmann model, the Scharfetter-Gummel flux, like the harmonic mean, reproduces the equilibrium across a flat interface about four cells wide for transfer energies up to 30 $k_\\mathrm{B}T$, with one ion update per fluid step even at a raised ion diffusivity. It also gives the exact drift under a uniform force, and its largest stable time step follows from its link coefficients. Existing lattice models can adopt it for ion transport by changing only the flux formula. Steady ion transport and electro-osmotic flow agree with reference solutions. Cancelling the opposing transfer-energy forces on ions and fluid before discretising conserves the total momentum in a periodic simulation of a charged drop in an applied field, whereas discretising them separately does not. At a solid wall, a wetting gradient imposed only where the interface meets the wall sets the contact angle without disturbing the ions along the rest of the wall. The model assumes a uniform permittivity, and the ions do not change the interfacial tension.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "格子ボルツマン電気動力学における拡散液-液界面での強いイオン分配",
+        "summary_ja": "イオンが非混和性液体間で分配すると界面が帯電する。分配はGibbs移動エネルギーで決まり、水と有機溶媒間の小イオンでは熱エネルギー\\(k_\\mathrm{B}T\\)の10倍以上に達する。格子Boltzmannシミュレーションでは、このエネルギーが数セル幅の拡散界面で変化し、既存のイオンフラックスが平衡を歪めるか、流体ステップ当たり多数のイオン更新を要する。カラーグラディエント格子Boltzmannモデルで比較した4種のリンクフラックスのうち、Scharfetter-Gummelフラックスは調和平均と同様、約4セル幅の平坦界面で最大30\\(k_\\mathrm{B}T\\)の移動エネルギーに対し平衡を再現し、イオン拡散率を上げても流体ステップ当たり1回のイオン更新で済む。一様力下で正確なドリフトを与え、最大安定時間刻みはリンク係数から導かれる。既存格子モデルはフラックス式の変更のみで採用可能。定"
+      },
+      {
+        "title": "Graph Multirate Runge Kutta for Scalar Conservation Laws",
+        "url": "http://arxiv.org/abs/2612.17073v1",
+        "abstract": "We formulate conservative local time stepping for finite volume discretizations of conservation laws on a graph as an explicit sparse block Runge Kutta method, the Graph Multirate Runge Kutta (GMRK) method. Each cell advances with forward Euler substeps whose number is an integer power of a base $m\\ge 2$, all substeps are rows of one multirate Butcher tableau (MRBT), and each face flux is weighted by the substep of the finer of its two cells. The coefficients are indexed by cell and face and depend only on the refinement levels. A macro step consists of flux evaluations and products of state independent sparse matrices with vectors, and for linear transport it is a single affine map. For $m=2$, the method coincides with adaptive conservative time integration ($\\mathsf{ACTI}$). Among flux form methods, conservation holds for arbitrary stage fluxes if and only if the two cells of each face share its weights. Mass is conserved for every distribution of refinement levels, and a discrete maximum principle holds under the local forward Euler limit of each cell. The analysis is restricted only to first order discretizations in space and time. Numerical experiments confirm the algebraic form against its implementation to machine precision, and conservation and the maximum principle on heterogeneous transport problems, with up to three orders of magnitude fewer cell updates than a single rate method.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "スカラー保存則に対するグラフ多段階ルンゲ・クッタ法",
+        "summary_ja": "本論文は、保存則の有限体積離散化に対する局所時間刻み法を、陽的疎ブロックRunge-Kutta法として定式化したGraph Multirate Runge-Kutta（GMRK）法を提案する。各セルは基数m≥2の整数乗個の前進Eulerサブステップで進み、各面フラックスは隣接セルの細かい側のサブステップで重み付けされる。係数はセルと面でインデックスされ、細分化レベルのみに依存する。マクロステップはフラックス評価と状態非依存疎行列・ベクトル積から成り、線形輸送では単一アフィン写像となる。m=2でACTIと一致する。各面の両セルが重みを共有する場合に限り任意のステージフラックスで保存則が成立し、任意の細分化レベル分布で質量保存、各セルの局所前進Euler極限で離散最大値原理が成立する。解析は空間・時間とも一次精度に限定される。数値実験で実装との代数的一致、異種輸送問題での保存則と最大値原理、単"
+      },
+      {
+        "title": "Verifying Feedback Before Scheduling: Zero-Trust Link Adaptation under Adversarial CSI",
+        "url": "http://arxiv.org/abs/2612.17018v1",
+        "abstract": "Modern cellular link adaptation uses channel state information (CSI) and retransmission feedback from user equipment to select transmission parameters. Falsified feedback can manipulate modulation, coding, spatial rank, precoding, and resource allocation without changing the channel, threatening reliability and latency. We present Zero-Trust Link Adaptation (ZT-LA), a base-station-side framework verifying reported state against base-station evidence before scheduling. ZT-LA separates detection from mitigation: a multi-evidence verifier estimates trustworthiness, while gated controllers bound modulation-and-coding and rank decisions without user-equipment or transmit-chain changes. We also release Wheatley-CSI, a benchmark of 28,695 paired scenarios spanning eight manipulation operators, multiple channels, and three controllers. Attacks produce controller-dependent failures in reliability, deadlines, efficiency, stability, and fairness. Using oracle-mediated evidence, full fusion achieves median false-accept rate 0.000 across Channel Quality Indicator (CQI) bias, oscillation, targeted-tail, and channel rank attacks, aggregate median false-reject rate 0.000, and no targeted-tail misses at median or worst. Across 978 configurations, a post-hoc envelope over five learned candidates Pareto-dominates unprotected link adaptation and the conservative guard in 505 (52%); offline adjudication assigns bounded residual control in 273 (28%) and guard in 705 (72%). Residual dominant cells improve first-attempt-delivered radio-resource utilization efficiency (RUE) by up to 0.209 over the guard, motivating resource-block-level mitigation under frequency-selective fading.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "スケジューリング前のフィードバック検証：敵対的CSI下でのゼロトラストリンク適応",
+        "summary_ja": "現代のセルラーリンク適応はCSIと再送フィードバックを用いるが、改ざんされたフィードバックはチャネルを変えずに変調・符号化・ランク・プリコーディング・リソース割当を操作し、信頼性と遅延を脅かす。本論文は基地局側で報告状態を基地局証拠と照合するZero-Trust Link Adaptation（ZT-LA）を提案する。検出と緩和を分離し、複数証拠検証器が信頼性を推定、ゲート付きコントローラがMCSとランク決定を制限する。ベンチマークWheatley-CSI（28,695シナリオ、8操作、複数チャネル、3コントローラ）を公開。オラクル媒介証拠の完全融合はCQIバイアス・振動・標的テール・ランク攻撃で中央値偽受容率0.000、偽拒否率0.000を達成。978構成中505（52%）でPareto支配し、残差制御273（28%）、ガード705（72%）。残差支配セルはRUEを最大0.209改善する"
+      },
+      {
+        "title": "Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$",
+        "url": "http://arxiv.org/abs/2612.17003v1",
+        "abstract": "We evaluate whether a 64 GB desktop workstation running the Julia code DFTK can perform a certified DFT+$U$ study of a correlated oxide. Modelling a Zn impurity in antiferromagnetic, electron-doped $\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$ across paired 28-126-atom supercells (up to 1174 electrons and 705 bands), we certify 23 PBE+$U$ calculations as unmodified Kohn-Sham fixed points in 409 h. Two improvements enable this. First, while steady-state storage requires $\\sim 7$ wavefunction blocks per spin-resolved $k$-point, peak memory is set by a $k$-independent first-step spike of $\\sim 30$ blocks caused by a full-FFT-grid buffer in DFTK's $k$-point interpolation. Removing this buffer preserves all results, cuts the 112-atom peak from 44.6 to 27.9 GiB, and keeps 126-atom runs within 35-39 GiB. Second, a certified solver workflow combining joint density-occupation Anderson mixing, spin-translation projection, mixed-state checkpoints, tight preconditioner solves, and fixed-spin-moment root search converges a stalled 126-atom Zn cell, using tolerances tight enough to withstand $19.5\\times$ residual amplification during verification. Eigensolver cost scales as $N^{2.75}$; the local electronic structure around Zn converges, whereas single-$k$-star sampling locks the magnetic moment onto discrete branches. The memory fix extends certified DFT+$U$ on a 64 GB desktop to $\\sim 135$-atom supercells, where SCF convergence stability sets the total runtime.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "デスクトップ環境での面波DFT+$U$スーパーセル計算に向けたメモリ最適化と検証済み自己無撞着ソルバー：Zn置換$\\mathrm{Eu}_{1.85}\\mathrm{Ce}_{0.15}\\mathrm{CuO}_4$への適用",
+        "summary_ja": "64GBデスクトップ上でJulia製DFTKを用い、Zn置換Eu1.85Ce0.15CuO4のDFT+U計算を検証した。28〜126原子のスーパーセル（最大1174電子・705バンド）で23件のPBE+U計算をKohn-Sham固定点として409時間で認定した。改善点は2つ。第一に、DFTKのk点補間における全FFTグリッドバッファが原因のk非依存な初回メモリスパイク（約30ブロック）を除去し、112原子のピークを44.6から27.9GiBへ削減、126原子も35〜39GiBに収めた。第二に、密度-占有結合Anderson混合、スピン並進射影、混合状態チェックポイント、厳密前処理、固定スピン磁気モーメント根探索を組み合わせた認定ソルバで、停止した126原子Znセルを収束させた。固有値計算コストはN^2.75にスケールし、Zn周辺の局所電子構造は収束するが、単一k星サンプリングでは磁気モーメ"
+      },
+      {
+        "title": "The $k$-cut complexes of circular and Möbius ladders",
+        "url": "http://arxiv.org/abs/2612.16996v1",
+        "abstract": "The $k$-cut complex $Δ_k(G)$ of a graph $G$ is the simplicial complex whose facets are the complements of the sets of $k$ vertices that induce disconnected subgraphs. We determine its homotopy type for the circular ladders $CL_n$ and the Möbius ladders $M_{2n}$. For $n\\ge 5$ and $3\\le k\\le 2n-5$ the complex $Δ_k$ is homotopy equivalent to a wedge of spheres of dimension $2n-k-1$, and the number of spheres is $\\binom{2n-1}{k-1}-c_k+b_{k+1}$, where $c_k$ is the number of connected sets of $k$ vertices and $b_{k+1}$ is the number of $2$-connected sets of $k+1$ vertices. The proof applies discrete Morse theory to the Alexander dual. We cut the dual into layers according to the size and the connectivity of vertex sets, and on each layer we construct an acyclic matching whose critical cells are disconnected sets. The two families of ladders are treated together. They differ only through a parity property, which separates the bipartite ladders from the others. The same method, in a simpler form, gives a proof of the homotopy type of $Δ_k$ of the $2\\times m$ grid that does not use shellability.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "円形およびメビウス梯子の$k$-カット複体",
+        "summary_ja": "円形はしごCL_nとメビウスはしごM_{2n}のk-cut複体Δ_k(G)のホモトピー型を決定した。n≥5かつ3≤k≤2n-5に対し、Δ_kは次元2n-k-1の球のウェッジとホモトピー同値であり、球の個数は二項係数(2n-1 choose k-1)から連結k頂点集合数c_kを引き、2連結(k+1)頂点集合数b_{k+1}を加えたものである。証明はAlexander双対に離散Morse理論を適用する。頂点集合のサイズと連結性に応じて双対を層に分割し、各層で非連結集合を臨界セルとする非巡回マッチングを構成する。両はしご族はまとめて扱われ、二部はしごとそれ以外を分けるパリティ性質のみが異なる。同手法の簡略版により、shellabilityを用いずに2×mグリッドのΔ_kのホモトピー型も証明できる。"
+      }
+    ],
+    "農学": [],
+    "工学": [
+      {
+        "title": "Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration",
+        "url": "http://arxiv.org/abs/2612.17221v1",
+        "abstract": "Architected lattice structures provide exceptional mechanical, fluidic, and functional performance by combining precisely programmable porosity with complex cellular networks. Vat photopolymerization (VPP) is the most widely adopted technique for lattice manufacturing. However, overcuring caused by cross-pixel energy scattering and curing-depth penetration leads to unintended solidification of trapped resin and pore closure during the fabrication of complex lattice architectures. Here, we introduce a tilted-vat photopolymerization (t-VPP) process coupled with a unit-cell block slicing strategy that enhances resin drainage, suppresses dose accumulation within confined pores, and enables rapid construction of heterogeneous lattice architectures. This approach can produce lattices containing confined voids as small as 40 $μ$m (2-pixel) lateral pores and 20 $μ$m vertical gaps, while maintaining relative densities exceeding 50%. The method further scales to centimeter-scale components with excellent geometric fidelity. Our t-VPP 3D printing method remains fully compatible with standard photocurable resins spanning a wide range of viscosities and unlocks new opportunities for lattice-based composite systems, including fluidic transport networks, acoustic metamaterials, and multimaterial architectures. The resulting high-density lattice architecture provides a robust three-dimensional backbone for functional integration, enabling selective retention, transport, and spatial programming of materials that are otherwise impractical to process directly by VPP.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "高密度異種格子構造の機能統合に向けた傾斜槽光重合",
+        "summary_ja": "本論文は、複雑なラティス構造製造におけるVPPの課題である、クロスピクセルエネルギー散乱や硬化深さ浸透による過硬化が、閉じ込められた樹脂の意図しない固化と細孔閉塞を引き起こす問題に対処している。著者らは、樹脂排出を促進し、閉鎖細孔内の線量蓄積を抑制する傾斜槽光重合（t-VPP）プロセスとユニットセルブロックスライシング戦略を組み合わせ、異種ラティス構造の迅速な構築を可能にした。本手法は、40μm（2ピクセル）の横細孔や20μmの垂直ギャップを含むラティスを、50%超の相対密度を維持しつつ作製でき、センチメートルスケール部品にも拡張可能である。標準的な光硬化性樹脂に幅広い粘度で適合し、流体輸送ネットワーク、音響メタマテリアル、マルチマテリアル構造への応用が期待される。高密度ラティスは機能統合の三次元骨格として、VPPでは直接処理困難な材料の選択的保持・輸送・空間プログラミングを可能にする。"
+      }
+    ],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Tumor-derived exosomal miR-513b-5p-induced M2 polarization of TAM promotes bladder cancer metastasis via the CCL17/CCR4 axis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165948/",
+        "abstract": "The tumor microenvironment (TME) is a dynamic ecosystem composed of heterogeneous cellular populations and intricate intercellular communication networks. Although tumor-associated macrophages (TAMs) are recognized as pivotal drivers of malignant progression, the regulatory mechanisms underlying exosome-mediated crosstalk between bladder cancer (BCa) cells and TAMs remain poorly understood. Here, we demonstrate that CCR4 is aberrantly overexpressed in BCa and correlates with poor patient prognosis. Mechanistically, the CCL17/CCR4 axis in BCa cells upregulates exosomal miR-513b-5p levels via Jak2-STAT3 signaling activation. These BCa-derived exosomes deliver miR-513b-5p to TAMs, where it suppresses TTC3 expression. This molecular cascade attenuates ubiquitin-mediated degradation of p-AKT in TAMs, thereby driving their M2 polarization. Strikingly, activated M2 macrophages in turn secrete CCL17, establishing a positive feedback loop that exacerbates BCa cell lung metastasis. Clinically, CCL17 and CCR4 were significantly upregulated in BCa tissues, with particularly elevated expression in specimens from patients with pulmonary metastases. Together, our findings reveal tumor-derived exosomal miR-513b-5p as a critical mediator of BCa progression via M2 polarization induction. This study uncovers a novel metastatic mechanism in BCa and highlights the therapeutic potential of targeting the CCL17-CCR4-miR-513b-5p axis to alleviate the immunosuppressive TME.",
+        "source": "PubMed",
+        "doi": "10.1016/j.tranon.2026.103144",
+        "keyword": "Exosomes",
+        "title_ja": "腫瘍由来エクソソームmiR-513b-5pが誘導するTAMのM2極性化はCCL17/CCR4軸を介して膀胱がん転移を促進する",
+        "summary_ja": "膀胱癌（BCa）ではCCR4が過剰発現し予後不良と相関する。BCa細胞のCCL17/CCR4軸はJak2-STAT3シグナルを介しexosomal miR-513b-5pを増加させ、腫瘍由来エクソソームがTAMへmiR-513b-5pを送達、TTC3発現を抑制する。これによりTAMのp-AKTのユビキチン媒介分解が減弱しM2极化が誘導される。活性化M2マクロファージはCCL17を分泌し正のフィードバックループを形成、BCa肺転移を促進する。臨床的にCCL17とCCR4はBCa組織で有意に高発現し、肺転移例で特に上昇していた。本研究は腫瘍由来exosomal miR-513b-5pがM2极化を介しBCa進展を促すことを示し、CCL17-CCR4-miR-513b-5p軸を標的とする免疫抑制的TME改善の治療可能性を提示する。"
+      },
+      {
+        "title": "Extracellular Vesicle-Derived Viral and Host Biomarkers in Hepatocellular Carcinoma: Opportunities for Early Diagnosis and Disease Monitoring.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162415/",
+        "abstract": "Hepatocellular carcinoma (HCC) remains one of the leading causes of cancer-related mortality globally, predominantly arising on the background of chronic hepatitis B virus (HBV) or hepatitis C virus (HCV) infection. HCC outcomes depend heavily on early detection; however, conventional surveillance tools, primarily serum alpha-fetoprotein (AFP) and transabdominal ultrasonography, have inadequate sensitivity for early-stage, sub-centimeter malignant lesions1. Extracellular Vesicles (EVs), including exosomes and microvesicles, have emerged as primary mediators of host-virus interactions and intercellular communication within the hepatic tumour microenvironment. During chronic viral hepatitis and subsequent hepatocarcinogenesis, HBV and HCV hijack host endosomal biogenesis pathways to facilitate viral assembly, egress, non-canonical viral entry, and immune evasion. Consequently, circulating EVs become selectively enriched with viral nucleic acids (such as HBV-DNA, pregenomic RNA, and HCV-RNA), viral proteins, and host non-coding RNAs (miRNAs, lncRNAs, and circRNAs) modulated by viral infection. Encapsulation within lipid bilayer membranes protects these molecular payloads from enzymatic degradation, conferring superior biofluid stability and clinical fidelity compared to cell-free analytes. This review systematically examines the molecular mechanisms governing EV biogenesis and viral hijacking, summarises the diagnostic efficacy of EV-derived viral and host epigenetic biomarkers, evaluates their utility in early HCC detection and longitudinal disease monitoring, and addresses the technical and translational hurdles impeding their integration into precision hepatology.",
+        "source": "PubMed",
+        "doi": "10.1002/rmv.70235",
+        "keyword": "Exosomes",
+        "title_ja": "肝細胞癌における細胞外小胞由来のウイルスおよび宿主バイオマーカー：早期診断と疾患モニタリングの可能性",
+        "summary_ja": "肝細胞癌（HCC）は世界的に癌死の主要原因であり、主に慢性B型・C型肝炎ウイルス（HBV・HCV）感染を背景に発生する。HCCの予後は早期発見に大きく依存するが、従来のサーベイランス法である血清AFPや経腹超音波検査は、早期の亜センチ病変に対する感度が不十分である。細胞外小胞（EV）はエクソソームやマイクロベシクルを含み、肝腫瘍微小環境における宿主・ウイルス相互作用や細胞間通信の主要な媒介因子として注目されている。慢性ウイルス性肝炎から発癌に至る過程で、HBV・HCVは宿主のエンドソーム生合成経路をハイジャックし、ウイルス集合、出芽、非正規経路の侵入、免疫回避を促進する。その結果、循環EVにはウイルス核酸（HBV-DNA、プレゲノムRNA、HCV-RNA）、ウイルスタンパク質、感染により調節された宿主非コードRNA（miRNA、lncRNA、circRNA）が選択的に濃縮される。脂質二重膜"
+      },
+      {
+        "title": "Bovine Milk-exosomes Co-loaded with Docetaxel and Syringic Acid: A Promising Systemically Optimized Nanomedicine for Breast Cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161551/",
+        "abstract": "This study aimed to investigate the potential of biogenic nanovesicles, exosomes (EXOs) derived from bovine milk, to address the challenges of oral delivery of docetaxel (DTX). EXOs co-loaded with DTX and syringic acid (SYA) were systematically developed using a quality-by-design (QBD) approach. The optimized formulation was characterized for drug loading, micromeritics, drug release, and morphology and evaluated for in-vitro cytotoxicity, in-vitro scratch assay, cellular uptake, and in-vivo pharmacokinetic profile. EXOs were successfully isolated, and their purity was confirmed by the presence of the surface biomarkers CD81, CD63, and Tsg101. Morphological studies confirmed the structural integrity of exosomes after drug encapsulation. Cytotoxicity studies on L929 cells demonstrated the biocompatibility of EXOs, while in vitro cytotoxicity studies on MCF-7 and MDA-MB-23 cells demonstrated synergistic anticancer potential. Ex-vivo results indicated enhanced intestinal permeability of both drugs, and in in-vivo pharmacokinetics established the enhanced oral bioavailability of DTX by the developed system. Co-delivery of DTX with SYA using milk-derived exosomes has the potential to enhance the efficacy of DTX via the oral route.",
+        "source": "PubMed",
+        "doi": "10.1208/s12249-026-03607-z",
+        "keyword": "Exosomes",
+        "title_ja": "ドセタキセルとシリンガ酸を共封入したウシ乳由来エキソソーム：乳がんに対する全身最適化ナノ医薬品として有望なシステム",
+        "summary_ja": "牛乳由来エクソソーム（EXO）を用い、ドセタキセル（DTX）の経口送達課題の解決を目指した研究。QbDアプローチによりDTXとシリンガ酸（SYA）を共封入したEXOを開発し、最適化製剤の薬物充填率、粒子特性、放出性、形態を評価した。EXOは単離され、表面バイオマーカーCD81、CD63、Tsg101で純度を確認。形態学的評価で封入後の構造維持を確認した。L929細胞で生体適合性、MCF-7およびMDA-MB-23細胞で相乗的抗がん作用を示した。Ex vivoで両薬物の腸管透過性亢進、in vivoでDTXの経口バイオアベイラビリティ向上を確認。牛乳由来EXOによるDTXとSYAの共送達は経口投与でのDTX有効性を高める可能性がある。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Maternal control of RNA decay safeguards embryo development.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167085/",
+        "abstract": "As in mammals, the plant embryo is surrounded by maternal tissues that provide protection from the external environment. In angiosperms, a double fertilization process results in the formation of a diploid embryo and a triploid nourishing endosperm tissue, both of which develop within maternal sporophytic integuments. It has long been assumed that the maternal plant influences embryo development, but evidence for maternal sporophytic control of embryogenesis remains scarce. Here we show that secondary small interfering RNAs (siRNAs) generated upon depletion of the core subunit of the RNA-processing exosome RRP45B (CER7) lead to embryo abortion through an atypical maternal sporophytic effect. Seed coat expression of ",
+        "source": "PubMed",
+        "doi": "10.1101/gad.353696.126",
+        "keyword": "Exosomes",
+        "title_ja": "母体对RNA降解的控制保障胚胎发育。",
+        "summary_ja": "母体組織が胚発生を制御する仕組みを解明した研究。被子植物では重複受精により二倍体胚と三倍体胚乳が形成され、母体胞子体組織内で発達する。母体植物が胚発生に影響を与えることは長く想定されてきたが、母体胞子体による制御の証拠は乏しかった。本研究は、RNAプロセシングエキソソームの核心サブユニットRRP45B（CER7）の枯渇により生成される二次siRNAが、非典型的な母体胞子体効果を通じて胚の敗育を引き起こすことを示した。種皮における発現が関与する。"
+      },
+      {
+        "title": "Transcription's overhead is paid in the nucleus.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166859/",
+        "abstract": "Most of the RNA that RNA polymerase II (Pol II) synthesizes in mammalian cells is estimated to be degraded in the nucleus. RNA turnover, however, is usually measured and priced per finished molecule: the half-life of a mature mRNA, its steady-state abundance, or the cost of replacing it. This mini-review proposes that RNA turnover be counted per transcription event. The RNA that Pol II makes and the cell degrades then falls into three items: introns and transcript extensions, which are cut away; early termination and nuclear surveillance, which remove transcripts before they are finished; and the decay and replacement of finished molecules. The first two form an overhead, a term of expenditure that carries no judgment of efficiency or function. A simplified synthesis of published nascent-transcription data from two human cell lines assigns 81-92% of the nucleotides that Pol II polymerizes to classes that belong mainly to the overhead, and at most 5-8% to the exons of mRNA units. Measurements differ in which items they can see. Steady-state sequencing and long labeling chases see mainly finished molecules, whereas short-pulse nascent labeling sees the synthesis of all three items. Counting per event connects three research areas: the interpretation of RNA half-lives from different methods, the bioenergetics and evolution of gene structure, including intron length, and the stress and antiviral signaling triggered by double-stranded RNA when disposal fails. Testable predictions, the ATP-dependent steps through which energy supply could act, and alternative explanations are set out.",
+        "source": "PubMed",
+        "doi": "10.1016/j.biochi.2026.12.006",
+        "keyword": "Exosomes",
+        "title_ja": "転写のオーバーヘッドは核内で支払われる。",
+        "summary_ja": "本論文は、RNAポリメラーゼII（Pol II）が合成するRNAの大部分が核内で分解される点に着目し、RNA代謝を「転写イベント単位」で計測すべきと提唱する。Pol II産物は、切り取られるイントロンや転写伸長部、完了前に除去される早期終結・核内監視、完成分子の分解・置換の3項目に分類され、前者2つが「オーバーヘッド」を形成する。ヒト2細胞株の新生転写データの再解釈では、重合ヌクレオチドの81〜92%が主にオーバーヘッドに属し、mRNAエクソンは最大5〜8%にとどまる。測定法により可視化される項目は異なり、定常状態シーケンシングや長期標識追跡は完成分子を、短パルス新生標識は3項目全てを捉える。イベント単位の計測は、RNA半減期解釈、遺伝子構造の生物エネルギー学的・進化的理解、二本鎖RNAによるストレス・抗ウイルスシグナルという3領域を結びつける。検証可能な予測、ATP依存ステップ、代替説明"
+      },
+      {
+        "title": "Small extracellular vesicle uptake depends on target cell properties and is not observed in acute myeloid leukemia cell lines.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166684/",
+        "abstract": "Small extracellular vesicles (sEV), in particular exosomes, mediate intercellular communication through transfer of molecular cargo and activation of signaling pathways in recipient cells. While their role in shaping the tumor microenvironment and promoting leukemia progression is well documented, their direct interactions with acute myeloid leukemia (AML) cells remain poorly understood. In this study, we investigated the uptake and functional effects of sEV derived from multiple leukemia and non-leukemia sources in AML cells and cells of the tumor microenvironment. Robust sEV internalization was observed in adherent cell types, including stromal HS-5 and epithelial HeLa cells, and in K562 cells, regardless of sEV origin. In contrast, no internalization was detected in any AML cell line, although limited surface association was observed. Internalized sEV consistently localized to lysosomes. Notably, differentiation of THP-1 cells into an adherent phenotype significantly increased sEV uptake, indicating that differentiation-related properties of recipient cells are critical determinants of internalization. Despite documented roles of exosomes in chemoresistance, we did not observe any significant effects on drug response in AML cells following sEV exposure. Similarly, sEV did not significantly modify Venetoclax responses in stromal cells, although co-culture with stromal cells partially protected AML cells from Venetoclax-induced apoptosis. Our findings demonstrate that sEV uptake is governed by recipient cell characteristics rather than donor origin and is largely absent in AML cell lines. These results highlight fundamental differences in intercellular communication mechanisms between leukemia cells and the microenvironment and have implications for therapeutic targeting in AML.",
+        "source": "PubMed",
+        "doi": "10.1016/j.bbamcr.2026.120257",
+        "keyword": "Exosomes",
+        "title_ja": "小細胞外小胞の取り込みは標的細胞の特性に依存し、急性骨髄性白血病細胞株では観察されない。",
+        "summary_ja": "本論文は、小型細胞外小胞（sEV）の取り込みが標的細胞の性質に依存することを示した研究である。接着性細胞（間質HS-5、上皮HeLa）やK562ではsEVの取り込みが観察されたが、AML細胞株では取り込みが認められず、限定的な表面結合のみであった。取り込まれたsEVはライソソームに局在した。THP-1の接着性表現型への分化はsEV取り込みを有意に増加させ、分化関連特性が取り込みの重要決定因子であることを示した。sEV曝露はAML細胞の薬剤応答に有意な影響を与えず、間質細胞との共培養はVenetoclax誘導アポトーシスからAML細胞を部分的に保護した。sEV取り込みはドナー起源ではなくレシピエント細胞特性に規定され、AML細胞株ではほぼ欠如することが明らかとなった。"
+      },
+      {
+        "title": "Lung-brain axis crosstalk: iron homeostasis, the HO-1 threshold hypothesis and the research perspective of stem-cell-derived FGF21.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166572/",
+        "abstract": "Lung-brain-axis-mediated remote injury is increasingly recognized in organ-crosstalk pathology, whereby primary pulmonary injury elicits secondary central nervous system (CNS) damage through circulating metabolic signals, metal-ion dysregulation and barrier impairment. Ferroptosis, an iron-dependent cell death driven by lipid peroxidation, is proposed as a shared terminal pathway, although causal evidence in lung-brain crosstalk remains limited. Fibroblast growth factor 21 (FGF21) is a cytoprotective secreted factor produced by stem cells, and paracrine or exosome-encapsulated FGF21 can modulate redox and metal-ion homeostasis. Heme oxygenase-1 (HO-1) governs heme degradation, iron release and oxidative stress responses and exerts controversial, dose-dependent effects on ferroptosis; its proposed threshold behaviour is treated throughout as an interpretive hypothesis rather than an established quantitative property. Isolated studies report FGF21-NRF2/HO-1 regulation, HO-1-mediated iron remodeling, pulmonary-cerebral ferroptosis and stem-cell paracrine cross-organ protection, yet these findings remain fragmented. This review examines three controversies: whether stem-cell-derived FGF21 stabilizes lung-brain iron homeostasis and inhibits putative pulmonary-originated central ferroptosis; whether the dual role of HO-1 offsets FGF21-mediated cytoprotection; and whether pulmonary FGF21-HO-1 signaling crosses the blood-brain barrier (BBB), given deficiencies in models, readouts and causal inference. We appraise individual studies against a multi-indicator standard, describing phenotypes supported by one or two markers as suggestive rather than definitive. Protection after stem cell transplantation cannot be attributed to stem-cell-derived FGF21 without genetic elimination of the host hepatic source, and direct evidence for exosome-encapsulated FGF21 reaching the brain parenchyma is lacking. Finally, we synthesize knowledge gaps and alternative hypotheses and propose standardized strategies to test the hypothetical FGF21-HO-1‑iron axis.",
+        "source": "PubMed",
+        "doi": "10.1016/j.cellsig.2026.113054",
+        "keyword": "Exosomes",
+        "title_ja": "肺-脑轴交互作用：铁稳态、HO-1阈值假说及干细胞来源FGF21的研究展望",
+        "summary_ja": "肺脳軸を介した遠隔損傷では、原発性肺損傷が循環代謝シグナル、金属イオン恒常性異常、バリア障害を通じ中枢神経系二次損傷を惹起する。鉄依存性脂質過酸化細胞死であるフェロトーシスが共通終末経路と提唱されるが因果証拠は限定的だ。幹細胞由来FGF21は酸化還元・金属イオン恒常性を調節し、HO-1はヘム分解と鉄放出を制御するがフェロトーシスへの影響は用量依存的で議論がある。本レビューは、FGF21による肺脳鉄恒常性安定化と中枢フェロトーシス抑制、HO-1の二面性による細胞保護相殺、肺FGF21-HO-1シグナルの血液脳関門通過という三つの論点を検討する。モデル・指標・因果推論の不足を踏まえ、単一・二指標の表現型は示唆的と評価し、宿主肝由来FGF21の遺伝的排除や脳実質到達の直接証拠欠如を指摘、FGF21-HO-1-鉄軸検証の標準化戦略を提案する。"
+      },
+      {
+        "title": "Hydrogel microspheres loaded with hypoxia-preconditioned BMSC-derived exosomes alleviate osteoarthritis via mitochondrial homeostasis restoration and oxidative stress regulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166563/",
+        "abstract": "Osteoarthritis (OA) is a chronic degenerative joint disease lacking comprehensive and effective therapeutic strategies. This study aims to develop a novel exosome-based therapeutic approach using hypoxia-preconditioned bone marrow mesenchymal stem cell-derived (BMSCs) exosomes (Hypo-BMSCs-Exo) combined with methacrylated hyaluronic acid hydrogel microspheres (HMs), to explore their potential in alleviating OA by restoring mitochondrial homeostasis through regulation of the oxidative stress microenvironment.",
+        "source": "PubMed",
+        "doi": "10.1016/j.ijbiomac.2026.155599",
+        "keyword": "Exosomes",
+        "title_ja": "低酸素前処理したBMSC由来エクソソームを搭載したハイドロゲルマイクロスフェアは、ミトコンドリア恒常性の回復と酸化ストレス調節を介して変形性関節症を軽減する。",
+        "summary_ja": "変形性関節症（OA）は慢性の変形性関節疾患であり、包括的で有効な治療戦略が不足している。本研究は、低酸素前処置骨髄間葉系幹細胞由来エクソソーム（Hypo-BMSCs-Exo）とメタクリル化ヒアルロン酸ハイドロゲルマイクロスフェア（HMs）を組み合わせた新規エクソソーム療法を開発し、酸化ストレス微小環境の制御を通じたミトコンドリア恒常性回復によりOAを軽減する可能性を検討することを目的とする。"
+      },
+      {
+        "title": "Adipose-Derived Stem Cell-Derived Exosomes Attenuate Hypertrophic Scar Fibrosis Through the miR-143-3p/THBS1/NEK2 Axis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165236/",
+        "abstract": "Hypertrophic scars are characterized by persistent fibroblast activation and excessive extracellular matrix deposition. This study investigated the antifibrotic effects of exosomes derived from human adipose-derived stem cells (ADSCs-Exos) and the involvement of miR-143-3p and the THBS1/NEK2 axis. ADSCs-Exos were isolated and characterized by transmission electron microscopy, nanoparticle tracking analysis, and Western blot. Human hypertrophic scar fibroblasts (hHSFs) were subjected to ADSCs-Exos treatment and miR-143-3p, THBS1, or NEK2 gain- or loss-of-function experiments. Cell viability, colony formation, migration, apoptosis, and profibrotic-marker expression were assessed. Bioinformatics analyses, dual-luciferase reporter assays, Ago2 RNA immunoprecipitation Co-IP, GST pull-down, and rescue experiments were used to examine the proposed regulatory axis. A mechanical tension-induced hypertrophic scar mouse model was used for in vivo evaluation. ADSCs-Exos treatment increased miR-143-3p levels in hHSFs and reduced cell viability, migration, and the expression of COL1, COL3, and α-SMA. miR-143-3p inhibition partially reversed these effects, whereas miR-143-3p overexpression produced similar inhibitory effects. THBS1 was identified as a direct miR-143-3p target. Interaction between THBS1 and NEK2. miR-143-3p inhibited the proliferation, migration, and profibrotic marker expression of hHSFs by down-regulating the THBS1/NEK2 axis. In the mouse model, ADSCs-Exos inhibited the development of hypertrophic scars and profibrotic marker expression. ADSCs-Exos miR-143-3p can inhibit the proliferation, migration, and fibrotic phenotypes of hHSFs by regulating the THBS1/NEK2 axis.",
+        "source": "PubMed",
+        "doi": "10.1096/fj.202603022RR",
+        "keyword": "Exosomes",
+        "title_ja": "脂肪由来幹細胞由来エクソソームはmiR-143-3p/THBS1/NEK2軸を介して肥厚性瘢痕線維症を軽減する。",
+        "summary_ja": "脂肪由来幹細胞由来エクソソーム（ADSCs-Exos）は、肥厚性瘢痕線維芽細胞（hHSFs）の増殖・遊走・線維化表現型を抑制した。ADSCs-Exos処理はhHSFsのmiR-143-3pを増加させ、COL1・COL3・α-SMA発現を低下させた。miR-143-3pはTHBS1を直接標的とし、THBS1はNEK2と相互作用することが示された。miR-143-3pはTHBS1/NEK2軸を下方制御することで抗線維化作用を発揮した。機械的張力誘導性肥厚性瘢痕マウスモデルでも、ADSCs-Exosは瘢痕形成と線維化マーカー発現を抑制した。以上より、ADSCs-ExosのmiR-143-3pはTHBS1/NEK2軸を介して肥厚性瘢痕線維化を抑制することが示唆された。"
+      },
+      {
+        "title": "Beyond Blood Pressure Control: The Immunometabolic Role of Perivascular Adipose Tissue in Residual Hypertensive Risk.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162148/",
+        "abstract": "Hypertensive patients continue to face significant residual cardiovascular risk even after achieving blood pressure targets, a phenomenon that cannot be fully explained by hemodynamic control alone. Perivascular adipose tissue (PVAT), as an immunometabolically active organ adjacent to the vascular adventitia, is considered a key target involved in the regulation of vascular inflammation and damage. Hypertensive stress can induce immune cell infiltration, dysregulation of inflammatory cytokine secretion, and abnormalities in paracrine regulatory functions within PVAT. It may maintain a state of chronic local inflammation through immunometabolic reprogramming and epigenetic remodeling, thereby exacerbating vascular dysfunction and structural remodeling and contributing to the development of residual risk. Multimodal biomarkers, such as fat attenuation index and exosomal miRNAs, can non-invasively assess functional changes in PVAT; interventions such as SGLT2 inhibitors and mineralocorticoid receptor antagonists can exert vasoprotective effects by modulating PVAT-related immunometabolic pathways. This article systematically reviews the evidence linking PVAT to hypertensive vascular inflammation and residual risk, summarizes potential assessment and intervention strategies, and provides a theoretical framework for optimizing strategies to protect target organs in hypertension.",
+        "source": "PubMed",
+        "doi": "10.1096/fj.202602410R",
+        "keyword": "Exosomes",
+        "title_ja": "血圧管理を超えて：残存高血圧リスクにおける血管周囲脂肪組織の免疫代謝的役割",
+        "summary_ja": "高血圧患者は降圧目標達成後も残余心血管リスクを抱え、これは血行力学的制御のみでは説明できない。血管外膜に隣接する免疫代謝活性臓器である血管周囲脂肪組織（PVAT）が、血管炎症と障害の制御に関わる鍵となる標的と考えられている。高血圧ストレスはPVAT内の免疫細胞浸潤、炎症性サイトカイン分泌の調節異常、パラクライン調節機能の異常を誘導する。免疫代謝リプログラミングやエピジェネティックリモデリングを通じて慢性局所炎症状態を維持し、血管機能障害と構造リモデリングを悪化させ、残余リスクの発症に寄与する可能性がある。脂肪減衰指数やエクソソームmiRNAなどのマルチモーダルバイオマーカーはPVATの機能的変化を非侵襲的に評価でき、SGLT2阻害薬やミネラルコルチコイド受容体拮抗薬などの介入はPVAT関連免疫代謝経路を調節して血管保護効果を発揮する。本論文はPVATと高血圧性血管炎症・残余リスクを結びつけ"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Programmable biomaterials for MSC-sEV delivery in chronic wound repair: Immunometabolic mechanisms, evidence-informed evaluation, and translational development.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162589/",
+        "abstract": "Chronic wounds are sustained by persistent interactions among inflammatory, metabolic, vascular, microbial, and stromal disturbances that prevent orderly progression from tissue defense to repair. Mesenchymal stem/stromal cell-derived small extracellular vesicles (MSC-sEVs) can convey bioactive proteins, lipids, and nucleic acids to multiple wound-resident cell populations, but their therapeutic performance is constrained by product heterogeneity, limited local retention, and poorly controlled exposure within hostile wound environments. Biomaterials can address some of these limitations by protecting vesicles, improving localization, and controlling their presentation or release. This review develops an evidence-informed, indication-oriented framework for evaluating biomaterial-assisted MSC-sEV therapy in chronic wounds. We define programmability as a continuum of delivery control, ranging from passive depots and formulation-programmed release to stimulus-responsive and emerging feedback-responsive systems, while distinguishing delivery control from material multifunctionality. Reported immunometabolic effects are examined within a multicellular wound-repair framework, with explicit distinction among perturbation-supported preclinical findings, associative evidence, and indirect or proposed mechanisms; representative primary studies are compared according to product definition, formulation design, comparator structure, delivery evidence, model relevance, and mechanistic support. We further propose a decision-oriented multidimensional evaluation framework linking MSC-sEV and final-formulation definition, functional delivery, mechanism-relevant cellular response, indication-relevant efficacy and safety, and mechanism-aligned potency and evidence integration. Translational development is then considered in relation to manufacturing control, potency, regulatory positioning, clinical evaluation, and practical implementation. By shifting emphasis from platform complexity to evidence coherence and indication fit, this review clarifies the requirements for moving the field beyond heterogeneous proof-of-concept studies toward reproducible and clinically testable MSC-sEV biomaterial products.",
+        "source": "PubMed",
+        "doi": "10.1016/j.bioactmat.2026.11.009",
+        "keyword": "sEVs",
+        "title_ja": "慢性創傷修復におけるMSC-sEV送達のためのプログラマブル生体材料：免疫代謝機構、エビデンスに基づく評価、およびトランスレーショナル開発",
+        "summary_ja": "慢性創傷は炎症・代謝・血管・微生物・間質の持続的相互作用により治癒が妨げられる。MSC-sEVは生理活性分子を創傷細胞へ伝達するが、製品不均一性、局所滞留性の低さ、過酷な環境下での曝露制御不足が治療効果を制限する。生体材料は小胞保護、局在改善、提示・放出制御によりこれを補完し得る。本レビューは慢性創傷に対する生体材料支援MSC-sEV療法の証拠に基づく適応志向型評価枠組みを提示する。プログラマビリティを受動的デポ、製剤プログラム放出、刺激応答性、フィードバック応答性の連続体として定義し、材料多機能性と区別する。免疫代謝効果を多細胞創傷修復枠組みで検討し、前臨床知見・関連証拠・間接的機序を区別する。製品定義、製剤設計、比較構造、送達証拠、モデル妥当性、機序支持で主要研究を比較し、MSC-sEVと最終製剤定義、機能的送達、機序関連細胞応答、適応関連有効性・安全性、機序整合性のある力価と証拠統合"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックを選定します。①Klothoと心腎肝代謝軸：Klothoがミネラル代謝・炎症・臓器間クロストークを結ぶ制御因子として注目され、多臓器連関疾患の治療標的として展望される。②CAR-NK細胞の抗白血病効果：iKIRレパートリーと患者KIRリガンドの組み合わせが効果を規定し、個別化NK療法設計への示唆が大きい。③腫瘍由来エクソソームによる膀胱癌転移：miR-513b-5pがTAMのM2极化を誘導しCCL17/CCR4軸で転移を促進、新規治療標的となる。④sEV取り込みの標的細胞依存性：AML細胞株では取り込みが観察されず、sEV治療の送達設計に重要な知見。⑤慢性創傷修復へのMSC-sEV送達用プログラマブル生体材料：不均一性や滞留性課題を材料設計で克服する翻訳研究が進む。全体としてエクソソーム/EVとNK細胞療法が治療応用の中心潮流であり、Klothoは臓器連関の分子基盤として補完的意義を持つ。"
+}

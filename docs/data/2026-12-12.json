@@ -1,0 +1,113 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "PD-L1-targeted CAR engineering enhances the cytotoxicity of iPSC-derived NK cells against solid tumors.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171746/",
+        "abstract": "Natural killer (NK) cells are innate immune effectors capable of eliminating virally infected and malignant cells without prior sensitization. Their activity is regulated by a balance of activating and inhibitory receptors, and is enhanced by the loss of human leukocyte antigen (HLA) class I expression on target cells. While effective against hematologic malignancies, NK cell therapy for solid tumors is limited by the immunosuppressive tumor microenvironment (TME). Among various immunosuppressive factors present within the TME, the expression of programmed death-ligand 1 (PD-L1) plays a notable role in driving immune evasion. This study aims to generate PD-L1 chimeric antigen receptor (CAR)-expressing NK cells from human induced pluripotent stem cells (iPSCs) and evaluate their anti-tumor activity using two-dimensional (2D) cultures and three-dimensional (3D) tumor spheroid models. PD-L1 CAR construct was introduced into iPSCs by lentiviral transduction, followed by differentiation into NK cells using a feeder-free spin-embryoid body (EB) protocol. The cytotoxicity of PD-L1 CAR iPSC-derived NK (CAR-iNK) cells was evaluated against cholangiocarcinoma and breast cancer cell lines with high or low PD-L1 expression, including 3D heterospheroids incorporating PD-L1-overexpressing human dermal fibroblasts (HDFs) as a simplified stromal component. Compared with wild-type (WT) iNK cells, PD-L1 CAR-iNK cells demonstrated enhanced cytotoxicity against PD-L1",
+        "source": "PubMed",
+        "doi": "10.1016/j.biopha.2026.120092",
+        "keyword": "NK cell therapy",
+        "title_ja": "PD-L1標的CAR工学により、iPSC由来NK細胞の固形腫瘍に対する細胞傷害性が強化される。",
+        "summary_ja": "PD-L1を標的とするCARをiPSCから作製したNK細胞（CAR-iNK）に導入し、固形腫瘍への抗腫瘍効果を評価した研究。NK細胞はHLAクラスI発現低下により活性化するが、固形腫瘍では免疫抑制性腫瘍微小環境（TME）が治療を制限する。特にPD-L1発現は免疫回避に重要である。レンチウイルス導入でPD-L1 CARをiPSCに組み込み、feeder-free spin-EB法でNK細胞へ分化させた。PD-L1高発現または低発現の胆管癌・乳癌細胞株に対し、PD-L1過剰発現ヒト皮膚線維芽細胞（HDF）を含む3Dヘテロスフェロイドも用いて細胞傷害性を評価した。PD-L1 CAR-iNK細胞は野生型iNK細胞と比較し、PD-L1発現腫瘍に対し enhanced cytotoxicity を示した。"
+      },
+      {
+        "title": "Natural killer‑like B cell phenotypes with tissue‑specific expansion in viremic HIV infection.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171358/",
+        "abstract": "Natural killer-like B (NKB) cells are a newly identified type of innate lymphocyte involved in antiviral immunity, but their presence and phenotype in human HIV infection have not been studied. Building on findings from SIV-infected rhesus macaques, we present the first detailed analysis of NKB-like cells in people with HIV across different stages of the disease. Using multi-color flow cytometry and unsupervised FlowSOM clustering, we analyzed matched blood and lymph node samples from viremic (VIR) individuals, those on antiretroviral therapy (ART), and HIV-negative healthy controls (HC). Within CD3-CD14-CD45+ lymphocytes, we identified two clusters that co-express B cell and NK cell markers: CD19+CD56+ and CD19+NKG2A+NKp46+NKG2D+. Both clusters were significantly increased in VIR compared to HC, with different tissue distributions: CD19+CD56+ cells were enriched in lymphoid tissue, while CD19+NKG2A+NKp46+NKG2D+ cells expanded systemically in peripheral blood, returning to HC levels under ART. NKB-like cells mainly expressed IgD but showed mixed memory B cell features with partial class switching, along with NK cell-associated granzyme B expression in VIR, indicating a hybrid, possibly cytotoxic, phenotype. Consistent with previous studies, plasma IL-18 and IL-18 binding protein (IL-18 BP) levels were elevated during viremia and decreased with ART, reflecting increased innate immune activation. In summary, these findings identify NKB-like cells as a diverse, tissue-distributed subset that expands during viremic HIV infection alongside innate immune activation. Whether NKB cells actively contribute to this inflammatory environment or expand as a result of it remains to be determined.",
+        "source": "PubMed",
+        "doi": "10.1371/journal.ppat.1014817",
+        "keyword": "NK cell therapy",
+        "title_ja": "ウイルス血症を伴うHIV感染における組織特異的拡大を示すナチュラルキラー様B細胞表現型",
+        "summary_ja": "HIV感染におけるNKB（NK様B）細胞の存在と表現型を初めて詳細に解析した研究。多色フローサイトメトリーとFlowSOMクラスタリングを用い、ウイルス血症（VIR）群、ART群、健常対照（HC）群の血中・リンパ節検体を比較した。CD3-CD14-CD45+リンパ球内にB細胞・NK細胞マーカー共発現クラスター（CD19+CD56+およびCD19+NKG2A+NKp46+NKG2D+）を同定。両者はVIRでHCより有意に増加し、CD19+CD56+はリンパ組織に、後者は末梢血に全身性に拡大、ARTでHCレベルに復した。NKB様細胞はIgD主体だが部分的クラススイッチを伴う混合メモリーB細胞特徴とgranzyme B発現を示し、細胞傷害性のハイブリッド表現型が示唆された。血漿IL-18とIL-18BPはウイルス血症で上昇しARTで低下、自然免疫活性化を反映した。NKB様細胞は多様で組織分布する"
+      },
+      {
+        "title": "Immunotherapy and nanobiotechnology: A dual‑pronged strategy for gastrointestinal tumors (Review).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170149/",
+        "abstract": "Gastrointestinal (GI) tumors, including gastric, colorectal, esophageal and pancreatic cancer, are major global public health threats with high incidence, poor prognosis and low early diagnostic rates. Traditional therapies such as surgery, chemotherapy and radiotherapy can have limited efficacy, especially for patients with advanced disease. Tumor immunotherapy has emerged as a transformative therapeutic strategy for GI tumors, shifting from non‑selective cytotoxic treatments to active immune modulation, and includes immune checkpoint inhibitors, adoptive cellular therapy and immunomodulatory agents. Immunotherapy exhibits high specificity and favorable safety, prolonging survival and achieving durable remission in some patients with advanced disease, but it is limited by low response rates, interindividual heterogeneity and tumor immune escape. Nanobiotechnology, with unique size effects and surface modifiability, provides effective solutions to the targeting and drug resistance drawbacks of conventional therapies for GI tumors; it enables targeted drug delivery, reduces off‑target damage and reverses drug resistance via remodeling the tumor microenvironment (TME) and other mechanisms. The present review systematically summarizes the research progress on the immunotherapy of GI tumors, focusing on cellular immune mechanisms, immune signaling molecules and the TME. The present review details T/natural killer cell‑based immunotherapy, targeted regulation of poly(ADP‑ribose) polymerase and STAT1, as well as the regulatory effects of the intestinal microbiota, ferroptosis and cholesterol metabolism in the TME. The application of nanobiotechnology in enhancing immunotherapeutic targeting and reversing drug resistance is also highlighted.",
+        "source": "PubMed",
+        "doi": "10.3892/or.2026.9235",
+        "keyword": "NK cell therapy",
+        "title_ja": "免疫療法とナノバイオテクノロジー：消化器腫瘍に対する二面的戦略（総説）",
+        "summary_ja": "消化管（胃・大腸・食道・膵）がんは発生率・予後不良・早期診断率の低さから世界的な公衆衛生上の脅威である。従来の手術・化学療法・放射線療法は進行例で効果が限られる。腫瘍免疫療法は非選択的細胞傷害治療から能動的免疫調節へと転換し、免疫チェックポイント阻害薬、養子細胞療法、免疫調節薬を含む。高い特異性と安全性を示すが、低い奏効率、個体間不均一性、腫瘍免疫逃避が課題である。ナノバイオテクノロジーはサイズ効果と表面修飾性により標的化薬物送達や腫瘍微小環境（TME）リモデリングを介した薬剤耐性克服を可能とする。本総説は消化管腫瘍免疫療法の研究進展を細胞免疫機構、免疫シグナル分子、TMEに焦点を当て概説し、T/NK細胞免疫療法、PARPおよびSTAT1の標的制御、腸内細菌叢・フェロトーシス・コレステロール代謝の調節作用、ナノバイオテクノロジーによる標的化強化と耐性克服を詳述する。"
+      },
+      {
+        "title": "CRISPR functional screening for natural killer cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111037/",
+        "abstract": "Natural killer (NK) cell therapies are constrained by variable effector function, limited persistence and immunosuppressive tumor environments. CRISPR functional screening enables systematic identification of regulators that may address these barriers. This narrative review distinguishes screens performed in NK cells from tumor-cell screens using NK-mediated killing as the selection phenotype, and compares screening formats, delivery strategies, readouts and validation across NK-cell sources. Direct NK-cell screens identify regulators of cytokine signaling, cytotoxicity, metabolic adaptation and tumor localization. CALHM2, MED12, ARIH2 and CCNC illustrate candidates for knockout-based engineering, whereas FUT8 and MEF2C demonstrate functions whose loss impairs NK-cell fitness and should not be interpreted as a rationale for deletion. Gain-of-function studies, including OR7A10 screening, support expression-based engineering. Tumor-cell screens instead reveal determinants of immune recognition and susceptibility that can guide tumor sensitization or combination treatment. Donor heterogeneity, activation conditions, library representation and selection pressure shape the hits detected. Degranulation, cytokine accumulation, signaling markers and tumor recovery report distinct biological processes and require orthogonal functional validation. Single-cell profiling and emerging delivery methods expand discovery capabilities, while species differences and incomplete modeling of the tumor microenvironment limit extrapolation. Therapeutic prioritization therefore requires reproducibility in relevant human NK systems, sustained function, genomic safety and manufacturing feasibility. Clinical experience with engineered NK-cell products remains distinct from clinical validation of individual screening hits.",
+        "source": "PubMed",
+        "doi": "10.1016/j.intimp.2026.117746",
+        "keyword": "NK cell therapy",
+        "title_ja": "ナチュラルキラー細胞のためのCRISPR機能スクリーニング",
+        "summary_ja": "CRISPR機能スクリーニングは、NK細胞療法の課題であるエフェクター機能のばらつき、持続性の低さ、免疫抑制性腫瘍環境に対処する制御因子を系統的に同定する手法である。本レビューは、NK細胞内で行うスクリーニングと、NK細胞による殺傷を選択表現型として腫瘍細胞で行うスクリーニングを区別し、フォーマット、送達戦略、リードアウト、検証を比較する。NK細胞スクリーニングではサイトカインシグナル、細胞傷害性、代謝適応、腫瘍局在の制御因子が同定され、CALHM2、MED12、ARIH2、CCNCはノックアウト候補、FUT8、MEF2Cは欠失がフィットネスを損なう例である。OR7A10等の機能獲得研究は発現ベース工学を支持する。腫瘍細胞スクリーニングは免疫認識・感受性の決定因子を明らかにする。ドナー不均一性やライブラリ表現、選択圧がヒットを左右し、脱顆粒、サイトカイン、シグナルマーカー、腫瘍回収は直交的"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Selective loss of human cILC1s links ILC origin to thymic T-cell development in patients with inborn T-cell deficiency.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171733/",
+        "abstract": "Human circulating innate lymphoid cells (cILCs) comprise effector cells as well as precursors. However, developmental requirements of cILCs remain understudied. Patients with inborn error of immunity (IEI), particularly those affecting T-cell development, provide a unique opportunity to analyze the shape of the human cILC compartment. Hence, we analyzed cILC subsets in patients with severe T-cell deficiency to determine their developmental contribution on the underlying genetic defect. Between 2021 and 2026, peripheral blood of 25 IEI patients (defects in cytokine signaling (n=6), V(D)J recombination (n=6), individual genes (n=4), and chromosome 22q11.2 microdeletion syndrome (22q11.2del) (n=9)) were collected. Total cILCs, cILC1-3, NK and T-cells were flow cytometrically analyzed and compared to age-matched healthy controls. scRNA-seq of CD45+ lymphocytes was performed in four 22q11.2del patients. Transcriptomic analyses were conducted in sorted cILC subsets, NK and T-cells. Total cILC counts were reduced across all patients, primarily driven by a significant reduction of cILC1s in all patients. Correspondingly, transcriptomic analyses showed that cILC1s share T-cell-associated gene programs and showed signs of V(D)J recombination. cILC2 and cILC3 counts were reduced in patients with signaling defects. Conversely, NK cells were significantly increased in patients with V(D)J recombination defects and 22q11.2del. This study provides the first systematic analysis of total cILCs and cILC subsets across distinct patients with mild-to-severe T-cell deficiency. cILC1 development is dependent on several genes essential for a working T-cell developmental pathway, while development of cILC2s and cILC3s depend on IL-7Rα/γc cytokine signaling. Our findings provide novel insights into developmental requirements of human cILCs. DRKS00032712.",
+        "source": "PubMed",
+        "doi": "10.1182/bloodadvances.2026021989",
+        "keyword": "NK cell therapy",
+        "title_ja": "ヒトcILC1の選択的喪失は、先天性T細胞欠損症患者においてILCの起源を胸腺T細胞発生と関連づける。",
+        "summary_ja": "ヒト循環ILC（cILC）の分化要件は未解明である。T細胞分化に影響する先天性免疫異常症（IEI）患者25例（サイトカインシグナル異常6例、V(D)J再構成異常6例、個別遺伝子異常4例、22q11.2欠失症候群9例）の末梢血をフローサイトメトリーで解析した。全患者で総cILC数が減少し、主にcILC1の有意な減少によるものであった。トランスクリプトーム解析によりcILC1はT細胞関連遺伝子プログラムを共有し、V(D)J再構成の痕跡を示した。cILC2・cILC3はシグナル異常患者で減少し、NK細胞はV(D)J再構成異常および22q11.2欠失患者で有意に増加した。cILC1の分化はT細胞分化経路に必須な複数遺伝子に依存し、cILC2・cILC3はIL-7Rα/γcサイトカインシグナルに依存することが示された。"
+      },
+      {
+        "title": "Neo-interaction of mutant KRAS with Janus kinase 1.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171494/",
+        "abstract": "Acquisition of somatic mutations enables cancer cells to gain growth advantages for clonal expansion and spread. Although their roles in determining the growth regulatory circuitry have been well established, how driver mutations of cancer-causing genes, especially the resulting mutated residues, directly engage the immune regulatory pathways for immune evasion remains elusive. Here, we report the neo-interaction of mutant KRAS(G12V) with Janus kinase 1 (JAK1) that couples a prominent oncogenic genomic alteration with the immune response machinery. This tumor G12V-specific neomorph protein-protein interaction (neoPPI) was mapped to a structural element in the pseudokinase domain of JAK1, RasKi8. In support of its function in immune response suppression, disruption of the KRAS(G12V)-JAK1 neoPPI reversed KRAS(G12V)-mediated inhibition of the interferon-γ (IFN-γ)-induced signaling and restored sensitivity of cancer cells harboring KRAS [Gly12 → Val (G12V)] to immune attacks mediated by (i) IFN-γ, (ii) natural killer cells, or (iii) antigen-matched CD8",
+        "source": "PubMed",
+        "doi": "10.1126/sciadv.aed7152",
+        "keyword": "NK cell therapy",
+        "title_ja": "変異型KRASとJanusキナーゼ1の新規相互作用。",
+        "summary_ja": "本論文は、がん遺伝子変異が免疫回避機構に直接関与する新たな仕組みを報告している。変異KRAS(G12V)がJanus kinase 1（JAK1）と新規に相互作用（neo-interaction）することを発見し、この腫瘍特異的なneoPPI（新規タンパク質間相互作用）がJAK1のシュードキナーゼ領域の構造要素RasKi8にマッピングされた。この相互作用は免疫応答抑制に機能し、KRAS(G12V)-JAK1 neoPPIを破壊すると、KRAS(G12V)によるIFN-γ誘導シグナル抑制が解除され、KRAS(G12V)保有がん細胞のIFN-γ、NK細胞、抗原一致CD8陽性T細胞による免疫攻撃への感受性が回復した。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです。\n\n1. **PD-L1 CAR-iNK細胞**：iPSC由来NKにPD-L1標的CARを導入し固形腫瘍へ挑む研究。TMEの免疫抑制を克服する次世代NK療法として期待される。\n\n2. **HIV感染におけるNKB細胞**：NK様B細胞の組織特異的増殖を初めて詳細解析。ウイルス血症群で特徴的表現型を示し、HIV免疫病態の新理解につながる。\n\n3. **消化管がんの免疫療法×ナノバイオ技術**：予後不良の消化管がんで、免疫チェックポイント阻害とナノ技術を組み合わせた二面的戦略をレビュー。送達効率改善が鍵。\n\n4. **NK細胞のCRISPR機能スクリーニング**：エフェクター機能のばらつきや持続性低下の制御因子を系統的に同定。NK細胞療法の設計最適化に貢献する基盤技術。\n\n5. **cILC1欠損と胸腺T細胞発生**：先天性T細胞免疫不全患者でcILC1選択的喪失を発見。ILCとT細胞の共通起源を示唆し、免疫発生学に新視点を与える。\n\n以上、NK細胞療法の改良と免疫病態解明が共通潮流です。"
+}

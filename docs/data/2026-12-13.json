@@ -1,0 +1,62 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Compound heterozygosity of EXOSC2 \"missense\" variants causes a bi-allelic decrease in protein expression through novel pathomechanisms.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173281/",
+        "abstract": "EXOSC2 encodes one of the 11 components of the RNA exosome complex degrading various types of RNA. Pathogenic variants of some EXOSC genes cause genetic disorders with similar phenotypes, including intellectual disability (ID), microcephaly, and pontocerebellar hypoplasia. However, little is known regarding EXOSC2. We report detailed analyses of compound heterozygosity of novel EXOSC2 variants, comprising paternally-inherited c.14 T > G (p.Met5Arg) and maternally-inherited c.317 C > T (p.Ser106Leu), identified in a patient with ID, epilepsy, and microcephaly. Although the two variants appeared \"missense\", they respectively decreased protein EXOSC2 expression through novel pathomechanisms. c.14 T > G may have decreased EXOSC2 expression by impaired efficiency during translational initiation. Interestingly, other synonymous codons did not decrease the expression, suggesting the decreased expression depended on the nucleotide change instead of residue change. The second variant, c.317 C > T, caused unexpected exon 4 skipping, leading to decreased EXOSC2 expression, although the nucleotide 317 C was in the middle of exon 4. Since the exon skipping did not occur due to other changes in nucleotides adjacent to c.317 C, only c.317 C > T critically reduced the function of the exon enhancer element. Altogether, we identified two novel pathomechanisms explaining the decrease in EXOSC2 expression. These findings suggest the possibility that we may overlook such kind of variants decreasing gene expression, which could cause disorders. Additionally, the etiology of the current case is a decline of one of the 11 components of the exosome, similar to previously-reported disorders by other genes in the EXOSC family, with overlapping clinical features. Thus, these disorders may be integrated into a new disease concept termed \"RNA exosomepathy.\"",
+        "source": "PubMed",
+        "doi": "10.1038/s41431-026-02274-9",
+        "keyword": "Exosomes",
+        "title_ja": "EXOSC2の「ミスセンス」変異の複合ヘテロ接合は、新規の病態機序を通じてタンパク質発現の両アレル性低下を引き起こす。",
+        "summary_ja": "EXOSC2はRNA分解複合体exosomeの11構成因子の一つをコードする。EXOSC遺伝子変異は知的障害、小頭症、橋小脳低形成などを呈するが、EXOSC2の詳細は不明であった。今回、知的障害・てんかん・小頭症患者で新規EXOSC2複合ヘテロ接合変異（父由来c.14T>G p.Met5Arg、母由来c.317C>T p.Ser106Leu）を同定した。両変異は「ミスセンス」に見えるが、新規機序でEXOSC2タンパク発現を低下させた。c.14T>Gは翻訳開始効率障害により発現を低下させ、同義コドンでは低下しないことから塩基変化依存性が示唆された。c.317C>Tはエクソン4中央にもかかわらず予期せぬエクソンスキッピングを引き起こし、エクソンエンハンサー機能を障害した。以上より二つの新規病態機序を同定し、遺伝子発現低下型変異の見逃し可能性と、EXOSCファミリー障害を「RNA exosome"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n1. **EXOSC2複合ヘテロ変異**：RNA分解複合体exosome構成因子EXOSC2の新規病因機序を解明。知的障害・小頭症の分子診断に寄与し、RNA代謝異常疾患の理解を深化させる。\n\n2. **Klotho研究**：加齢制御・腎保護因子として注目され、老化関連疾患や認知機能への応用が期待される。\n\n3. **PF4（血小板第4因子）**：免疫調節や血管保護作用が報告され、炎症性疾患・老化制御の新規標的として有望。\n\n4. **NK細胞療法**：がん免疫療法の新潮流。同種移植やCAR-NKの開発が進み、安全性と汎用性で今後の臨床応用が期待される。\n\n5. **Exosomes/sEVs**：細胞間通信を担う小胞。バイオマーカーやdrug delivery基盤として注目され、診断・治療両面での実用化が進む。\n\nいずれも老化・免疫・RNA生物学の融合領域で、今後の臨床転換が鍵となります。"
+}

@@ -1,0 +1,135 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Prospective multicenter immune phenotype and cytokine profiling identifies an NK signature linked to molecular response in dasatinib-treated chronic-phase CML.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103140/",
+        "abstract": "Dasatinib exerts immunomodulatory effects in chronic-phase chronic myeloid leukemia (CP-CML), but the relationship between longitudinal immune remodeling and subsequent molecular response milestones remains incompletely defined. In this prospective multicenter study, 28 treatment-naïve adults with newly diagnosed CP-CML receiving frontline dasatinib at five tertiary centers were assessed at baseline (pre-treatment) and at five monthly follow-up visits for NK and T-cell immunophenotypes and serum cytokines (24 immune features per visit), with sixteen healthy individuals serving as baseline comparators; patients were stratified according to achievement of MMR or deeper molecular response at 6 months into Group A (patients who achieved this milestone) and Group B (the remaining patients). Compared with healthy individuals, patients with CP-CML at baseline showed impaired NK cytotoxic capacity, reduced frequencies of NK cells expressing activating receptors, and increased expression of inhibitory receptors, together with a cytokine milieu consistent with concurrent immunosuppression and inflammation; after dasatinib initiation, NK maturation and activation features increased, including CD57/CD62L, NKp30, CD226, and NKG2C, together with declines in several cytokines related to inflammation or immunosuppression, and baseline immune features and early on-treatment immune changes differed between Group A and Group B, with NKG2A decreasing in Group A but increasing in Group B, CD244 and NKp44 showing differential longitudinal changes, IL-10 and IL-18 declining more in Group B, and MCP-1 decreasing in Group A while increasing in Group B; an exploratory immune-feature summary integrating selected immunophenotypic and cytokine variables was associated with the Group A molecular milestone. Overall, frontline dasatinib was associated with restoration of NK and T-cell maturation programs and attenuation of inflammatory signaling in CP-CML, suggesting that pre-treatment immune fitness and early immune remodeling are linked to subsequent molecular response milestones and supporting the translational potential of immune-based stratification in CP-CML.",
+        "source": "PubMed",
+        "doi": "10.1016/j.intimp.2026.117737",
+        "keyword": "NK cell therapy",
+        "title_ja": "ダサチニブ治療中の慢性期CMLにおける分子学的奏効と関連するNKシグネチャーを同定する前向き多施設免疫表現型およびサイトカインプロファイリング",
+        "summary_ja": "前向き多施設研究で、未治療の慢性期CML（CP-CML）成人28例に一次治療としてダサチニブを投与し、ベースラインと毎月5回のフォローアップでNK/T細胞免疫表現型と血清サイトカイン（各回24免疫特徴）を評価、健常者16例と比較した。6か月時のMMR以上の分子学的奏効達成例をGroup A、非達成例をGroup Bとした。CP-CML患者はベースラインでNK細胞傷害能低下、活性化受容体発現NK細胞頻度減少、抑制性受容体発現増加を示し、免疫抑制と炎症併存のサイトカイン環境を呈した。ダサチニブ開始後はCD57/CD62L、NKp30、CD226、NKG2CなどNK成熟・活性化特徴が増加し、炎症・免疫抑制関連サイトカインは低下した。ベースライン免疫特徴と早期治療変化は両群で異なり、NKG2AはGroup Aで低下、Group Bで増加、CD244とNKp44は縦断的変化が異なり、IL-10とIL"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Regenerative and Biostimulant Injectables in Skin and Oral Wound Healing: Evidence from Experimental Models.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179416/",
+        "abstract": "Advances in regenerative and aesthetic medicine have introduced a new class of injectable biostimulant therapies that target the fundamental processes of wound repair and tissue rejuvenation. Agents such as hyaluronic acid (HA), polycaprolactone (PCL), calcium hydroxylapatite (Radiesse®), mesotherapy formulations (NCTF, VAMP), and both plant- and human-derived exosomes have demonstrated significant potential to enhance collagen synthesis, angiogenesis, and epithelial regeneration. Moreover, synergistic strategies combining injectables with low-level laser therapy (LLLT) have emerged as powerful tools to accelerate repair in both cutaneous and oral wounds. This chapter consolidates experimental evidence from a series of animal studies investigating the effects of individual and combination injectable therapies on wound healing. Across diverse animal wound models biostimulant injectables consistently improved epithelial thickness, collagen fiber organization, inflammatory resolution, and vascular density compared with untreated controls. Combination approaches, particularly HA + PCL, NCTF + exosomes, and exosomes + LLLT, produced pronounced regenerative outcomes, suggesting potentially complementary effects. Collectively, these findings underscore the translational potential of regenerative injectables as minimally invasive interventions for optimizing tissue repair. By integrating preclinical evidence with mechanistic insights, this chapter provides a comprehensive foundation for the development of future therapeutic protocols in dermatology, oral surgery, and regenerative medicine.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5614-3_17",
+        "keyword": "Exosomes",
+        "title_ja": "皮膚および口腔創傷治癒における再生促進・バイオスティミュラント注射剤：実験モデルからのエビデンス",
+        "summary_ja": "本総説は、皮膚および口腔創傷治癒における再生・生体刺激注射療法の実験的エビデンスを集約している。ヒアルロン酸（HA）、ポリカプロラクトン（PCL）、水酸化カルシウムアパタイト（Radiesse®）、メソセラピー製剤（NCTF、VAMP）、植物・ヒト由来エクソソームが、コラーゲン合成、血管新生、上皮再生を促進する可能性を示す。さらに、低出力レーザー療法（LLLT）との併用が皮膚・口腔創傷の修復を加速する。多様な動物創傷モデルにおいて、生体刺激注射は未治療対照と比較し、上皮厚、コラーゲン線維配向、炎症消退、血管密度を一貫して改善した。特にHA＋PCL、NCTF＋エクソソーム、エクソソーム＋LLLTの併用が顕著な再生効果を示し、相補的作用が示唆された。これらの知見は、低侵襲介入としての再生注射の臨床応用可能性を強調し、皮膚科・口腔外科・再生医療における将来の治療プロトコル開発の基盤を提供する。"
+      },
+      {
+        "title": "[Retracted] 786-0 Renal cancer cell line-derived exosomes promote 786-0 cell migration and invasion ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178305/",
+        "abstract": "[This retracts the article DOI: 10.3892/ol.2014.1962.].",
+        "source": "PubMed",
+        "doi": "10.3892/ol.2026.15983",
+        "keyword": "Exosomes",
+        "title_ja": "［撤回］786-0腎がん細胞株由来エクソソームは786-0細胞の遊走と浸潤を促進する",
+        "summary_ja": "本論文は撤回済みである。元論文「786-0腎癌細胞株由来エクソソームが786-0細胞の遊走と浸潤を促進する」は、786-0腎癌細胞から分泌されるエクソソームが同細胞の遊走・浸潤能を亢進させることを報告していた。DOI: 10.3892/ol.2014.1962の記事が撤回された旨のみが記載されている。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Unraveling the circular RNA code of temozolomide resistance to uncover next-generation therapeutic targets in glioblastoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181331/",
+        "abstract": "Glioblastoma (GBM) remains the most aggressive adult brain tumor, with a median survival of only 12-15 months despite multimodal therapy. A major barrier to improved outcomes is resistance to temozolomide (TMZ), the standard chemotherapeutic agent. Circular RNAs (circRNAs), a class of stable non-coding RNAs, have recently emerged as key regulators of tumor progression and therapy resistance. We systematically analyzed 38 studies published between 2016 and 2026, of which 25 directly evaluated TMZ response, 12 provided mechanistic context without TMZ testing, and 1 profiled TMZ-resistant tumors without functional validation. Most studies indicate that circRNAs primarily mediate TMZ resistance through microRNA (miRNA) sponging, thereby influencing apoptosis, autophagy, DNA damage repair, stemness, ferroptosis, and modulation of the tumor microenvironment. CircRNAs were differentially expressed, including circ_0072083 and circHIPK3, which were upregulated in TMZ-resistant GBM, whereas circ_0072309 and circCOPA enhanced TMZ sensitivity. Notably, exosomal circRNAs (e.g., circ_0072083, circ_0043949, circCABIN1) were shown to transfer resistance phenotypes between cells. Despite these advances, most studies relied on small cohorts, single-center data, and preclinical models, limiting reproducibility and clinical translation. Standardized detection methods and larger, multicenter validations are urgently needed. In conclusion, circRNAs represent promising biomarkers and therapeutic targets for overcoming TMZ resistance in GBM. Their integration into clinical research may provide novel diagnostic tools and avenues for personalized therapy.",
+        "source": "PubMed",
+        "doi": "10.1016/j.critrevonc.2026.105771",
+        "keyword": "Exosomes",
+        "title_ja": "テモゾロミド耐性の環状RNAコードを解明し、膠芽腫における次世代の治療標的を明らかにする。",
+        "summary_ja": "グリオブラストーマ（GBM）は最も侵攻性の高い成人脳腫瘍で、標準治療でも生存中央値は12〜15か月にとどまる。最大の障壁はテモゾロミド（TMZ）耐性である。安定な非コードRNAであるcircRNAは、腫瘍進展と治療耐性の鍵となる制御因子として注目されている。2016〜2026年の38研究を系統的に解析した結果、大半はcircRNAがmiRNAスポンジングを介し、アポトーシス、オートファジー、DNA損傷修復、幹細胞性、フェロトーシス、腫瘍微小環境を調節してTMZ耐性を媒介すると報告した。circ_0072083やcircHIPK3はTMZ耐性GBMで上昇し、circ_0072309やcircCOPAはTMZ感受性を高めた。エクソソーム性circRNAは細胞間で耐性形質を伝播した。しかし多くは小規模・単施設・前臨床モデルに依存し、再現性と臨床応用に限界がある。標準化検出法と大規模多施設検証が急"
+      },
+      {
+        "title": "Characterization of Extracellular Vesicles Derived from Sertoli Cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179450/",
+        "abstract": "Sertoli cells (SCs) play a pivotal role in maintaining the homeostasis of the spermatogonial stem cell niche and regulating spermatogenesis with extracellular vesicles (EVs), particularly exosomes (30-150 nm), serving as key intercellular messengers by transporting bioactive molecules. Accurate multidimensional characterization of SC-derived exosomes is essential for ensuring experimental reproducibility and reliability in functional studies, yet it faces challenges such as small size, high heterogeneity, and lack of universal identification methods. In this chapter, we establish a standardized protocol for the isolation and characterization of exosomes from porcine and murine Sertoli cells using orthogonal methods-transmission electron microscopy (TEM), nanoparticle tracking analysis (NTA), and Western blotting (WB). TEM is employed to visualize the classic \"cup-shaped\" bilayer membrane structure of exosomes; NTA is used to quantify exosome size distribution and concentration; WB is utilized to identify exosome-specific markers (CD63, ALIX, TSG101) and exclude cellular organelle contamination (calnexin). We detail the materials, step-by-step methods, and critical notes for each technique, addressing common technical pitfalls to ensure high-purity, functionally intact exosome isolation. This standardized workflow provides a robust experimental basis for further exploring the role of SC-derived exosomes in spermatogonial stem cell regulation, male fertility maintenance, and exosome-based drug delivery applications.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5799-7_15",
+        "keyword": "Exosomes",
+        "title_ja": "セルトリ細胞由来の細胞外小胞の特性評価。",
+        "summary_ja": "セルトリ細胞（SCs）は、細胞外小胞（EVs）、特にエクソソーム（30-150 nm）を介して精原幹細胞ニッチの恒常性維持と精子形成調節に重要な役割を果たす。SC由来エクソソームの正確な多次元特性評価は実験の再現性と信頼性に不可欠だが、小サイズ、高不均一性、普遍的な同定法の欠如といった課題がある。本章では、ブタおよびマウスのセルトリ細胞からエクソソームを分離・特性評価する標準化プロトコルを、透過電子顕微鏡（TEM）、ナノ粒子トラッキング解析（NTA）、ウェスタンブロッティング（WB）という直交的手法を用いて確立する。TEMで古典的な「カップ状」二重膜構造を可視化し、NTAでサイズ分布と濃度を定量し、WBでエクソソーム特異的マーカー（CD63、ALIX、TSG101）を同定し細胞小器官混入（カルネキシン）を排除する。各手法の材料、手順、注意点を詳述し、高純度で機能的なエクソソーム分離のための"
+      },
+      {
+        "title": "Isolation of Adipose-Derived Exosomes for the Repair of Tissue Injury Associated with Cardiovascular Diseases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179413/",
+        "abstract": "Adipose tissue (AT) has emerged as a highly accessible and abundant reservoir of bioactive components with substantial translational potential in regenerative medicine. Beyond adipose-derived stem cells (ADSCs) and the stromal vascular fraction (SVF), extracellular vesicles (EVs) are currently recognized as key effectors of AT-driven regeneration, orchestrating complex paracrine signaling networks. Adipose-derived EVs actively regulate tissue repair processes by modulating inflammation, promoting angiogenesis, and enhancing cell proliferation and migration. Through the transfer of functional cargo, including proteins, lipids, and regulatory nucleic acids, EVs reproduce many of the therapeutic properties of their parental cells. Critically, EV-based approaches may overcome major limitations associated with cell-based therapies, offering improved safety, reduced immunogenicity, and superior stability, thereby positioning EVs as next-generation cell-free therapeutics. This chapter provides a comprehensive overview of adipose tissue as a source of regenerative EVs, with a specific focus on state-of-the-art methodologies for EV isolation and quality validation. Key technical and biological challenges are addressed, including the lack of standardized protocols, the heterogeneity of EV populations, and the incomplete understanding of their mechanisms of action. Finally, we discuss emerging strategies to enable the clinical translation of adipose-derived EVs, emphasizing scalable production and reproducibility, which are required to advance EV-based therapies toward clinical implementation.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5614-3_14",
+        "keyword": "Exosomes",
+        "title_ja": "心血管疾患に関連する組織損傷の修復のための脂肪由来エクソソームの単離",
+        "summary_ja": "脂肪組織（AT）は再生医療において有望な生物活性成分の供給源である。脂肪由来幹細胞（ADSCs）や間質血管画分（SVF）に加え、細胞外小胞（EVs）がAT駆動性再生の鍵となるエフェクターとして注目され、複雑なパラクリンシグナルネットワークを制御する。脂肪由来EVsは炎症調節、血管新生促進、細胞増殖・遊走亢進により組織修復を actively 制御する。タンパク質、脂質、制御性核酸などの機能的カーゴの転送を通じ、EVsは親細胞の治療特性を再現する。EVベースのアプローチは細胞療法の主要な限界を克服し、安全性向上、免疫原性低減、安定性優位性を提供する次世代のセルフリー治療として位置づけられる。本章では脂肪組織を再生EVsの供給源として概説し、EV分離と品質検証の最先端手法に焦点を当てる。標準化プロトコルの欠如、EV集団の不均一性、作用機序の不完全な理解など技術的・生物学的課題を論じ、臨床応用に"
+      },
+      {
+        "title": "Current Therapeutic Strategies and Emerging Technologies in Skin Wound Repair.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179400/",
+        "abstract": "Chronic and extensive skin wounds remain a major clinical and therapeutic challenge, despite significant advances in understanding the cellular and molecular mechanisms underlying tissue repair. Traditional treatments often fail to fully restore cutaneous integrity, highlighting the need for more effective and regenerative approaches. This chapter explores current and emerging strategies in regenerative medicine aimed at enhancing wound healing, with emphasis on the use of stem cells, exosomes, three-dimensional (3D) bioprinting, extracellular matrix (ECM), microRNAs (miRNAs), and gene editing. Stem cells, particularly mesenchymal stem cells (MSCs), have shown promise in modulating inflammation, promoting angiogenesis, and differentiating into skin-relevant cell types. Exosomes derived from MSCs replicate many regenerative functions and offer advantages in terms of safety and immunogenicity. 3D bioprinting has enabled the fabrication of customized dermal substitutes with high precision and structural biomimicry. ECM-based scaffolds derived from placenta, Wharton's jelly, amniotic membrane, and other tissues provide a favorable microenvironment for cellular proliferation, migration, and tissue remodeling. miRNA-based therapies have emerged as potent tools for modulating key signaling pathways involved in wound healing phases. Additionally, gene editing technologies represent cutting-edge platforms for in situ modulation of the wound microenvironment. Despite the therapeutic potential, several limitations persist, including high costs, regulatory hurdles, lack of standardization, and incomplete understanding of long-term safety. Nevertheless, the integration of tissue engineering and regenerative medicine represents a promising frontier for the development of safe, personalized, and efficient therapies for complex skin wounds. Continued translational research and clinical validation are essential to facilitate the safe implementation of these advanced therapies in routine clinical practice.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5614-3_1",
+        "keyword": "Exosomes",
+        "title_ja": "皮膚創傷修復における現在の治療戦略と新興技術",
+        "summary_ja": "慢性・広範な皮膚創傷は依然として臨床上の大きな課題であり、従来治療では皮膚の完全な修復が困難なため、再生医療的アプローチが求められている。本章では、幹細胞（特に間葉系幹細胞：MSC）、エクソソーム、3Dバイオプリンティング、細胞外マトリックス（ECM）、microRNA（miRNA）、ゲノム編集を用いた創傷治癒促進戦略を概説する。MSCは炎症調節、血管新生促進、皮膚関連細胞への分化能を示し、MSC由来エクソソームは安全性・免疫原性の面で利点を持つ。3Dバイオプリンティングは高精度で構造を模倣したカスタム真皮代替物の作製を可能にし、胎盤・Wharton's jelly・羊膜由来ECM足場は細胞増殖・遊走・組織リモデリングに適した微小環境を提供する。miRNA療法は治癒過程の主要シグナル経路を調節し、ゲノム編集は創傷微小環境のin situ制御を可能にする。一方、高コスト、規制上の障壁、標準化"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Fibrin Gel Synthesis for Mesenchymal Stem Cell Seeding and Small Extracellular Vesicle Derivation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179414/",
+        "abstract": "Cells on biomaterials produce more small extracellular vesicles (sEVs) than cells cultured on two-dimensional (2D) non-biological surfaces. Biocompatible scaffolds such as those comprised of extracellular matrix, such as collagen and fibrin, are especially useful due to their lower risk of immunological response. Three-dimensional (3D) mesenchymal stem cell (MSC) culture is not only useful for injectable MSC therapies and understanding MSC function and interaction with the biomaterial, but also for deriving sEVs, which have shown promise as cell-free therapies with similar or enhanced effects to MSC therapies. Here we outline an established protocol for 2D and 3D culturing of MSCs with fibrin-based biomaterials and the derivation of their sEVs for analysis or therapy. This protocol can easily be adapted for other adherent cell types.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5614-3_15",
+        "keyword": "sEVs",
+        "title_ja": "間葉系幹細胞の播種および小型細胞外小胞の調製のためのフィブリンゲル合成",
+        "summary_ja": "生体材料上の細胞は2D非生物学的表面培養より多くのsmall extracellular vesicles（sEVs）を産生する。コラーゲンやフィブリン等の細胞外マトリックス由来生体適合性スキャフォールドは免疫反応リスクが低く有用である。3D間葉系幹細胞（MSC）培養は注入療法やMSC機能・生体材料相互作用の理解に加え、MSC療法と同等以上の効果が期待されるcell-free療法としてのsEVs取得に有用である。本稿ではフィブリン基盤生体材料を用いたMSCの2D・3D培養および解析・治療用sEVs取得の確立プロトコルを概説する。他接着細胞種にも応用可能である。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文群から注目すべき5トピックを選定します。\n\n**①ダサチニブ治療CMLのNKシグネチャー**：前向き多施設研究で、NK/T細胞免疫表現型とサイトカインが分子学的奏効と関連する可能性を示した。CML治療における免疫モニタリングのバイオマーカー化が期待される。\n\n**②GBMのTMZ耐性とcircRNA**：circRNAがテモゾロミド耐性の鍵制御因子として注目され、次世代治療標的の探索が進む。難治性脳腫瘍の克服に向けた新機軸となる。\n\n**③セルトリ細胞由来EVの特性評価**：精子形成ニッチ維持におけるSC由来エクソソームの多次元特性評価は、実験再現性向上と男性生殖医学への応用が期待される。\n\n**④脂肪由来エクソソームの心血管修復**：ADSC/SVFに加えEVがAT駆動性再生の鍵エフェクターとして浮上。パラクリン機構解明と心疾患再生医療への展開が有望。\n\n**⑤フィブリンゲルによるsEV産生**：3D生体材料上でのMSC培養がsEV産生を増強。低免疫原性スキャフォールドを用いた効率的sEV製造法として実用化が期待される。\n\n（約480文字）"
+}

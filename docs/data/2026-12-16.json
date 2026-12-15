@@ -1,0 +1,296 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "CAF-Secreted Engager Enhances NK Cell Antitumor Activity in Pancreatic Ductal Adenocarcinoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43187387/",
+        "abstract": "Natural killer (NK) cell-mediated immunotherapy has emerged as an effective treatment strategy for hematologic malignancies and is currently a major area of immunotherapy innovation. However, the development of NK cell therapies for solid tumors remains challenging in terms of promoting NK cell infiltration and enhancing cytotoxicity in vivo. Here, we used a cancer-associated fibroblast (CAF)-secreted NK cell engager (NKCE) to enhance NK cell cytotoxicity in situ. We innovatively developed an engineered bacterial inner membrane vesicle (NKCE/CX@cIMV) to target and reprogram CAFs in pancreatic ductal adenocarcinoma (PDAC) for in situ NKCE secretion. The NKCE/CX@cIMV transformed CAFs into \"factories\" for the secretion of NKCE and CX3CL1, and activated the STING pathway. Greater infiltration and stronger tumor cytotoxicity of NK cells were observed in an orthotopic murine PDAC model and a human PDAC cell line-derived xenograft model treated with NKCE/CX@cIMV. The significant tumor inhibition and survival extension indicated the clinical treatment potential and translational prospects of NKCE/CX@cIMV. Our findings underscore the potential of the \"CAF-secreted NKCE in situ\" strategy in promoting immune cell infiltration in vivo and activating NK cells for cancer cell elimination, expanding the NK cell-mediated therapeutic options for PDAC.",
+        "source": "PubMed",
+        "doi": "10.1002/adma.76072",
+        "keyword": "NK cell therapy",
+        "title_ja": "CAF分泌型エンゲージャーが膵管腺癌におけるNK細胞の抗腫瘍活性を増強する",
+        "summary_ja": "CAF分泌型NK細胞エンゲージャー（NKCE）を用い、膵管腺癌（PDAC）におけるNK細胞の抗腫瘍活性を高める研究。NK細胞療法は固形腫瘍では浸潤と細胞傷害性の向上が課題である。著者らはCAFを標的・再プログラム化しNKCEをin situで分泌させるため、工学化細菌内膜小胞（NKCE/CX@cIMV）を開発。これによりCAFがNKCEとCX3CL1を分泌する「工場」へと転換され、STING経路が活性化した。マウス同所性PDACモデルおよびヒトPDAC細胞株由来異種移植モデルで、NK細胞の浸潤増加と腫瘍細胞傷害性の増強を認め、有意な腫瘍抑制と生存延長を示した。本戦略はPDACに対するNK細胞療法の選択肢を広げる可能性を示す。"
+      },
+      {
+        "title": "RNA-binding proteins in cancer immunity: a compartment-resolved framework for immune escape, immunotherapy resistance and therapeutic vulnerability.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186745/",
+        "abstract": "Tumors with similar genomic and transcriptional profiles can differ in how readily the immune system detects them and how they respond to immunotherapy. RNA-binding proteins (RBPs) help shape these differences by controlling RNA editing, stability, translation, and decay. This Review compares tumor-cell-intrinsic and immune-cell-intrinsic mechanisms. In tumor cells, adenosine deaminase acting on RNA 1 (ADAR1) limits endogenous RNA sensing. Mex-3 RNA binding family member B (MEX3B) limits antigen display through human leukocyte antigen A (HLA-A). Insulin-like growth factor 2 mRNA-binding proteins 1 and 3 (IGF2BP1 and IGF2BP3) stabilize selected transcripts that regulate checkpoints and the tumor microenvironment. Y-box binding protein 1 (YBX1) provides a context-dependent preclinical comparison. In immune cells, Regnase-1-mediated RNA decay constrains T-cell and natural killer-cell function, with Roquin-1 acting as a cooperating repressor in defined T-cell settings. We evaluate genetic dependency, pharmacological target engagement, biomarker performance, and clinical efficacy as distinct forms of evidence. Early responses have been reported for a multiply edited cell product. The contributions of individual RBP edits and the predictive utility of RBP biomarkers require dedicated clinical evaluation. RBP-directed cancer immunotherapy remains investigational. Progress will require human validation of target engagement in the intended cell compartments and, where relevant, specific isoforms, together with prospective biomarker testing.",
+        "source": "PubMed",
+        "doi": "10.1016/j.critrevonc.2026.105773",
+        "keyword": "NK cell therapy",
+        "title_ja": "がん免疫におけるRNA結合タンパク質：免疫逃避、免疫療法抵抗性、治療標的脆弱性に対する区画別解析フレームワーク",
+        "summary_ja": "ゲノム・転写プロファイルが類似する腫瘍でも免疫検出性や免疫療法応答は異なる。RNA結合タンパク質（RBP）はRNA編集・安定性・翻訳・分解を制御し、この差異を形成する。本レビューは腫瘍細胞内在性と免疫細胞内在性の機構を比較する。腫瘍細胞ではADAR1が内因性RNAセンシングを抑制し、MEX3BがHLA-Aを介した抗原提示を制限し、IGF2BP1/3がチェックポイントや腫瘍微小環境を制御する転写産物を安定化する。YBX1は文脈依存的に前臨床比較を提供する。免疫細胞ではRegnase-1によるRNA分解がT細胞・NK細胞機能を制約し、Roquin-1が特定のT細胞設定で協調的抑制因子として働く。遺伝的依存性、薬理的標的結合、バイオマーカー性能、臨床効果を別個のエビデンスとして評価する。多重編集細胞製品で早期応答が報告されているが、個々のRBP編集の寄与やRBPバイオマーカーの予測有用性は専用の"
+      },
+      {
+        "title": "Adoptive cell therapy for bone and soft-tissue sarcomas: from the first TCR-T approval to target landscapes, clinical evidence, barriers and engineering solutions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186741/",
+        "abstract": "Bone and soft-tissue sarcomas comprise more than 80 histologically distinct mesenchymal malignancies with predominantly immunologically \"cold\" microenvironments, and outcomes after chemotherapy and single-agent checkpoint inhibitors remain poor in advanced disease. In August 2024 the U.S. Food and Drug Administration granted accelerated approval to afamitresgene autoleucel (afami-cel), the first T-cell receptor (TCR)-engineered T-cell product for a solid tumor, for synovial sarcoma; full approval followed in June 2026. This review compares four adoptive cell therapy platforms-TCR-engineered T cells, chimeric antigen receptor T cells, tumor-infiltrating lymphocytes and CAR natural-killer cells-across technical principles, targets and clinical evidence in the major sarcoma subtypes. We reconcile the approval-cohort, final and integrated confirmatory SPEARHEAD-1 response rates, separate the early NY-ESO-1 studies and the IGNYTE-ESO dataset, and map five core barriers to concrete engineering and combination strategies, framing a biomarker-guided, combination-based path for adoptive therapy.",
+        "source": "PubMed",
+        "doi": "10.1016/j.critrevonc.2026.105775",
+        "keyword": "NK cell therapy",
+        "title_ja": "骨・軟部肉腫に対する養子細胞療法：初のTCR-T承認から標的ランドスケープ、臨床エビデンス、障壁、工学的解決策まで",
+        "summary_ja": "骨・軟部肉腫は80以上の組織型からなる間葉系悪性腫瘍で、免疫学的に「cold」な微小環境が主体であり、進行例では化学療法や単剤チェックポイント阻害薬の成績は不良である。2024年8月、FDAは滑膜肉腫に対しafamitresgene autoleucel（afami-cel）を加速承認した。これは固形腫瘍に対する初のTCR導入T細胞製品であり、2026年6月に完全承認された。本レビューはTCR-T、CAR-T、TIL、CAR-NKの4つの養子細胞療法プラットフォームを、技術原理・標的・主要肉腫亜型での臨床エビデンスについて比較する。SPEARHEAD-1の承認コホート・最終・統合確認試験の奏効率を整理し、初期NY-ESO-1研究とIGNYTE-ESOデータセットを区別し、5つの主要障壁を具体的な工学・併用戦略に対応づけ、バイオマーカー誘導型の併用療法の道筋を示す。"
+      },
+      {
+        "title": "REST-CTCF interaction regulates the GDF15 immune checkpoint and sensitivity of ATRTs to natural killer cell-immunotherapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43185856/",
+        "abstract": "Atypical teratoid/rhabdoid tumors (ATRTs) are malignant pediatric brain tumors characterized by SMARCB1 loss and dysregulation of lineage-restricted enhancers. Here, we describe subgroup-specific differences in the sensitivity of ATRTs to natural killer (NK) cell-mediated cytolysis associated with growth and differentiation factor-15 (GDF15) immune checkpoint activation, driven by distinct patterns of DNA methylation and histone modifications at the GDF15 promoter and a distal upstream enhancer, controlled by antagonistic interactions between CCCTC-binding factor (CTCF) and RE1-silencing transcription factor (REST) and promoter-enhancer communication. While CTCF binding activates GDF15, REST binding represses its expression. These findings highlight a previously unrecognized regulatory interaction between REST and CTCF and identify REST as a modulator of enhancer activity. Importantly, GDF15-blocking antibodies sensitize NK-insensitive ATRTs to cytolysis, reduce intracranial tumor burden, and improve survival of mice with orthotopic tumors. Thus, targeting GDF15 is a promising immunotherapeutic strategy for subsets of patients with ATRTs and potentially other GDF15-expressing brain tumors.",
+        "source": "PubMed",
+        "doi": "10.1016/j.celrep.2026.118442",
+        "keyword": "NK cell therapy",
+        "title_ja": "REST-CTCF相互作用はGDF15免疫チェックポイントおよびATRTのナチュラルキラー細胞免疫療法に対する感受性を制御する。",
+        "summary_ja": "ATRTはSMARCB1欠失と系統特異的エンハンサー制御異常を特徴とする小児悪性脳腫瘍である。本研究は、GDF15免疫チェックポイント活性化に伴うNK細胞媒介性細胞溶解への感受性のサブグループ特異的差異を、GDF15プロモーターおよび上流遠位エンハンサーにおけるDNAメチローション・ヒストン修飾パターン、ならびにCTCFとRESTの拮抗的相互作用およびプロモーター・エンハンサー間コミュニケーションにより説明する。CTCF結合はGDF15を活性化し、REST結合は発現を抑制する。RESTとCTCF間の新規制御的相互作用が示され、RESTはエンハンサー活性の調節因子と同定された。GDF15阻害抗体はNK非感受性ATRTの細胞溶解を促進し、頭蓋内腫瘍量を減少させ、正所性腫瘍マウスの生存を改善した。GDF15標的化はATRTの一部およびGDF15発現脳腫瘍に対する有望な免疫療法戦略である。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Beyond BTK Inhibition in Waldenström Macroglobulinemia.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43184844/",
+        "abstract": "Waldenström macroglobulinemia (WM) is an indolent B-cell lymphoma characterized by recurrent MYD88 mutations and a heterogeneous clinical course. While covalent Bruton tyrosine kinase inhibitors (cBTKi) have transformed the management of WM, limitations including genotype-dependent responses, acquired resistance, and long-term toxicity have prompted the development of alternative therapeutic strategies. This review summarizes emerging therapies beyond cBTKi and their evolving role in WM.",
+        "source": "PubMed",
+        "doi": "10.1007/s11899-026-00796-z",
+        "keyword": "NK cell therapy",
+        "title_ja": "ワルデンシュトレームマクログロブリン血症におけるBTK阻害を超えて",
+        "summary_ja": "ワルデンシュトレームマクログロブリン血症（WM）はMYD88変異を特徴とする惰性B細胞リンパ腫である。共有結合性BTK阻害薬（cBTKi）は治療を変革したが、遺伝子型依存性の反応、獲得耐性、長期毒性などの限界から代替戦略の開発が進んでいる。本レビューはcBTKi以外の新規治療とWMにおける役割を概説する。"
+      },
+      {
+        "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+        "url": "http://arxiv.org/abs/2612.22892v1",
+        "abstract": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released weights (POTATR) gets 85% of tables exactly right on pages with up to 20 cells, but only 40% on pages with more than 250 (exact match columns of Table 8, Appendix C). We present AE3-TL, which pairs the D-FINE real-time detection transformer with a relation head for captions and footers. Starting from an ImageNet backbone, it is trained on table crops and then on full pages, in about 200 H100-hours. Under the official scorer (v0.2.0), AE3-TL improves on POTATR on all six table metrics (GriTS, exact match and TEDS, each for structure and content), with paired 95% bootstrap intervals above zero. Exact table match rises from 64.5% to 73.7% overall (+9.2 points, 95% CI [8.4, 10.1]), from 85% to 87% on pages with up to 20 cells, and from 40% to 59% on pages with more than 250 cells. Per-page processing, including post-processing, is 3.0x faster on the same GPU. Code is available at https://github.com/apexe3/ae3-table-extract and weights at https://huggingface.co/APEXE3HQ/ae3-tl.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "AE3-TL：リアルタイム検出Transformerによる、より高速でより正確なページレベルの表抽出",
+        "summary_ja": "ページ単位の表抽出（グリッド構造・セルテキスト・キャプション・フッターの復元）において、既存最良モデルPOTATRの再実行ではPubTables-v2上で20セル以下のページの完全一致率が85%だが、250セル超では40%に留まる。本論文はD-FINEリアルタイム検出Transformerとキャプション・フッター用の関係ヘッドを組み合わせたAE3-TLを提案する。ImageNetバックボーンから表クロップ、次にフルページで約200 H100時間の学習を行う。公式スコアラ（v0.2.0）で6指標（GriTS・完全一致・TEDSの構造と内容）すべてがPOTATRを上回り、完全一致率は全体で64.5%から73.7%（+9.2pt）、20セル以下で85%→87%、250セル超で40%→59%に向上。処理速度は同一GPUで3.0倍高速。"
+      },
+      {
+        "title": "Convergence of explicit finite volume schemes for stochastic scalar conservation laws with superlinear flux and linearly growing multiplicative noise",
+        "url": "http://arxiv.org/abs/2612.22866v1",
+        "abstract": "Explicit finite volume schemes for conservation laws are stable under a Courant-Friedrichs-Lewy (CFL) condition involving the Lipschitz constant of the flux on the range of the numerical solution. For stochastic scalar conservation laws with locally Lipschitz fluxes of polynomial growth, including the Burgers flux, and linearly growing multiplicative noise, such as $u\\,\\mathrm{d}W$, with coefficients neither bounded nor compactly supported, no pathwise $L^\\infty$ bound is available for the numerical solution, so a deterministic CFL condition cannot be imposed directly. We overcome this obstruction by truncating the arguments of the monotone numerical fluxes at a level $λ_δ=h^{-\\varrho}\\to+\\infty$. Under $Δt\\le c\\,h^{1+γ}$, $γ>0$, the truncated scheme satisfies a deterministic CFL condition and has mesh-uniform moments of all orders. A union bound over cells and time steps shows that the truncation level is reached with probability tending to zero, so the truncated and original schemes coincide with probability tending to one. The truncated scheme converges to the unique kinetic solution of the Cauchy problem in $L^p(Ω\\times\\mathbb{T}^N\\times(0,T))$ for every $p<\\infty$, while the original scheme converges to the same solution in probability. The argument also provides a constructive proof of existence of a kinetic solution to the Cauchy problem, in the every-time sense, and is a hyperbolic counterpart of truncated and tamed explicit schemes for stochastic differential equations and parabolic stochastic partial differential equations.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "超線形流束と線形増大乗法ノイズをもつ確率スカラー保存則に対する陽的有限体積スキームの収束性",
+        "summary_ja": "本論文は、超線形フラックスと線形増大乗法ノイズを持つ確率スカラー保存則に対する陽的有限体積スキームの収束を扱う。局所Lipschitzかつ多項式増大のフラックス（Burgersフラックスを含む）と、$u\\,\\mathrm{d}W$のような線形増大乗法ノイズに対し、数値解の経路別$L^\\infty$界が得られないため、決定論的CFL条件を直接課せない。そこで単調数値フラックスの引数をレベル$\\lambda_\\delta=h^{-\\varrho}\\to+\\infty$で打ち切り、$\\Delta t\\le c\\,h^{1+\\gamma}$（$\\gamma>0$）の下で打ち切りスキームが決定論的CFL条件と全次数のメッシュ一様モーメントを満たすことを示す。セルと時間ステップ上のunion boundにより、打ち切りレベル到達確率が0に収束し、打ち切りスキームと元のスキームが確率1で一致する。打ち切"
+      },
+      {
+        "title": "Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction",
+        "url": "http://arxiv.org/abs/2612.22799v1",
+        "abstract": "Recursive learning, which trains a model on synthetic data generated by the model itself, is an important training paradigm in machine learning. Understanding why and when such self-feedback improves model performance remains an intriguing challenge. To provide insights into this phenomenon, we consider recursive learning with least-squares gradient flow under a high-dimensional linear model. We show that, although synthetic outcomes generated by the model itself add no new measurements, they can improve prediction through implicit ensembling. Specifically, we derive an exact representation of the recursive predictor as a signed ensemble of predictions at different training times along the original training path. Combining these predictions can offset prediction errors and provide greater flexibility than selecting a single stopping time. Building on this representation, we propose Adaptively Weighted synthetic outcome-Augmented Recursive Ensembling (AWARE). The procedure jointly selects the weights assigned to predictions at different training times using a leave-one-out criterion. Under suitable conditions, we establish asymptotic prediction optimality of AWARE relative to the best bounded signed ensemble along the training path. Simulations and real-data analyses predicting B-cell and CD4 T-cell proportions from DNA methylation measurements demonstrate the predictive gains of AWARE.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "チェックポイントアンサンブルとしての合成結果拡張再帰学習：最適重み選択とオラクル予測",
+        "summary_ja": "本論文は、モデル自身が生成した合成データで学習する再帰的学習の性能向上機構を、高次元線形モデルにおける最小二乗勾配流で解析する。合成アウトカムは新たな測定値を加えないが、暗黙的なアンサンブルとして予測を改善することを示す。具体的には、再帰的予測器を元の学習経路上の異なる訓練時刻の予測の符号付きアンサンブルとして厳密に表現し、単一の停止時刻選択より柔軟に誤差を相殺できることを明らかにする。この表現に基づき、leave-one-out基準で各時刻の予測重みを同時選択するAWAREを提案する。適切な条件下で、学習経路上の最良の有界符号付きアンサンブルに対する漸近的予測最適性を確立する。DNAメチル化測定からB細胞・CD4 T細胞比率を予測するシミュレーションと実データ解析で有効性を示す。"
+      },
+      {
+        "title": "SI-traceable, packaged photonic thermometer",
+        "url": "http://arxiv.org/abs/2612.22784v1",
+        "abstract": "Photonic thermometry offers a promising alternative to resistance-based temperature sensing, yet practical implementations capable of SI-traceable measurements with millikelvin-level uncertainties remain limited. Here, we demonstrate a fully packaged silicon photonic thermometer, the Standard Photonic Thermometer (SPoT), designed for compatibility with established resistance thermometry infrastructure. Using four month of side-by-side measurements with a calibrated standard platinum resistance thermometer (SPRT) from 10 °C to 90 °C, we develop SI-traceable SPoT calibration functions relating resonance frequency to temperature. Two independent interrogation methods, resonance scanning and offset-sideband locking, produce consistent calibration functions, with local temperature responsivities differing by no more than 0.08% across the measured range. The SPoT resolves millikelvin-level temperature fluctuations over timescales from minutes to hours, and an uncertainty analysis of the SPoT device, interrogation systems, and temperature reference yields combined standard uncertainties (k = 1) of 1.67 mK and 2.61 mK, respectively. Resonance-scanning uncertainty is dominated by the reference temperature environment rather than the photonic sensor or readout system; offset-sideband locking introduces an additional frequency noise contribution. Compatibility with temperature scale-defining fixed-point cells provides a clear pathway to sub-millikelvin uncertainties, establishing SPoT as a competitive, SI-traceable approach for precision temperature metrology.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "SIトレーサブルなパッケージ型光温度計",
+        "summary_ja": "本論文は、SIトレーサブルなミリケルビン精度の測定が可能な実用的フォトニック温度計の限界を踏まえ、抵抗温度計測インフラと互換性を持つ完全パッケージ化シリコンフォトニック温度計SPoTを実証した。10〜90 °Cで校正済み標準白金抵抗温度計（SPRT）と4ヶ月間並行測定し、共振周波数と温度を関係づけるSIトレーサブルな校正関数を構築した。共振スキャンとオフセット側波帯ロッキングの2手法は整合し、局所温度感度の差は0.08%以内だった。SPoTは分〜時間スケールのミリケルビン変動を分解し、装置・読み出し系・温度基準の不確かさ解析で合成標準不確かさ（k=1）はそれぞれ1.67 mKと2.61 mKであった。共振スキャンの不確かさはセンサーや読み出し系より基準温度環境が支配的で、オフセット側波帯ロッキングは周波数雑音を追加する。温度目盛定義用固定点セルとの互換性によりサブミリケルビン不確かさへの道"
+      },
+      {
+        "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
+        "url": "http://arxiv.org/abs/2612.22685v1",
+        "abstract": "Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Whether this is leakage depends on the claim. Matching a split to the claim, and measuring how many test cells have a twin in training, needs file-level metadata that most public datasets lack. RedoX Battery Hub is a catalog of public battery datasets that provides it. Of 441 experiments, 434 have a specification of their test conditions. A metadata record describes the system, the cells, the tests and the supported tasks. A parser converts the raw files into one schema. An AI agent wrote these records, scripts checked them against the sources, and an author reviewed the unconfirmed cases. Split tools build splits matched to a claim and report the exposure of any split.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "公共電池データにおけるリーク対応機械学習のためのセルと試験条件のファイルレベルカタログ",
+        "summary_ja": "本論文は、公開電池データにおけるリークを考慮した機械学習のためのファイルレベルカタログ「RedoX Battery Hub」を提案する。公開データでは複数セルが同一条件で試験されることが多く、これらを「ツイン」と呼ぶ。ツインが訓練・テスト分割の両側に存在すると、訓練で既見の条件がテストに含まれ、主張によってはリークとなる。分割と主張の整合や、訓練にツインを持つテストセルの計測にはファイルレベルメタデータが必要だが、多くの公開データセットに欠けている。本カタログは441実験中434件の試験条件仕様を提供し、システム・セル・試験・対応タスクを記述する。パーサが生ファイルを単一スキーマに変換し、AIエージェントが記録を作成、スクリプトが照合、著者が未確認事例をレビューした。分割ツールは主張に整合した分割を構築し、任意の分割の露出を報告する。"
+      },
+      {
+        "title": "SliderField: Fast Dense Sliders via Gaussian Random Fields",
+        "url": "http://arxiv.org/abs/2612.22682v1",
+        "abstract": "Dense sliders give a user fine-grained continuous control of the strength of an edit, such as the age of a face or the speed of a motion in a video. Existing slider methods, however, render every strength as a separate generation, which makes a slider many times more expensive than a single edit. We observe that this computation is highly redundant: the frames of a slider differ only in the strength, and the velocity predicted by the network varies smoothly along the strength as well as along the denoising steps. Slider acceleration thus becomes a problem on a strength-by-step grid, in which one has to decide which cells to compute with the network and how to predict the rest. We present SliderField, a training-free method that answers both questions with a Gaussian random field fitted during sampling: the field predicts the velocities of the skipped cells from the computed ones, and its uncertainty determines where the network is run next. We evaluate SliderField on image and video models, on sliders with one and two attributes, and on samplers with 4 to 50 steps. At about four to five times fewer model calls, its result stays 3.5 to 27 times closer to the fully computed slider than that of the best step-caching method at the same cost, and, compared with simple frame interpolation between keyframes, it reduces the double exposures that appear when a slider changes geometry or content. In a human study, participants preferred SliderField over the accelerated baselines overall.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "SliderField：ガウス確率場による高速で高密度なスライダー",
+        "summary_ja": "既存のスライダー手法は各強度を個別に生成するため計算コストが高い。本研究は、強度とデノイジングステップ上の速度場が滑らかに変化する冗長性に着目し、強度×ステップ格子で計算セルを選択する問題として定式化する。提案手法SliderFieldは学習不要で、サンプリング中にガウス確率場をフィットし、計算済みセルからスキップセルの速度を予測するとともに、その不確実性に基づいて次にネットワークを実行するセルを決定する。画像・動画モデル、1〜2属性、4〜50ステップのサンプラーで評価し、モデル呼び出しを約4〜5分の1に削減しつつ、最良のステップキャッシュ法より3.5〜27倍高精度で、キーフレーム補間より二重露光を低減した。人間評価でも総合的に選好された。"
+      },
+      {
+        "title": "Polytopal discontinuous Galerkin methods for the rotating shallow water equations on polygonal grids",
+        "url": "http://arxiv.org/abs/2612.22679v1",
+        "abstract": "We develop polytopal discontinuous Galerkin (PolyDG) methods for geophysical fluid dynamics on general polygonal grids, using the nonlinear rotating shallow water equations in vector-invariant form. The scheme penalizes only the normal component of the mass-flux jump, with face penalties in the energy variables, and leaves the tangential jump to an upwind weak-curl reconstruction of the vorticity. On any polygonal mesh it conserves mass and total absolute vorticity exactly; it is energy stable and preserves a discrete geostrophic balance in the linear regime, and its face penalties dissipate energy, up to projection errors, in the nonlinear regime.\n  We test the methods on bi-periodic Voronoi meshes that reproduce the irregularity of the quasi-uniform spherical grids of modern atmospheric and oceanic dynamical cores, where low-order finite-volume schemes in current use are sensitive to grid irregularities. Using polynomials of degree p up to four, the depth errors decrease at the formal rate p+1 on irregular quasi-uniform and locally refined meshes. The errors change little when the cells are further distorted, and local refinement leaves no visible imprint on an unstable jet. These results support high-order, geometrically flexible PolyDG discretizations for weather and climate models on polygonal spherical grids, with local-in-space representations amenable to massively parallel computing.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "多角形格子上の回転浅水方程式に対するポリトープ不連続ガラーキン法",
+        "summary_ja": "回転浅水方程式に対する多角形格子上のPolytopal不連続Galerkin（PolyDG）法を開発した。ベクトル不変形式の非線形回転浅水方程式を用い、質量フラックスの跳びの法線成分のみをペナルティ化し、接線方向の跳びは渦度の風上弱カール再構成に委ねる。任意の多角形メッシュ上で質量と全絶対渦度を厳密に保存し、エネルギー安定性と線形領域での離散地衡平衡を保ち、非線形領域では投影誤差を除き面ペナルティがエネルギーを散逸させる。現代の大気・海洋力学コアの準一様球面格子の不規則性を再現する双周期Voronoiメッシュで検証し、次数p最大4の多項式で水深誤差が不規則準一様・局所細分化メッシュ上で形式的次数p+1で減少した。セル歪みの増加でも誤差はほとんど変化せず、局所細分化は不安定ジェットに目立つ影響を与えない。これらの結果は、多角形球面格子上の天気・気候モデルに対する高次で幾何学的に柔軟なPoly"
+      },
+      {
+        "title": "Zero-cell limit and a critical transition for spherical random disc-polygons",
+        "url": "http://arxiv.org/abs/2612.22622v1",
+        "abstract": "We consider the $r$-spindle convex hull of $n$ independent uniform random points in a spherical disc of radius $r\\in(0,π/2]$. We show that the rescaled gnomonic image of its spherical $r$-dual converges in distribution to a dilate of the zero cell of a stationary and isotropic Poisson line tessellation. This yields joint distributional limit theorems for the area and perimeter deviations of the random disc-polygon from the underlying spherical disc. In particular, the perimeter deviation is of order $n^{-1}$ for $r<π/2$, but of order $n^{-2}$ for $r=π/2$. We describe the transition between these two regimes by allowing the radius to depend on $n$. In the critical window, where the radius approaches that of a hemisphere with speed $n^{-1}$, the rescaled perimeter deviation converges in distribution to the sum of the area of the zero cell of a Poisson line tessellation and a non-negative multiple of its perimeter.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "球面ランダム円板多角形におけるゼロセル極限と臨界転移",
+        "summary_ja": "球面円板上の独立一様ランダム点n個のr-spindle凸包を考える（半径r∈(0,π/2]）。その球面r-双対のgnomonic像を再スケールすると、定常等方Poisson line tessellationのzero cellの拡大版に分布収束することを示す。これにより、ランダムdisc-polygonの面積・周長偏差の同時分布極限定理が得られる。周長偏差はr<π/2でn^{-1}オーダー、r=π/2でn^{-2}オーダーとなる。半径をnに依存させると両領域間の遷移を記述でき、半径が半球半径にn^{-1}の速さで近づく臨界窓では、再スケール周長偏差がPoisson line tessellationのzero cellの面積とその周長の非負倍数の和に分布収束する。"
+      },
+      {
+        "title": "Complementary variational principles for the thermal conductivity of stochastic energy exchange processes",
+        "url": "http://arxiv.org/abs/2612.22591v1",
+        "abstract": "We consider Markov jump processes describing stochastic energy exchanges between neighbouring cells of a one-dimensional lattice. Starting from the Helfand moment, we derive a Green--Kubo formula for their thermal conductivity, which splits into a static and a dynamic contribution. The dynamic contribution is negative and is the subject of a variational principle whose trial functions yield upper bounds on the conductivity. To rule out an exact compensation of the two contributions, we establish a complementary principle, analogous to the Thomson principle of homogenization theory, which expresses the conductivity as a maximum over flows with telescoping divergence and yields lower bounds. Both principles share the same optimum, the part of the nonequilibrium steady state that carries the current. For a model whose exchange rate grows as the square root of the energies, the lower bounds prove that the conductivity is strictly positive, and, within numerical accuracy, both families of bounds converge towards a dynamic contribution about $10^4$ times smaller than the static one.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "確率的エネルギー交換過程の熱伝導率に対する相補的変分原理",
+        "summary_ja": "本論文は、一次元格子の隣接セル間で生じる確率的エネルギー交換を記述するマルコフジャンプ過程の熱伝導率を扱う。HelfandモーメントからGreen–Kubo公式を導出し、熱伝導率を静的寄与と動的寄与に分割する。動的寄与は負であり、変分原理の対象となる。試行関数は伝導率の上界を与える。二つの寄与が完全に相殺しないことを示すため、均質化理論のThomson原理に類似した相補原理を確立する。これはtelescoping divergenceをもつ流れ上の最大値として伝導率を表し、下界を与える。両原理は同じ最適値、すなわち電流を運ぶ非平衡定常状態の部分を共有する。交換率がエネルギーの平方根で増大するモデルでは、下界により伝導率が厳密に正であることが示され、数値精度の範囲内で両界は静的寄与より約10^4倍小さい動的寄与へ収束する。"
+      },
+      {
+        "title": "Closure-Free Bounds on Fast Neutrino Flavor Growth over Three-Dimensional Wavevectors: Applications to Neutron-Star Mergers",
+        "url": "http://arxiv.org/abs/2612.22528v1",
+        "abstract": "Neutron-star merger transport simulations commonly provide neutrino number densities and fluxes, but fast flavor growth depends on unresolved angular distributions. We derive sharp closure-free growth bounds from these moments and quantify the effects of species-specific constraints. In the local, collisionless linear fast limit, we use a mean--fluctuation decomposition and constructive angular completions, together with realizable pressure and finite-support formulations for prescribed wavevectors. We prove that the grouped growth supremum over all compatible angular measures and real three-dimensional wavevectors equals the spectral norm of a real $4\\times4$ matrix times the density-weighted self-interaction scale. The maximum fractional reduction relative to the elementary combined geometric--Schur ceiling is $29.29%$. Identical heavy-flavor angular measures yield an exact electron-sector supremum. Finite-cap searches reach at least $99%$ of the grouped supremum in all 120 original synthetic cases and 110 of 120 boundary stress cases. In a survey of 75,279 merger states, all 24,627 available archived Emu evolution rates lie below the grouped ceiling. Independent-species zero-mode brackets have relative widths of at most $1%$ in 75,189 states. At nonzero shifted wavevectors, $18.36%$ of the surveyed state--domain--wavevector combinations meet this criterion. The exact grouped ceiling excludes five or more modal e-folds within an assumed 1 ns interval in an additional 7,346 Spectral Einstein Code (SpEC) cells relative to the elementary ceiling. These bounds provide a moment-only screening framework for local linear growth and identify where further angular and transport information is needed.",
+        "source": "arXiv",
+        "doi": "",
+        "keyword": "NK cell therapy",
+        "title_ja": "三次元波数ベクトルにわたる高速ニュートリノフレーバー成長の閉包不要な上限：中性子星合体への応用",
+        "summary_ja": "中性子星合体の輸送計算はニュートリノ数密度とフラックスを与えるが、高速フレーバー成長は未解決の角度分布に依存する。本研究はこれらのモーメントから閉包不要の鋭い成長上限を導出し、種別ごとの制約の効果を定量化する。局所・無衝突線形高速極限で、平均-揺らぎ分解と構成的角度補完、規定波数に対する実現可能な圧力・有限支持定式化を用いる。全整合角度測度と実3次元波数にわたるグループ化成長上限が、実4×4行列のスペクトルノルムに密度重み付き自己相互作用スケールを乗じたものに等しいことを証明する。基本的な幾何-シュア上限に対する最大相対低減は29.29%である。重フレーバー角度測度が同一なら電子部門の上限は厳密となる。有限上限探索は120の元の合成ケース全てと120の境界ストレスケース中110でグループ上限の99%以上に到達する。75,279合体状態の調査では、利用可能な24,627のアーカイブEmu進化"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Exosomes Derived From Insulin-Producing Cells Attenuate Oxidative Stress, Histological Damage, and Inflammation While Improving Insulin and Glucose Levels in a Diabetic Rat Model: A Comparative Study With Cell Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189054/",
+        "abstract": "This study aimed to evaluate a novel strategy-exosome therapy-and compare it with cell therapy for treating Type 1 diabetes mellitus (T1DM) in a rat model. Twenty-four male Wistar rats were assigned to four groups: healthy control, diabetic control, insulin-producing cell progenitors (IPCs) treatment, and exosomes derived from IPCs (Exo-IPCs). Exo-IPCs were administered intravenously to diabetic rats across three consecutive treatment periods at a concentration of 150 μg/mL. IPCs were delivered as a single intraperitoneal dose of 106 cells per kilogram body weight. Over 8 weeks, body weight and blood glucose were monitored weekly. At study completion, blood insulin levels and serum parameters were measured, and pancreatic tissues were collected for histopathological analysis. Blood glucose decreased significantly in the Exo-IPCs group during the early weeks (to 157 mg/dL) but rose again from week 4 to week 8, remaining lower than in the diabetic control group. In contrast, IPC-treated rats showed a continuous, significant glucose reduction, reaching 183 mg/dL at week 8. Body weight increased significantly in both treated groups compared with diabetic controls. Exosome therapy significantly increased SOD, CAT, and GPX while reducing IL-6, IL-1β, and TNF-α and elevating IL-10 in diabetic rats, outperforming IPCs treatment. Insulin levels were significantly elevated in both treated groups, with a greater increase in IPCs. Histology showed improved pancreatic tissue and increased size and number of Langerhans islets in both groups. Overall, exosome therapy shows strong potential, but further studies in additional preclinical models are needed to confirm outcomes and clinical effectiveness.",
+        "source": "PubMed",
+        "doi": "10.1096/fj.202604526",
+        "keyword": "Exosomes",
+        "title_ja": "インスリン産生細胞由来エクソソームは、糖尿病ラットモデルにおいて酸化ストレス、組織学的損傷、炎症を軽減しつつインスリンおよびグルコースレベルを改善する：細胞療法との比較研究",
+        "summary_ja": "本研究は、1型糖尿病ラットモデルにおいて、新規のexosome療法を細胞療法と比較評価した。24匹の雄性Wistarラットを健常対照、糖尿病対照、insulin-producing cell progenitors（IPCs）治療、IPCs由来exosomes（Exo-IPCs）の4群に割り付け、Exo-IPCsは150 μg/mLで3回静脈内投与、IPCsは106 cells/kgを単回腹腔内投与した。8週間の観察で、Exo-IPCs群は早期に血糖が有意に低下（157 mg/dL）したが4週以降再上昇し、糖尿病対照より低値にとどまった。一方IPCs群は持続的に血糖が低下し8週で183 mg/dLに達した。両治療群で体重増加が認められ、Exosome療法はSOD・CAT・GPXを有意に増加させ、IL-6・IL-1β・TNF-αを低下、IL-10を上昇させ、IPCs治療を上回った。Insul"
+      },
+      {
+        "title": "The Adipose Mesenchymal Stem Cell-Derived Exosomes as Potential Carriers for Piceatannol: A Preclinical Study of Spermatogenic Recovery and Hormonal Indices in Cyclophosphamide-induced Azoospermia in Rats.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43188685/",
+        "abstract": "The deteriorative effect of chemotherapy agents on the spermatogenic physiology during childhood and adulthood is investigated in male fertility research. The objective of this study is to to evaluate whether Piceatannol (PC) loaded into adipose mesenchymal stem cell-derived exosomes (PC-AMSC-EX) improves spermatogenic and hormonal indices more than unloaded AMSC-EX in a cyclophosphamide (CYP)-induced rat model of azoospermia. PC was loaded into AMSC-EX by sonication-assisted incubation ([1:1 w/w PC to exosomal protein]). The formulation was characterised for particle size, PDI, zeta potential, TEM morphology, entrapment efficiency and in ",
+        "source": "PubMed",
+        "doi": "10.1080/1061186X.2026.2777416",
+        "keyword": "Exosomes",
+        "title_ja": "脂肪由来間葉系幹細胞由来エクソソームのピセアタンノール担体としての可能性：シクロホスファミド誘発性ラット無精子症における精子形成回復とホルモン指標に関する前臨床研究",
+        "summary_ja": "脂肪由来間葉系幹細胞由来エクソソーム（AMSC-EX）をピセアタンノール（PC）の担体として用い、シクロホスファミド（CYP）誘発無精子症ラットモデルにおける精子形成およびホルモン指標への改善効果を検討した前臨床研究。PCは超音波支援インキュベーションによりAMSC-EXに封入（PC:エクソソームタンパク質=1:1 w/w）し、粒子径、PDI、ゼータ電位、TEM形態、封入効率等で評価した。PC封入AMSC-EXが未封入AMSC-EXより精子形成・ホルモン指標を改善するかを評価することを目的とする。"
+      },
+      {
+        "title": "Exosomal AUF1/miR-155-5p axis promotes pulmonary fibrosis by suppressing UBQLN1 and inducing telomere shortening in COPD-LC.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186871/",
+        "abstract": "Chronic Obstructive Pulmonary Disease (COPD) and lung cancer (LC) often coexist, yet the specific interaction pathways underlying this comorbidity (COPD-LC) remain incompletely understood. This study combined clinical samples, COPD+LC mouse models, and cigarette smoke extract (CSE)-stimulated cell models using H&E staining, Masson staining, AB-PAS staining, immunohistochemistry, immunofluorescence (IF), transmission electron microscopy, nanoparticle tracking analysis, Western blot, and qRT-PCR. The results showed that COPD-LC lung tissues exhibited the most severe telomere shortening and cellular senescence. Mechanistically, CSE-stimulated airway epithelium loaded miR-155-5p into exosomes in an AUF1-dependent manner. These exosomes were taken up by lung fibroblasts, where miR-155-5p targeted UBQLN1, accompanied by ubiquitinated protein accumulation, telomere shortening, and myofibroblast activation. In vivo inhibition of miR-155-5p upregulated UBQLN1 and attenuated pulmonary fibrosis. In conclusion, the exosomal miR-155-5p/UBQLN1 axis is a key mechanism in COPD-associated pulmonary fibrosis; however, targeting strategies must address off-target toxicity and delivery challenges.",
+        "source": "PubMed",
+        "doi": "10.1016/j.abb.2026.111096",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームAUF1/miR-155-5p軸は、COPD-LCにおいてUBQLN1を抑制しテロメア短縮を誘導することで肺線維症を促進する。",
+        "summary_ja": "本論文はCOPDと肺癌（LC）の併存（COPD-LC）における線維化機構を解析した。臨床検体、COPD+LCマウスモデル、CSE刺激細胞モデルを用い、COPD-LC肺組織でテロメア短縮と細胞老化が最も顕著であることを示した。機構として、CSE刺激気道上皮がAUF1依存的にmiR-155-5pをエクソソームに積載し、肺線維芽細胞が取り込むとmiR-155-5pがUBQLN1を標的とし、ユビキチン化タンパク蓄積、テロメア短縮、筋線維芽細胞活性化を誘導した。in vivoでmiR-155-5pを阻害するとUBQLN1が増加し肺線維化が軽減した。エクソソームmiR-155-5p/UBQLN1軸がCOPD関連肺線維化の鍵機構だが、標的戦略にはoff-target毒性とデリバリー課題への対処が必要である。"
+      },
+      {
+        "title": "Electrochemiluminescence Immunosensor for LoVo-Derived Small Extracellular Vesicles Based on Ru(bpy)32+ Confined in Bipolar Silica Nanochannels with Enzymatic Signal Amplification.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43183163/",
+        "abstract": "Herein, we report a novel dual-quenching sandwich electrochemiluminescence (ECL) immunosensor for the highly sensitive detection of exosome-enriched small extracellular vesicle fraction derived from LoVo cells (designated as LoVo-exo) based on a bipolar vertically-ordered mesoporous silica film (bp-VMSF). The bp-VMSF, featuring a bilayer structure with opposite charges, was grown on an indium tin oxide electrode. Ru(bpy)32+ ECL molecules were driven into the inner negatively charged nanochannels via electrophoretic deposition, overcoming the electrostatic barrier of the outer layer, and then were retained by an electrostatic nanocage effect. After immobilizing the capture antibody (anti-CD63) on the outer surface, target LoVo-exo and glucose oxidase (GOD)-labeled detection antibody were sequentially captured to form a sandwich immunocomplex. The ECL signal was attenuated by two coupled processes: (1) the steric hindrance of the immunocomplex impeded the diffusion of the co-reactant (tri-n-propylamine, TPrA) and (2) GOD-catalyzed generation of H2O2 in the presence of glucose, which quenched the ECL pathway of Ru(bpy)32+/TPrA. Under optimal conditions, the proposed sandwich ECL immunosensor exhibited a wide linear range from 102 to 108 particles/mL. Furthermore, measurements of diluted serum from ten patients with colorectal cancer and ten healthy donors were performed as a preliminary feasibility experiment, providing a promising platform for exosome-oriented liquid-biopsy analysis of diseases.",
+        "source": "PubMed",
+        "doi": "10.1021/acs.analchem.6c04982",
+        "keyword": "Exosomes",
+        "title_ja": "ルテニウムビピリジル錯体を両極性シリカナノチャネルに閉じ込め酵素信号増幅を利用したLoVo由来小型細胞外小胞の電気化学発光免疫センサー",
+        "summary_ja": "LoVo細胞由来の小型細胞外小胞（LoVo-exo）を高感度検出するため、双極性垂直配向メソポーラスシリカ膜（bp-VMSF）を用いた新規デュアルクエンチング型サンドイッチECL免疫センサーを開発した。ITO電極上に成長させた正負電荷の二層構造bp-VMSFの内側負電荷ナノチャネルに、電気泳動堆積によりRu(bpy)32+を導入し静電ナノケージ効果で保持した。外表面に抗CD63抗体を固定後、LoVo-exoとGOD標識検出抗体を捕捉しサンドイッチ免疫複合体を形成。ECL信号は①免疫複合体の立体障害による共反応物TPrAの拡散阻害、②GOD触媒によるH2O2生成がRu(bpy)32+/TPrAのECL経路をクエンチする、の2過程で減衰した。最適条件下で102～108 particles/mLの広い線形範囲を示し、大腸癌患者10名と健常者10名の希釈血清測定により液性生検への有用性が示唆された"
+      },
+      {
+        "title": "Impact of microRNAs on tumor-associated factors and signaling pathways: Mechanisms and perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182325/",
+        "abstract": "Numerous studies have linked microRNAs (miRNAs), small, single-stranded regulatory RNAs, to various human cancers. As integrators of post-transcriptional control, miRNAs contribute to tumor initiation, progression, therapeutic response, and resistance. Owing to their capacity to function as either tumor-suppressive or oncogenic factors, miRNAs have become the focus of research as potential targets for cancer diagnosis and treatment. Studies have shown that miRNAs can regulate tumor formation by modulating the extracellular environment, exosomes, and competing endogenous RNAs. They also play a significant role in regulating energy metabolism, cell cycle, cell growth and invasion, apoptosis and autophagy, and the proliferation of tumor cells. Therefore, miRNAs have potential as targets for cancer therapy and can serve as novel biomarkers. In this review, we systematically synthesize the signaling pathways that regulate tumor formation via miRNAs. We summarize and critically appraise different well-known signaling pathways, JAK/STAT3, Wnt/β-catenin, PI3K/AKT, TGF-β, and MAPK, to comprehensively understand the occurrence and mechanism of tumor development as modulated by miRNAs.",
+        "source": "PubMed",
+        "doi": "10.1016/j.gendis.2026.102196",
+        "keyword": "Exosomes",
+        "title_ja": "マイクロRNAが腫瘍関連因子およびシグナル伝達経路に及ぼす影響：メカニズムと展望",
+        "summary_ja": "microRNA（miRNA）は一本鎖の低分子調節RNAであり、転写後制御の統合因子として腫瘍の発生・進展・治療応答・抵抗性に関与する。腫瘍抑制因子または癌遺伝子として機能し得ることから、診断・治療標的として注目されている。miRNAは細胞外環境、エクソソーム、競合的内因性RNAを調節し、エネルギー代謝、細胞周期、増殖・浸潤、アポトーシス、オートファジーにも関与する。本レビューでは、JAK/STAT3、Wnt/β-catenin、PI3K/AKT、TGF-β、MAPKの主要シグナル伝達経路を体系的に統合し、miRNAによる腫瘍形成制御の機構を概説する。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Label-free detection and identification of breast exosomes with hierarchical SERS substrates.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43183244/",
+        "abstract": "Conventional methods for precise identification of breast cancer subtypes are complex and insensitive. Label-free surface-enhanced Raman spectroscopy (SERS) provides intrinsic molecular vibrational fingerprint information of analytes and enables rapid detection of biomolecules. In this study, three-dimensional (3D) hierarchical SERS substrates composed of gold bipyramids and silver nanospheres (Au BPs/Ag NPs) were constructed for label-free analysis of exosomes derived from breast cell lines. The SERS substrates exhibited excellent performance with a limit of detection (LOD) of 10",
+        "source": "PubMed",
+        "doi": "10.1039/d6an00958a",
+        "keyword": "Exosomes",
+        "title_ja": "階層構造SERS基板を用いた乳がんエクソソームのラベルフリー検出と同定",
+        "summary_ja": "乳がんサブタイプの精密同定は従来法では複雑かつ低感度である。本研究では、金バイピラミッドと銀ナノ球からなる3次元階層型SERS基板（Au BPs/Ag NPs）を構築し、乳がん細胞株由来エクソソームのラベルフリー解析を行った。SERS基板は優れた性能を示し、検出限界（LOD）は10（以降の記載なし）。"
+      },
+      {
+        "title": "Extracellular vesicles and unconventional secretion of huntingtin.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182900/",
+        "abstract": "Huntington disease (HD) is a progressive, autosomal-dominant neurodegenerative disorder caused by expansion of a CAG trinucleotide repeat in the huntingtin (",
+        "source": "PubMed",
+        "doi": "10.1177/18796397261509525",
+        "keyword": "Exosomes",
+        "title_ja": "細胞外小胞とハンチンチンの非古典的分泌",
+        "summary_ja": "ハンチントン病（HD）は、ハンチンチン（HTT）遺伝子のCAG三塩基リピート伸長を原因とする進行性の常染色体優性神経変性疾患である。本論文は、細胞外小胞（EV）とハンチンチンの非古典的分泌に着目し、変異HTTがEVを介して細胞外へ放出される機構を論じる。非古典的分泌経路による変異HTTの細胞間伝播が、HDの病理進展に関与する可能性を示唆している。"
+      },
+      {
+        "title": "Isolation of Extracellular Vesicles Derived from Sertoli Cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179449/",
+        "abstract": "Sertoli cells (SCs) are pivotal components of the spermatogonial stem cell (SSC) niche, exerting critical regulatory roles in spermatogenesis and the maintenance of male reproductive fitness. Extracellular vesicles (EVs), most notably exosomes secreted by SCs, function as key intercellular mediators within the testicular microenvironment. Given their indispensable biological functions, the efficient isolation of SC-derived EVs-with concurrent removal of cellular debris and extraneous impurities-is a prerequisite for in-depth investigations into their functional mechanisms. In this chapter, we present a reliable and reproducible protocol for the isolation of EVs from primary cultures of porcine and murine SCs. Initially, we provide a comprehensive account of the optimal culture conditions for SCs, which are critical to maximizing EV quality and yield in subsequent isolation procedures. Subsequently, we delineate three distinct EV separation strategies: differential ultracentrifugation, a hybrid approach combining ultrafiltration with differential ultracentrifugation, and ultrafiltration coupled with kit-based precipitation. This standardized workflow enables the extraction of highly purified EVs suitable for downstream applications including proteomic profiling, RNA characterization, and functional assays.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5799-7_14",
+        "keyword": "Exosomes",
+        "title_ja": "セルトリ細胞由来の細胞外小胞の単離",
+        "summary_ja": "セルトリ細胞（SC）は精原幹細胞（SSC）ニッチの重要な構成要素であり、精子形成と男性生殖機能の維持に重要な調節的役割を果たす。SCが分泌するエクソソームを含む細胞外小胞（EV）は、精巣微小環境における細胞間メディエーターとして機能する。SC由来EVの効率的な単離は、細胞破片や不純物の除去とともに、機能メカニズムの詳細な研究の前提条件である。本章では、ブタおよびマウスSCの初代培養からEVを単離する信頼性が高く再現可能なプロトコルを提示する。まず、EVの品質と収量を最大化するためのSCの最適培養条件を包括的に説明する。次に、3つのEV分離戦略を詳述する：示差超遠心法、限外濾過と示差超遠心法を組み合わせたハイブリッド法、限外濾過とキットベース沈殿法の併用法である。この標準化ワークフローにより、プロテオミクス解析、RNA特性評価、機能アッセイなどの下流応用に適した高純度EVの抽出が可能となる。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Surface-Engineered Umbilical Cord Mesenchymal Stem Cell-Derived sEVs for Targeted Therapy of Osteoarthritis.",
+        "url": "https://www.semanticscholar.org/paper/28bb2331c627a78710e7f4acd2fe1bbfad7ca27c",
+        "abstract": "Small extracellular vesicles (sEVs) from human umbilical-cord-derived mesenchymal stem cells (UCMSCs) hold promise for cartilage regeneration in osteoarthritis (OA). However, their therapeutic effectiveness is significantly limited by rapid clearance through blood and lymphatic vessels in the synovial tissue after intra-articular injection. This study aimed to enhance the chondrocyte-targeting ability and improve the cartilage repair potential of UCMSC-derived sEVs by conjugating them with a chondrocyte-affinity peptide (CAP) using copper-free click chemistry. The targeting ability and therapeutic effects of these CAP-modified sEVs (CAP-sEVs) were evaluated in vitro and in vivo. CAP-sEVs exhibited enhanced chondrocyte targeting and greater retention within the articular cavity compared to nonmodified sEVs. In IL-1β-stimulated chondrocytes, CAP-sEVs significantly reduced the expression of matrix-degrading enzymes while increasing collagen type II synthesis, demonstrating superior therapeutic effects. Animal experiments further confirmed that CAP-sEVs had good biocompatibility, delayed articular cartilage degradation, and reduced subchondral bone loss in early stage OA. These findings suggest that CAP-sEVs represent a novel and promising strategy for OA treatment and provide an innovative drug delivery system for targeted cartilage therapy.",
+        "source": "SemanticScholar",
+        "doi": "10.1021/acsbiomaterials.5c00306",
+        "keyword": "sEVs",
+        "title_ja": "表面工学処理した臍帯間葉系幹細胞由来sEVによる変形性関節症の標的治療",
+        "summary_ja": "ヒト臍帯由来間葉系幹細胞（UCMSC）のsmall extracellular vesicles（sEVs）は変形性関節症（OA）の軟骨再生に有望だが、関節内注射後の滑膜組織の血管・リンパ管による速やかなクリアランスが治療効果を著しく制限する。本研究は、銅フリークリックケミストリーを用いて軟骨細胞親和性ペプチド（CAP）をsEVsに結合し、軟骨細胞標的能と軟骨修復能を高めることを目的とした。CAP修飾sEVs（CAP-sEVs）はin vitroおよびin vivoで評価され、非修飾sEVsより軟骨細胞標的能と関節腔内滞留性が向上した。IL-1β刺激軟骨細胞では、CAP-sEVsは基質分解酵素の発現を有意に低下させ、II型コラーゲン合成を増加させた。動物実験では生体適合性が良好で、早期OAにおける軟骨変性を遅延させ、軟骨下骨損失を軽減した。CAP-sEVsはOA治療の新規戦略として有望であ"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "**注目すべき5トピック**\n\n1. **CAF分泌型NKCEによるPDAC治療**：CAFを標的化しNK細胞の浸潤・傷害性を高める新戦略。固形腫瘍でのNK療法の課題克服へ前進。\n\n2. **RBPによる免疫逃避の枠組み**：RNA結合タンパク質が腫瘍・免疫細胞双方で免疫検出性や治療抵抗性を規定。バイオマーカー・標的探索の基盤となるレビュー。\n\n3. **肉腫へのTCR-T療法**：滑膜肉腫で初の承認後、標的ランドスケープや工学的手法を整理。免疫的に「cold」な肉腫への応用拡大が期待される。\n\n4. **ATRTのGDF15免疫チェックポイント**：REST-CTCF相互作用がGDF15を制御しNK細胞感受性を左右。小児脳腫瘍のサブグループ別NK免疫療法の可能性。\n\n5. **sEV/Exosomeの治療応用**：糖尿病・無精子症・OAなどで細胞療法比較や標的化修飾の成果。miRNA/タンパク質カーゴ解析やSERS検出も進み、診断・治療両面で実用化が加速。"
+}

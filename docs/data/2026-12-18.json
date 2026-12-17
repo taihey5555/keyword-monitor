@@ -1,0 +1,222 @@
+{
+  "A": {
+    "医学": [
+      {
+        "title": "Parallel-interface normalized PEDOT-based biosensor for small extracellular vesicles: A strategy to reduce inter-patient variability in colorectal serum profiling.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199028/",
+        "abstract": "Inter-patient variability and matrix interference in complex biological samples remain major challenges for reliable biosensing. Here, we report a poly(3,4-ethylenedioxythiophene) (PEDOT)-based electrochemical biosensor for small extracellular vesicles (sEVs) that integrates an antifouling peptide interface with a parallel-interface sensing architecture to address sample-dependent variability in colorectal clinical samples. An arch-conformed zwitterionic peptide interface suppresses nonspecific adsorption from cell culture supernatants and serum components while maintaining target accessibility. The sensor enables sensitive detection of sEV-enriched preparations derived from colorectal cancer (CRC) cells, with nonspecific binding below 5% signal suppression and an estimated theoretical limit of detection (LoD) of 3.1 × 10",
+        "source": "PubMed",
+        "doi": "10.1016/j.aca.2026.346628",
+        "keyword": "Exosomes",
+        "matched_keywords": [
+          "Exosomes",
+          "sEVs"
+        ],
+        "title_ja": "小細胞外小胞のための並列インターフェース正規化PEDOTベースバイオセンサー：大腸血清プロファイリングにおける患者間変動を低減する戦略",
+        "summary_ja": "大腸がん（CRC）血清プロファイリングにおける患者間変動とマトリックス干渉に対処するため、PEDOTベースの電気化学バイオセンサーを開発した。小細胞外小胞（sEV）検出用で、防汚性ペプチド界面と並列インターフェース sensing アーキテクチャを統合。アーチ型両性イオンペプチド界面が細胞培養上清や血清成分の非特異吸着を抑制しつつ標的アクセス性を維持する。CRC細胞由来sEV濃縮標品を高感度検出し、非特異結合は5%未満のシグナル抑制、理論検出限界（LoD）は3.1×10（以降不明）と推定される。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204462/",
+        "abstract": "Menin inhibitors targeting the Menin-KMT2A chromatin complex have emerged as highly selective therapies for KMT2A-rearranged (KMT2A-r) and NPM1-mutated (NPM1mut) acute myeloid leukemia (AML), with recent regulatory approval and increasing interest in combination strategies. However, CAR cell therapies have not yet been successfully established for AML. Here, we show that menin-inhibition sensitizes KMT2A-r and NPM1mut AML for CAR-based targeting through robust and uniform expression of the myeloid antigen CLEC12A (CLL-1). Menin inhibitors did not impair T or NK cell viability, phenotype, or effector function. We engineered a second-generation CLEC12A-directed CAR T cell construct that efficiently eliminated CLEC12A-positive AML. In vitro assays and xenograft models demonstrated superior anti-leukemic activity of the combination compared with either monotherapy, including improved disease control and significantly prolonged survival in vivo. These findings indicate that menin-inhibition can enhance CLEC12A-directed CAR cell-therapy in these AML subtypes. Together, menin inhibitors, now approved for AML treatment, induce CLEC12A expression in NPM1mut and KMT2A-r AML and increase susceptibility to CLEC12A-directed CAR T cells without compromising immune effector cell function. As CLEC12A-directed CAR therapies are already being evaluated clinically, this combination is readily available for clinical investigation.",
+        "source": "PubMed",
+        "doi": "10.1182/blood.2026034284",
+        "keyword": "NK cell therapy",
+        "title_ja": "メニン阻害はCLEC12Aの発現を誘導し、AMLをCAR細胞療法に対して感受性化する。",
+        "summary_ja": "Menin-KMT2Aクロマチン複合体を標的とするMenin阻害剤は、KMT2A再構成（KMT2A-r）およびNPM1変異（NPM1mut）AMLに対する高選択的療法として承認され、併用戦略への関心が高まっている。一方、AMLに対するCAR細胞療法は未確立である。本研究では、Menin阻害が骨髄系抗原CLEC12A（CLL-1）の強固かつ均一な発現を誘導し、KMT2A-rおよびNPM1mut AMLをCAR標的化に対して感受性化することを示した。Menin阻害剤はT細胞・NK細胞の生存能、表現型、エフェクター機能を損なわなかった。第二世代CLEC12A指向CAR T細胞を構築し、CLEC12A陽性AMLを効率的に排除した。in vitroおよび異種移植モデルで、併用療法は単剤療法より優れた抗白血病活性を示し、病勢制御の改善と生存期間の有意な延長を認めた。Menin阻害はCLEC12A指向C"
+      },
+      {
+        "title": "Beyond dermatomyositis: The expanding clinical and biological Spectrum of anti-MDA5 syndrome.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198628/",
+        "abstract": "Anti-melanoma differentiation-associated gene 5 (anti-MDA5) autoantibodies identify a rare, complex, and potentially life-threatening systemic autoimmune disease conventionally classified as a subset of dermatomyositis. However, evolving biological and clinical evidence challenges this traditional paradigm. This review comprehensively synthesizes the latest advances in anti-MDA5-positive disease, highlighting its pathogenesis driven by dysregulated innate immunity, type I interferon overproduction, profound natural killer (NK) cell dysfunction, and macrophage-associated hyperinflammation. The clinical spectrum is highly heterogeneous and age-dependent, extending far beyond classical myopathy, encompassing rapidly progressive interstitial lung disease (RP-ILD), severe cutaneous vasculopathy (including ischemic ulcerations), and macrophage activation syndrome (MAS). Consequently, we propose conceptualizing this entity as a distinct \"anti-MDA5 syndrome\". We critically evaluate the strengths and limitations of current diagnostic assays, emphasizing the danger of isolated ILD misdiagnosis. Furthermore, we outline emerging and established biomarkers - including ferritin, Krebs von den Lungen-6 (KL-6), and monocyte/soluble Siglec-1 - that may support early risk stratification and disease monitoring, highlighting the prognostic value of dynamic autoantibody trajectories. To address the profound morbidity associated with this condition, we provide an updated, phenotype-driven, multi-phase therapeutic algorithm. This framework integrates Janus kinase (JAK) inhibitors as an upfront alternative to conventional \"triple therapy\" in high-risk RP-ILD, while addressing critical rescue interventions including targeted therapeutic switching (e.g., anifrolumab), plasma exchange (PLEX), and extracorporeal membrane oxygenation (ECMO). We also highlight the importance of non-invasive respiratory support strategies to prevent ventilation-associated complications, alongside vigilant infection surveillance and appropriate antimicrobial prophylaxis, particularly against Pneumocystis jirovecii. Finally, we explore precision medicine frontiers, including the promising application of CD19-targeted chimeric antigen receptor (CAR) T-cell therapy in extremely refractory cases, underscoring the urgent need for biomarker-guided international collaborative trials.",
+        "source": "PubMed",
+        "doi": "10.1016/j.autrev.2026.104273",
+        "keyword": "NK cell therapy",
+        "title_ja": "皮肌炎を超えて：抗MDA5症候群の拡大する臨床的・生物学的スペクトラム",
+        "summary_ja": "抗MDA5自己抗体は皮膚筋炎の一亜型とされるが、近年の知見はその枠組みを超える。本レビューは、先天免疫異常、I型インターフェロン過剰産生、NK細胞機能障害、マクロファージ関連炎症を病態の中心とし、急速進行性間質性肺疾患（RP-ILD）、皮膚血管障害、マクロファージ活性化症候群（MAS）を含む多様な臨床像を示す。著者らは「抗MDA5症候群」という独立した概念を提唱し、診断法の限界やILO単独誤診の危険性を指摘する。フェリチン、KL-6、単球/soluble Siglec-1などのバイオマーカーと自己抗体動態の予後価値を論じ、JAK阻害薬を軸とする多相治療アルゴリズム、anifrolumab、血漿交換、ECMO、非侵襲的呼吸管理、感染予防、CD19標的CAR-T療法の可能性まで包括的に概説する。"
+      },
+      {
+        "title": "Mass-spectrometry-based FACS-proteomics for functional immune phenotyping of peripheral blood mononuclear cell subsets.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198527/",
+        "abstract": "Peripheral blood mononuclear cells are widely used for immune monitoring, but proteomic analysis of defined immune subsets remains challenging because of limited sample input and analytical sensitivity. Here, we establish a scalable workflow that combines fluorescence-activated cell sorting with automated low-input mass spectrometry proteomics for quantitative profiling of T cells, B cells, natural killer cells, and monocytes. Using as few as 20,000 lymphocytes or 6,500 monocytes, the method reproducibly quantified more than 5,000 proteins per subset, while fluorescence-activated cell sorting improved lineage specificity compared with magnetic sorting. Applied to melanoma patient samples collected during immune checkpoint inhibitor therapy, the workflow revealed treatment-associated proteome remodeling in effector memory T cells. An adapted ultra-sensitive workflow further enabled profiling of rare B cell subsets from 2,000 cells. This approach provides a practical platform for functional immune phenotyping, biomarker discovery, and longitudinal translational studies.",
+        "source": "PubMed",
+        "doi": "10.1016/j.crmeth.2026.101694",
+        "keyword": "NK cell therapy",
+        "title_ja": "末梢血単核細胞サブセットの機能的な免疫表現型解析のための質量分析ベースFACSプロテオミクス",
+        "summary_ja": "末梢血単核細胞は免疫モニタリングに広く用いられるが、限られたサンプル量と分析感度のため、定義された免疫サブセットのプロテオーム解析は困難である。本研究では、蛍光活性化セルソーティング（FACS）と自動化低入力質量分析プロテオミクスを組み合わせ、T細胞、B細胞、ナチュラルキラー細胞、単球を定量的にプロファイリングするスケーラブルなワークフローを確立した。わずか20,000個のリンパ球または6,500個の単球を用いて、各サブセットで5,000以上のタンパク質を再現性よく定量し、FACSは磁気ソーティングと比較して系統特異性を向上させた。免疫チェックポイント阻害剤治療中に採取したメラノーマ患者サンプルに適用し、エフェクターメモリーT細胞における治療関連プロテオームリモデリングを明らかにした。さらに適応した超高感度ワークフローにより、2,000個の細胞から希少B細胞サブセットのプロファイリングが可"
+      },
+      {
+        "title": "Obesity drives anti-PD-1 resistance in non-small cell lung cancer through CH25H-AMPKα-mediated M2 polarization and oxidative metabolic rewiring of tumor-associated macrophages.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118815/",
+        "abstract": "Obesity is a prevalent metabolic disorder that promotes tumor proliferation, invasion and immune escape and correlates with poor prognosis of non-small-cell lung cancer (NSCLC). How obesity drives NSCLC progression remains unclear. This study aimed to elucidate whether obesity-triggered CH25H-AMPKα signaling rewires macrophage metabolism to drive immune checkpoint-dependent tumor immune escape. We also explored whether blocking CH25H improves anti-PD-1 efficacy in obese-related NSCLC.",
+        "source": "PubMed",
+        "doi": "10.1016/j.neo.2026.101423",
+        "keyword": "NK cell therapy",
+        "title_ja": "肥満はCH25H-AMPKαを介したM2極性化および腫瘍関連マクロファージの酸化代謝リワイヤリングを通じて、非小細胞肺がんにおける抗PD-1耐性を促進する。",
+        "summary_ja": "肥満はNSCLCの予後不良と相関し、腫瘍増殖・浸潤・免疫逃避を促進するが、その機序は不明である。本研究は、肥満が誘導するCH25H-AMPKαシグナルがマクロファージの代謝を再配線し、免疫チェックポイント依存性の腫瘍免疫逃避を駆動するかを解明することを目的とした。また、CH25H阻害が肥満関連NSCLCにおける抗PD-1療法の有効性を改善するかも検討した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203697/",
+        "abstract": "Solid tumors evade adoptive T cell therapies through heterogeneous antigen expression, antigen loss, and impaired human leukocyte antigen (HLA)-dependent recognition. To address these escape mechanisms, we developed an off-the-shelf T cell platform designed to preserve tumor control despite these escape routes. Cord blood hematopoietic stem and progenitor cells (HSPCs) were engineered to coexpress a New York esophageal squamous cell carcinoma 1 (NY-ESO-1)-specific T cell receptor (TCR) and a mesothelin-targeting chimeric antigen receptor (CAR) and then differentiated through a 6-wk feeder-free process into allogeneic TCR/CAR dual-engineered T (",
+        "source": "PubMed",
+        "doi": "10.1073/pnas.2629072123",
+        "keyword": "NK cell therapy",
+        "title_ja": "TCR/CARデュアルエンジニアリングにより幹細胞由来同種異系T細胞を開発し、固形腫瘍における免疫回避を克服する",
+        "summary_ja": "固形腫瘍は抗原発現の不均一性、抗原喪失、HLA依存性認識の障害により養子T細胞療法から逃避する。この逃避機構に対処するため、我々は腫瘍制御を維持する既製T細胞プラットフォームを開発した。臍帯血造血幹・前駆細胞（HSPC）にNY-ESO-1特異的TCRとメソテリン標的CARを共発現させ、6週間のフィーダー不要プロセスで同種異系TCR/CAR二重改変T細胞へ分化させた。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Potential of Exosomal ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43204660/",
+        "abstract": "Anti-VEGF therapy is the standard of care for neovascular age-related macular degeneration (nAMD); however, treatment response varies considerably among patients, highlighting the need for biomarkers that may predict therapeutic response. This study aimed to evaluate the biomarker potential of circulating exo-RNAs (exosomal RNAs) by assessing plasma-derived exo-RNA profiles before and after intravitreal bevacizumab treatment in 41 patients with nAMD.",
+        "source": "PubMed",
+        "doi": "10.1080/02713683.2026.2776532",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームの可能性",
+        "summary_ja": "抗VEGF療法は滲出型加齢黄斑変性（nAMD）の標準治療だが、治療反応には患者間で大きなばらつきがあり、治療反応を予測するバイオマーカーが求められている。本研究は、nAMD患者41例を対象に、硝子体内ベバシズマブ治療前後における血漿由来exo-RNA（エクソソームRNA）プロファイルを評価し、循環exo-RNAのバイオマーカーとしての可能性を検討することを目的とした。"
+      },
+      {
+        "title": "I-BiOBr@HOF-101 Heterojunction-Engineered Photoelectrochemical Platform for Exosome Profiling toward Machine-Learning-Guided Prostate Cancer Diagnosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43202514/",
+        "abstract": "Tumor-derived exosomes provide molecular information beyond serum prostate-specific antigen (PSA), offering opportunities for noninvasive prostate cancer (PCa) diagnosis and benign-malignant differentiation. Herein, we reported a cathodic photoelectrochemical (PEC) biosensing platform built on a newly designed iodine-doped BiOBr/hydrogen-bonded organic framework heterostructure (I-BiOBr@HOF-101) for dual-biomarker recognition of PCa-derived exosomes. Iodine doping and HOF-101 integration cooperatively regulated the electronic structure of BiOBr, promoted charge separation, and enhanced cathodic photocurrent generation. Molecular orbital analysis and theoretical calculations further revealed the interfacial electronic coupling and charge-transfer pathway responsible for the improved PEC performance. On this photoactive interface, Fe3O4@NH2-MIL-88B@Apt was used for magnetic capture of CD81-positive exosomes, while the Au@Ag nanoparticle-engineered DNAzyme probe enabled PSA-specific recognition and catalytic signal amplification, forming a sandwich-type dual-recognition architecture. The resulting biosensor achieved sensitive exosome detection over 10-109 particles/mL with a detection limit of 7.68 particles/mL. Furthermore, elaborate machine-learning analysis of PEC responses enabled effective binary discrimination of serum samples from 35 PCa patients vs a combined non-PCa group comprising patients with benign prostatic hyperplasia and healthy controls, with an apparent AUC of 0.987 and a cross-validated AUC of 0.9818, highlighting the translational potential utility of this material-driven exosome profiling strategy in PCa-related clinical screening after validation in larger multicenter cohorts.",
+        "source": "PubMed",
+        "doi": "10.1021/acssensors.6c04715",
+        "keyword": "Exosomes",
+        "title_ja": "I-BiOBr@HOF-101ヘテロ接合工学に基づく光電気化学プラットフォームによるエクソソームプロファイリングと機械学習誘導前立腺がん診断",
+        "summary_ja": "腫瘍由来エクソソームは血清PSAを超える分子情報を提供し、前立腺癌（PCa）の非侵襲的診断と良性・悪性鑑別に有用である。本研究では、ヨウ素ドープBiOBr/水素結合性有機フレームワークヘテロ構造（I-BiOBr@HOF-101）を基盤とするカソード型光電気化学（PEC）バイオセンシングプラットフォームを開発し、PCa由来エクソソームの二重バイオマーカー認識を実現した。ヨウ素ドープとHOF-101の統合によりBiOBrの電子構造が制御され、電荷分離促進とカソード光電流増強が達成された。分子軌道解析と理論計算により界面電子カップリングと電荷移動経路が解明された。Fe3O4@NH2-MIL-88B@AptでCD81陽性エクソソームを磁気捕捉し、Au@Agナノ粒子修飾DNAzymeプローブでPSA特異的認識と触媒信号増幅を行い、サンドイッチ型二重認識構造を形成した。検出範囲10–10⁹ parti"
+      },
+      {
+        "title": "Entamoeba histolytica contact with colonic-like goblet cells stimulate the alarmin HMGB1 by secretory autophagy in innate immunity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198636/",
+        "abstract": "Entamoeba histolytica (Eh) is a protozoan parasite that cause the disease amoebiasis resulting in 10",
+        "source": "PubMed",
+        "doi": "10.1016/j.mucimm.2026.100442",
+        "keyword": "Exosomes",
+        "title_ja": "赤痢アメーバが大腸様杯細胞に接触すると、自然免疫において分泌性オートファジーを介してアラーミンHMGB1を刺激する。",
+        "summary_ja": "赤痢アメーバ（Entamoeba histolytica, Eh）はアメーバ症を引き起こす原虫寄生虫である。本研究では、Ehが大腸様杯細胞（colonic-like goblet cells）に接触することで、自然免疫において分泌型オートファジー（secretory autophagy）を介してアラーミンHMGB1の放出が刺激されることを示した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Stem cell research in systemic lupus erythematosus and lupus nephritis: A bibliometric analysis, 1999-2025.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203329/",
+        "abstract": "ObjectivesStem cell-based interventions are being investigated for their potential to modulate immune responses and promote tissue repair in systemic lupus erythematosus (SLE) and lupus nephritis (LN). However, the global development, intellectual structure, and emerging priorities of this field remain incompletely characterized. We aimed to map publication trends, international collaboration, knowledge structure, and thematic evolution in stem cell-related research on SLE/LN from 1999 to 2025.MethodsWe searched the Web of Science Core Collection and Scopus on 17 August 2026 for English-language articles and reviews published from 1999 through 2025. The search strategy covered SLE/LN and stem cell-related concepts, including mesenchymal stem/stromal cells, hematopoietic stem cell transplantation, exosomes, and extracellular vesicles. After screening and removal of duplicate records, 1,386 unique records were retained for the primary bibliometric analysis. VOSviewer, CiteSpace, and bibliometrix were used to analyze publication trends, collaboration networks, co-citation patterns, keyword co-occurrence, thematic clusters, and temporal evolution.ResultsAnnual publication output increased from 11 publications in 1999 to 118 in 2025. The publication trajectory comprised three phases: exploratory (1999-2008), steady growth (2009-2018), and accelerated development (2019-2025). China produced the most publications, whereas the United States served as the central hub of international collaboration; together, these countries formed a dual-core collaboration structure. Research emphasis shifted from transplantation-oriented studies, particularly hematopoietic stem cell transplantation, toward mesenchymal stem/stromal cell-mediated immunomodulation, extracellular vesicle biology, and renal injury-related mechanisms. Recent hotspots included extracellular vesicles, type I interferon signaling, B-cell regulation, inflammatory microenvironment remodeling, and translational research. The journal dual-map overlay showed citation pathways linking clinical rheumatology with molecular biology, immunology, and regenerative medicine.ConclusionsStem cell-related research in SLE/LN has evolved from transplantation-focused studies toward mesenchymal stem/stromal cell-mediated immunomodulation and cell-free extracellular vesicle approaches. Priorities for clinical translation include standardizing extracellular vesicle nomenclature, characterization, and manufacturing; conducting mechanism-oriented studies of mesenchymal stem/stromal cells; and undertaking multicenter prospective trials using harmonized renal response criteria, steroid-sparing outcomes, and long-term safety follow-up. These findings provide a framework for research prioritization rather than evidence of comparative clinical efficacy.",
+        "source": "PubMed",
+        "doi": "10.1177/09612033261518854",
+        "keyword": "Exosomes",
+        "title_ja": "全身性エリテマトーデスおよびループス腎炎における幹細胞研究：1999年から2025年までの計量書誌学的分析",
+        "summary_ja": "本分析は1999～2025年のSLE/LNにおける幹細胞研究の計量書誌学的解析である。Web of ScienceとScopusから1,386件を抽出し、VOSviewer等で解析した。年間論文数は11件から118件に増加し、探索期（1999-2008）、安定期（2009-2018）、加速期（2019-2025）の3段階を経た。中国が最多出版国、米国が国際協力の中心で二極構造を形成。研究重点は造血幹細胞移植から間葉系幹/間質細胞による免疫調節、細胞外小胞生物学、腎障害機構へ移行し、近年はI型インターフェロンシグナル、B細胞制御、炎症微小環境リモデリング、トランスレーショナル研究が注目される。臨床応用には細胞外小胞の標準化、間葉系細胞の機序研究、多施設前向き試験が課題である。"
+      },
+      {
+        "title": "Exosome-loaded dissolving hyaluronic acid microneedle system for enhanced transdermal delivery and wound healing.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43202842/",
+        "abstract": "Exosomes hold considerable promise for wound healing owing to their intrinsic pro-angiogenic, immunomodulatory, and regenerative activities. However, their therapeutic translation is severely limited by the stratum corneum barrier, as well as the inherent instability and rapid degradation of exosomes. To address these challenges, we developed an exosome-loaded dissolving microneedle system (Exo-MNs) using hyaluronic acid as the matrix, fabricated ",
+        "source": "PubMed",
+        "doi": "10.1039/d6bm01440b",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム搭載溶解性ヒアルロン酸マイクロニードルシステムによる経皮デリバリーの促進と創傷治癒の向上",
+        "summary_ja": "エクソソームは血管新生促進・免疫調節・再生作用を持ち創傷治癒に有望だが、角質層バリアや不安定性・急速分解が治療応用を制限する。そこで著者らはヒアルロン酸を基質とするエクソソーム搭載溶解性マイクロニードルシステム（Exo-MNs）を開発した。"
+      },
+      {
+        "title": "Harnessing the regenerative potential of mesenchymal stromal cell-derived exosomes for corneal wound healing: From biological basis to clinical translation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43202778/",
+        "abstract": "Corneal wounds caused by trauma, chemical burns, and infectious or inflammatory insults may progress to stromal opacity and vision loss when healing is dysregulated. This review summarizes current evidence on mesenchymal stromal cell-derived exosomes (MSC-Exos) for corneal wound healing. Preclinical studies suggest that MSC-Exos can modulate inflammation, support epithelial migration and proliferation, and attenuate fibrotic and angiogenic responses. Exosomes from the bone marrow, adipose tissue, umbilical cord, and corneal stromal MSCs show source-dependent differences in molecular cargo and biological activity, although direct comparative evidence remains limited. Across experimental corneal injury and dry eye models, MSC-Exos have been associated with enhanced epithelial healing and improved corneal clarity. Human evidence remains limited to early exploratory investigations. Biomaterial-assisted delivery may improve ocular surface retention and stability. Further clinical translation requires standardized manufacturing and characterization, optimized dosing, controlled clinical studies, long-term safety assessment, and clear regulatory frameworks.",
+        "source": "PubMed",
+        "doi": "10.4103/IJO.IJO_263_26",
+        "keyword": "Exosomes",
+        "title_ja": "間葉系間質細胞由来エクソソームの再生能を活用した角膜創傷治癒：生物学的基盤から臨床応用まで",
+        "summary_ja": "本レビューは、外傷・化学熱傷・感染・炎症による角膜創傷の治癒不全が間質混濁や視力喪失に至る問題に対し、間葉系間質細胞由来エクソソーム（MSC-Exos）の治癒可能性を生物学的基盤から臨床応用まで概説する。前臨床研究では、MSC-Exosが炎症を調節し、上皮細胞の遊走・増殖を支持し、線維化・血管新生反応を減弱することが示唆されている。骨髄・脂肪組織・臍帯・角膜間質由来MSCのエクソソームは分子カーゴと生物活性に由来依存性の差異を示すが、直接比較のエビデンスは限定的である。角膜損傷・ドライアイモデルでは上皮治癒促進と角膜透明性改善が報告されるが、ヒトでのエビデンスは初期探索的研究に留まる。生体材料支援デリバリーは眼表面滞留性・安定性を改善し得る。臨床応用には標準化製造・特性評価、至適投与量、対照臨床試験、長期安全性評価、明確な規制枠組みが必要である。"
+      },
+      {
+        "title": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43201872/",
+        "abstract": "This study aimed to investigate the biological functions of plant-derived extracellular vesicles (PDEVs) isolated from ",
+        "source": "PubMed",
+        "doi": "10.1016/j.reth.2026.101223",
+        "keyword": "Exosomes",
+        "title_ja": null,
+        "summary_ja": "提供された内容が「This study aimed to investigate the biological functions of plant-derived extracellular vesicles (PDEVs) isolated from」で途切れており、論文の全文や結論が含まれていません。この断片のみでは、研究の目的（植物由来細胞外小胞PDEVsの生物学的機能の解明）しか読み取れず、対象植物・手法・結果・結論が不明なため、400文字以内の要約を作成できません。タイトルも「None」となっています。恐れ入りますが、論文の全文または要旨（Abstract）全体をご提供いただけますか。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Small extracellular vesicles in cancer radiotherapy: radiation-specific biology, biomarkers and therapeutic engineering.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43203129/",
+        "abstract": "To examine how radiation exposure shapes the release, cargo, and function of extracellular vesicles (EVs), with an emphasis on small EVs (sEVs), and to assess the implications for biomarkers and therapeutic engineering.",
+        "source": "PubMed",
+        "doi": "10.1080/09553002.2026.2774860",
+        "keyword": "sEVs",
+        "title_ja": "がん放射線治療における小型細胞外小胞：放射線特異的な生物学、バイオマーカー、治療工学",
+        "summary_ja": "本論文は、放射線照射が細胞外小胞（EV）、特にsmall EVs（sEVs）の放出・積荷・機能をどう変化させるかを検討し、バイオマーカーおよび治療工学への意義を評価したものである。放射線特異的なsEV生物学を整理し、放射線応答の指標としての可能性と、治療応用に向けた工学的設計の展望を示している。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "HucMSC-derived sEV-associated miR-375-3p drives potential endocrine precursor differentiation to islets via Hippo/YAP1 in diabetic mice.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43197865/",
+        "abstract": "Cell-based therapies for β cell restoration face significant translational hurdles regarding safety, immune rejection, and scalability. Although mesenchymal stem cell (MSC)-derived small extracellular vesicles (sEVs) represent a promising cell-free alternative, their capacity and underlying mechanisms in stimulating endogenous islet repair remain poorly defined. Here, we demonstrate that human umbilical cord MSC (Huc-MSC)-derived sEVs effectively ameliorate hyperglycemia and preserve islet structural integrity in diabetic mice, fostering an environment permissive for β cell recovery. Single-nucleus transcriptomic profiling reveals a transitional continuum from ",
+        "source": "PubMed",
+        "doi": "10.1126/sciadv.aei7580",
+        "keyword": "sEVs",
+        "title_ja": "糖尿病マウスにおいて、HucMSC由来sEV関連miR-375-3pがHippo/YAP1を介して内分泌前駆細胞の膵島への分化を促進する。",
+        "summary_ja": "HucMSC由来sEVは、糖尿病マウスの高血糖を改善し膵島構造を保持することでβ細胞回復を促す環境を形成する。単一核トランスクリプトーム解析により、内分泌前駆細胞から膵島への分化連続性が明らかとなり、sEV関連miR-375-3pがHippo/YAP1を介してこの分化を駆動することが示された。MSC由来sEVは安全性・免疫拒絶・スケーラビリティの課題を回避しうる細胞フリー療法として有望だが、内因性膵島修復を促す能力と機序は未解明であった。本研究はその機序解明と治療可能性を示す。"
+      },
+      {
+        "title": "Intracellular trafficking governs membrane scaffold performance in small extracellular vesicle engineering.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43071529/",
+        "abstract": "Small extracellular vesicles (sEVs) are emerging as versatile platforms for molecular imaging, targeted delivery, and nanotheranostics. Although membrane scaffolds can facilitate cargo loading into sEVs, scaffold selection remains largely empirical, and the role of intracellular trafficking in cargo incorporation is poorly understood. Here, we combine live-cell molecular imaging with quantitative vesicle analysis to establish a trafficking-guided framework for sEV engineering. Using an imaging-validated genetic toolkit, we systematically compare representative scaffold classes, including CD63, Lamp2B, VSVG, peptide-based lipid anchors (ACY, FAR, GPI), and the lipid-binding domain C1C2. Distinct scaffolds engage different intracellular trafficking pathways, resulting in substantial differences in cargo incorporation. VSVG, ACY, and FAR efficiently traffic through endosomal pathways and support robust, stable cargo loading, whereas CD63, Lamp2B, GPI, and C1C2 exhibit limited vesicle association and, in some cases, preferential release of soluble cargo. Scaffold incorporation does not alter sEV size, morphology, surface charge, or marker expression, indicating that trafficking efficiency is the primary determinant of scaffold performance. Together, these results identify intracellular trafficking as a primary determinant of scaffold performance and establish an imaging-guided framework for the rational design of sEV-based nanoplatforms for both fundamental and translational applications.",
+        "source": "PubMed",
+        "doi": "10.1039/d6nr02768g",
+        "keyword": "sEVs",
+        "title_ja": "細胞内輸送が小細胞外小胞工学における膜足場の性能を左右する。",
+        "summary_ja": "本論文は、small extracellular vesicles（sEVs）の膜スキャフォールド選定における細胞内トラフィッキングの重要性を明らかにした。ライブセル分子イメージングと定量的小胞解析を組み合わせ、CD63、Lamp2B、VSVG、ペプチド系脂質アンカー（ACY、FAR、GPI）、脂質結合ドメインC1C2を比較。各スキャフォールドは異なる細胞内トラフィッキング経路を利用し、カーゴ搭載効率に大きな差が生じた。VSVG、ACY、FARはendosomal経路を効率的に通過し、堅牢で安定なカーゴ搭載を示した一方、CD63、Lamp2B、GPI、C1C2は小胞会合が限定的で、可溶性カーゴの優先的放出も認められた。スキャフォールド導入はsEVのサイズ、形態、表面電荷、マーカー発現を変化させず、トラフィッキング効率が性能の主要決定因子であることを示した。以上より、細胞内トラフィッキングを"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "1. **sEVバイオセンサーによるCRC血清診断**：PEDOTベース電気化学センサーで患者間変動・マトリックス干渉を低減。大腸がんの非侵襲的リキッドバイオプシー実用化へ前進。\n2. **Menin阻害とCAR療法併用**：Menin阻害がCLEC12A発現を誘導しAMLのCAR感受性を高める。KMT2A-r/NPM1mut AMLへの併用戦略として有望。\n3. **抗MDA5症候群の概念拡張**：NK細胞機能障害・I型IFN過剰など先天免疫異常を中心に、RP-ILDなど多臓器病変へ枠組みが拡大。早期診断・層別化が課題。\n4. **エクソソーム診断・治療工学**：前立腺癌の機械学習支援PEC診断、nAMDの治療反応予測バイオマーカー、放射線特異的sEV生物学など、診断と治療応用が同時に進展。\n5. **MSC-Exo/マイクロニードル再生医療**：角膜創傷や皮膚創傷へのMSC-Exo徐放システムが前臨床で有効。安定性・角質バリア克服が臨床実装の鍵。"
+}

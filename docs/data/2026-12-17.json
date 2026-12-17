@@ -1,0 +1,145 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Chronic Suboptimal Hydration Disrupts Kidney-Adrenal-Heart Interorgan Communication and Accelerates Cardiorenal Aging via RAAS Activation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43197929/",
+        "abstract": "Adequate hydration is essential for physiological homeostasis, and epidemiological studies find chronic suboptimal hydration is a risk factor for human age-associated pathology. Here, we used middle-aged mice to study how chronic dehydration accelerates the onset of cardiorenal dysfunction. The dehydration protocol significantly increased urinary and plasma osmolality, activated the renin-angiotensin-aldosterone system (RAAS), elevated blood pressure and induced age-associated phenotypes in the heart and kidney, including fibrosis, cellular senescence, proteinuria, impaired cardiac function, and histopathology. The dehydration disturbed interorgan communication by increasing circulating aldosterone, while decreasing levels of soluble klotho (sKL). The water restriction promoted cellular senescence within the adrenal cortex, expanded CYP11B2-positive aldosterone-producing cell clusters and increased the aldosterone-to-renin ratio, a feature of partially autonomous aldosteronism. Notably, pharmacologic inhibition of RAAS with the renin inhibitor aliskiren or the mineralocorticoid receptor antagonist eplerenone ameliorated the impact of dehydration on tissue fibrosis, cellular senescence, and endocrine dysregulation. We propose that suboptimal hydration in humans in the course of aging may activate RAAS and induce partially autonomous aldosteronism that could accelerate age-associated cardio-renal-adrenal pathology. Targeting RAAS signaling may represent a pragmatic therapeutic strategy to mitigate organ injury associated with chronic insufficient hydration in aging humans.",
+        "source": "PubMed",
+        "doi": "10.1042/CS20261487",
+        "keyword": "Klotho",
+        "title_ja": "慢性的な水分不足は腎臓・副腎・心臓間の臓器連関を破綻させ、RAAS活性化を介して心腎老化を加速させる。",
+        "summary_ja": "中年マウスを用い、慢性脱水が心腎機能障害を加速する機序を検討した。脱水プロトコルは尿・血漿浸透圧を有意に上昇させ、RAASを活性化し、血圧上昇と心腎の加齢関連表現型（線維化、細胞老化、蛋白尿、心機能障害、組織病理学的変化）を誘導した。脱水は循環アルドステロン増加と可溶性klotho（sKL）低下により臓器間コミュニケーションを障害した。水分制限は副腎皮質の細胞老化を促進し、CYP11B2陽性アルドステロン産生細胞クラスターを拡大、アルドステロン/レニン比を増加させ、部分的自律性アルドステロン症の特徴を示した。レニン阻害薬アリスキレンまたはミネラルコルチコイド受容体拮抗薬エプレレノンによるRAAS薬理学的阻害は、脱水による組織線維化、細胞老化、内分泌異常を改善した。加齢に伴う不十分な水分摂取はRAAS活性化と部分的自律性アルドステロン症を介し心腎副腎病態を加速する可能性があり、RAAS標的化"
+      },
+      {
+        "title": "Sestrin2 Modulates FGF21‑mediated Metabolic Responses in Brown Adipose Tissue.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43194524/",
+        "abstract": "Fibroblast growth factor 21 (FGF21) promotes energy metabolism via activation of adenosine monophosphate-activated protein kinase (AMPK) signaling. Sestrin2 (SESN2) functions as an intracellular regulator of AMPK phosphorylation. Therefore, we evaluated the role of SESN2 as a downstream regulator of FGF21-mediated signaling in adipose tissue.",
+        "source": "PubMed",
+        "doi": "10.4093/dmj.2025.1111",
+        "keyword": "Klotho",
+        "title_ja": "セストリン2は褐色脂肪組織におけるFGF21媒介性の代謝応答を調節する。",
+        "summary_ja": "FGF21はAMPKシグナル活性化を介してエネルギー代謝を促進する。SESN2はAMPKリン酸化の細胞内調節因子として機能するため、研究では脂肪組織におけるFGF21媒介シグナルの下流調節因子としてのSESN2の役割を評価した。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Quantification of chimeric antigen receptor modified T-cell potency and proliferation using a high-throughput benchtop image cytometry assay.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43084861/",
+        "abstract": "Chimeric antigen receptor modified T-cell (CAR-T) therapy has transformed the treatment of a subset of hematologic malignancies, driving the development of CAR-T products that require robust potency and functional assays. Existing chromium-51, bioluminescence, impedance and flow cytometry assays are either costly, laborious, potentially hazardous and/or lack multiplexing capability.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jcyt.2026.102997",
+        "keyword": "NK cell therapy",
+        "title_ja": "ハイスループットベンチトップイメージサイトメトリーアッセイを用いたキメラ抗原受容体修飾T細胞の効力および増殖の定量化。",
+        "summary_ja": "本論文は、CAR-T療法製品に求められる効力・機能評価の課題に対し、高通量ベンチトップイメージサイトメトリー法を用いたCAR-T細胞の効力と増殖の定量化を提案する。既存のクロム-51、生物発光、インピーダンス、フローサイトメトリー法は、高コスト、煩雑、危険性、多重化不能などの限界を持つ。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Exploring the potential of p21/CDKN1A-based approaches to mitigate aging and senescence-associated diseases.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43195916/",
+        "abstract": "Since its discovery in 1993 as a cyclin-dependent kinase inhibitor and a transcriptional target of p53, the roles of p21",
+        "source": "PubMed",
+        "doi": "10.70401/geromedicine.2026.0049",
+        "keyword": "Exosomes",
+        "title_ja": "加齢および老化関連疾患を軽減するためのp21/CDKN1Aに基づくアプローチの可能性を探る。",
+        "summary_ja": "p21/CDKN1Aは1993年にサイクリン依存性キナーゼ阻害因子かつp53の転写標的として発見されて以来、細胞周期停止や老化誘導に働く一方、DNA修復や抗アポトーシスなど多面的機能を持つことが明らかになった。本論文は、p21が老化細胞の蓄積や加齢関連疾患に及ぼす影響を整理し、p21を標的とした老化軽減・疾患治療の可能性を検討している。p21の一時的発現は組織修復に有益だが、持続的発現は老化関連分泌表現型（SASP）や線維化を促進しうるため、その動態制御が重要と論じている。"
+      },
+      {
+        "title": "Tumor-Associated Neutrophil ExosomalmiR-10526-3p Promotes Gastric Cancer Chemoresistance via Lactylation and Autophagy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43194666/",
+        "abstract": "Tumor-associated neutrophils (TANs) are implicated in gastric cancer progression, but whether TAN-derived exosomes transmit metabolic programs that promote chemoresistance remains unclear. This study aimed to define the role and mechanism of N2-like TAN-derived exosomes in gastric cancer chemoresistance.",
+        "source": "PubMed",
+        "doi": "10.1111/jgh.70916",
+        "keyword": "Exosomes",
+        "title_ja": "腫瘍関連好中球エクソソームmiR-10526-3pは乳酸化とオートファジーを介して胃癌の化学療法抵抗性を促進する。",
+        "summary_ja": "腫瘍関連好中球（TANs）は胃癌の進展に関与するが、TAN由来エクソソームが化学療法抵抗性を促進する代謝プログラムを伝達するかは不明であった。本研究はN2様TAN由来エクソソームの胃癌化学療法抵抗性における役割と機序を解明することを目的とした。"
+      },
+      {
+        "title": "Exosomes Derived From Insulin-Producing Cells Attenuate Oxidative Stress, Histological Damage, and Inflammation While Improving Insulin and Glucose Levels in a Diabetic Rat Model: A Comparative Study With Cell Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43189054/",
+        "abstract": "This study aimed to evaluate a novel strategy-exosome therapy-and compare it with cell therapy for treating Type 1 diabetes mellitus (T1DM) in a rat model. Twenty-four male Wistar rats were assigned to four groups: healthy control, diabetic control, insulin-producing cell progenitors (IPCs) treatment, and exosomes derived from IPCs (Exo-IPCs). Exo-IPCs were administered intravenously to diabetic rats across three consecutive treatment periods at a concentration of 150 μg/mL. IPCs were delivered as a single intraperitoneal dose of 106 cells per kilogram body weight. Over 8 weeks, body weight and blood glucose were monitored weekly. At study completion, blood insulin levels and serum parameters were measured, and pancreatic tissues were collected for histopathological analysis. Blood glucose decreased significantly in the Exo-IPCs group during the early weeks (to 157 mg/dL) but rose again from week 4 to week 8, remaining lower than in the diabetic control group. In contrast, IPC-treated rats showed a continuous, significant glucose reduction, reaching 183 mg/dL at week 8. Body weight increased significantly in both treated groups compared with diabetic controls. Exosome therapy significantly increased SOD, CAT, and GPX while reducing IL-6, IL-1β, and TNF-α and elevating IL-10 in diabetic rats, outperforming IPCs treatment. Insulin levels were significantly elevated in both treated groups, with a greater increase in IPCs. Histology showed improved pancreatic tissue and increased size and number of Langerhans islets in both groups. Overall, exosome therapy shows strong potential, but further studies in additional preclinical models are needed to confirm outcomes and clinical effectiveness.",
+        "source": "PubMed",
+        "doi": "10.1096/fj.202604526",
+        "keyword": "Exosomes",
+        "title_ja": "インスリン産生細胞由来エクソソームは、糖尿病ラットモデルにおいて酸化ストレス、組織学的損傷、炎症を軽減しつつインスリンおよびグルコースレベルを改善する：細胞療法との比較研究",
+        "summary_ja": "本研究は1型糖尿病ラットモデルにおいて、膵島産生細胞由来エクソソーム（Exo-IPCs）療法を細胞療法（IPCs）と比較検討した。糖尿病ラットにExo-IPCsを150 μg/mLで3回静脈内投与、IPCsは106 cells/kgを単回腹腔内投与した。Exo-IPCs群では早期に血糖が157 mg/dLまで有意に低下したが、4〜8週で再上昇し、糖尿病対照群より低値にとどまった。IPCs群では血糖が持続的に低下し8週で183 mg/dLに達した。両治療群で体重増加を認めた。Exo-IPCs群はSOD・CAT・GPXを有意に増加させ、IL-6・IL-1β・TNF-αを低下、IL-10を上昇させ、IPCs群を上回った。インスリン値は両群で上昇し、IPCs群でより高値であった。組織学的には両群で膵組織の改善とランゲルハンス島の増大・増数を認めた。Exo-IPCs療法は有望だが、追加の前臨床モデル"
+      },
+      {
+        "title": "Impact of microRNAs on tumor-associated factors and signaling pathways: Mechanisms and perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182325/",
+        "abstract": "Numerous studies have linked microRNAs (miRNAs), small, single-stranded regulatory RNAs, to various human cancers. As integrators of post-transcriptional control, miRNAs contribute to tumor initiation, progression, therapeutic response, and resistance. Owing to their capacity to function as either tumor-suppressive or oncogenic factors, miRNAs have become the focus of research as potential targets for cancer diagnosis and treatment. Studies have shown that miRNAs can regulate tumor formation by modulating the extracellular environment, exosomes, and competing endogenous RNAs. They also play a significant role in regulating energy metabolism, cell cycle, cell growth and invasion, apoptosis and autophagy, and the proliferation of tumor cells. Therefore, miRNAs have potential as targets for cancer therapy and can serve as novel biomarkers. In this review, we systematically synthesize the signaling pathways that regulate tumor formation via miRNAs. We summarize and critically appraise different well-known signaling pathways, JAK/STAT3, Wnt/β-catenin, PI3K/AKT, TGF-β, and MAPK, to comprehensively understand the occurrence and mechanism of tumor development as modulated by miRNAs.",
+        "source": "PubMed",
+        "doi": "10.1016/j.gendis.2026.102196",
+        "keyword": "Exosomes",
+        "title_ja": "マイクロRNAが腫瘍関連因子およびシグナル伝達経路に及ぼす影響：メカニズムと展望",
+        "summary_ja": "microRNA（miRNA）は一本鎖の小分子調節RNAであり、転写後制御の統合因子として腫瘍の発生・進展・治療応答・耐性に関与する。腫瘍抑制因子または癌遺伝子として機能し得るため、診断・治療標的として注目されている。miRNAは細胞外環境、エクソソーム、競合的内因性RNAを調節し、エネルギー代謝、細胞周期、増殖・浸潤、アポトーシス、オートファジーにも関与する。本レビューでは、JAK/STAT3、Wnt/β-catenin、PI3K/AKT、TGF-β、MAPKの主要シグナル伝達経路を体系的に統合し、miRNAによる腫瘍形成制御の機構を概説する。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Neuronal exosomes in Alzheimer's disease: bridging molecular pathology, biomarker development, and therapeutic translation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43197273/",
+        "abstract": "Alzheimer's disease (AD) is the most common neurodegenerative disorder and a leading cause of dementia worldwide, characterized by progressive cognitive decline, extracellular amyloid-β (Aβ) plaque deposition, intracellular tau neurofibrillary tangles (NFTs), Neuroinflammation, oxidative stress, and synaptic dysfunction. Despite advances in understanding AD pathology, effective disease-modifying therapies remain limited, highlighting the need for innovative diagnostic and therapeutic strategies. Neuronal exosomes are extracellular vesicles that mediate intercellular communication within the central nervous system. These vesicles transport diverse bioactive cargoes, including proteins, lipids, messenger RNAs, and microRNAs, thereby influencing neuronal homeostasis and disease progression. Growing evidence indicates that neuronal exosomes may contribute to AD pathogenesis by transferring pathogenic Aβ and tau species and modulating neuroinflammatory responses, oxidative stress, and synaptic dysfunction. Conversely, they may promote toxic protein clearance and deliver protective molecular cargo, underscoring their dual role in disease development. Importantly, neuronal exosomes can cross the blood-brain barrier (BBB) and retain disease-specific molecular signatures, making them promising candidates for minimally invasive biomarkers for early diagnosis, prognosis, and longitudinal disease monitoring. Furthermore, advances in Neuronal exosome engineering have highlighted their potential as targeted delivery vehicles for therapeutic agents, including small molecules, nucleic acids, and neuroprotective proteins. This review comprehensively summarizes biogenesis, molecular composition, pathological functions, diagnostic relevance, prognostic value, and therapeutic potentials of neuronal exosomes in AD. It also discusses current technical challenges and future research directions necessary for successful clinical translation. A deeper understanding of neuronal exosome biology may facilitate the development of next-generation biomarkers and innovative disease-modifying therapies for AD.",
+        "source": "PubMed",
+        "doi": "10.1007/s11033-026-13291-8",
+        "keyword": "Exosomes",
+        "title_ja": "アルツハイマー病における神経細胞エクソソーム：分子病理、バイオマーカー開発、治療応用の橋渡し",
+        "summary_ja": "アルツハイマー病（AD）は最も一般的な神経変性疾患で、Aβプラーク沈着、tau神経原線維変化、神経炎症、酸化ストレス、シナプス機能障害を特徴とする。神経細胞エクソソームは中枢神経系の細胞間コミュニケーションを媒介する細胞外小胞で、タンパク質・脂質・mRNA・microRNA等のカーゴを輸送し、神経恒常性や病態進行に影響する。AD病態では病原性Aβやtauの伝播、神経炎症・酸化ストレス・シナプス障害の調節に関与する一方、毒性タンパク質のクリアランスや保護的カーゴの送達も促す二重の役割を持つ。血液脳関門（BBB）を通過し疾患特異的分子シグネチャを保持するため、早期診断・予後・経過モニタリングの低侵襲バイオマーカーとして有望である。さらにエクソソーム工学の進展により、小分子・核酸・神経保護タンパク質等の標的送達担体としての治療応用も期待される。本レビューは神経細胞エクソソームの生合成、分子組成、"
+      },
+      {
+        "title": "Isolation of Extracellular Vesicles Derived from Sertoli Cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43179449/",
+        "abstract": "Sertoli cells (SCs) are pivotal components of the spermatogonial stem cell (SSC) niche, exerting critical regulatory roles in spermatogenesis and the maintenance of male reproductive fitness. Extracellular vesicles (EVs), most notably exosomes secreted by SCs, function as key intercellular mediators within the testicular microenvironment. Given their indispensable biological functions, the efficient isolation of SC-derived EVs-with concurrent removal of cellular debris and extraneous impurities-is a prerequisite for in-depth investigations into their functional mechanisms. In this chapter, we present a reliable and reproducible protocol for the isolation of EVs from primary cultures of porcine and murine SCs. Initially, we provide a comprehensive account of the optimal culture conditions for SCs, which are critical to maximizing EV quality and yield in subsequent isolation procedures. Subsequently, we delineate three distinct EV separation strategies: differential ultracentrifugation, a hybrid approach combining ultrafiltration with differential ultracentrifugation, and ultrafiltration coupled with kit-based precipitation. This standardized workflow enables the extraction of highly purified EVs suitable for downstream applications including proteomic profiling, RNA characterization, and functional assays.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5799-7_14",
+        "keyword": "Exosomes",
+        "title_ja": "セルトリ細胞由来の細胞外小胞の単離",
+        "summary_ja": "セルトリ細胞（SCs）は精子幹細胞（SSC）ニッチの重要な構成要素であり、精子形成と男性生殖機能の維持に重要な調節的役割を果たす。SCが分泌するエクソソームを含む細胞外小胞（EVs）は、精巣微小環境における重要な細胞間メディエーターとして機能する。その生物学的機能の重要性から、細胞破片や不純物を除去しつつSC由来EVsを効率的に単離することが機能メカニズムの詳細な研究の前提となる。本章では、ブタおよびマウスSCの初代培養からEVsを単離する信頼性が高く再現可能なプロトコルを提示する。まず、後続の単離過程におけるEVの品質と収量を最大化するために重要なSCの最適培養条件を包括的に説明する。次に、3つのEV分離戦略を詳述する：示差超遠心法、限外濾過と示差超遠心を組み合わせたハイブリッド法、および限外濾過とキットベース沈殿法の併用法である。この標準化ワークフローにより、プロテオミクス解析、RNA"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n1. **慢性脱水と心腎老化**：中年マウスで脱水がRAAS活性化を介し心腎線維化・細胞老化を加速。日常的な水分不足が臓器連関を断ち老化を促す可能性を示し、予防的介入の基盤となる。\n\n2. **TAN由来エクソソームと胃癌耐性**：腫瘍関連好中球のexosomal miR-10526-3pが乳酸化・オートファジーを介し化学療法抵抗性を促進。耐性克服の新標的として注目される。\n\n3. **糖尿病ラットでのIPC由来エクソソーム**：膵島産生細胞由来Exoが酸化ストレス・炎症を軽減し血糖改善。細胞療法と比較され、無細胞療法の実用化へ展望が開ける。\n\n4. **アルツハイマー病と神経エクソソーム**：Aβ・tau病理からバイオマーカー、治療応用まで橋渡しする役割を整理。早期診断と標的治療の両面で重要性が高い。\n\n5. **p21/CDKN1Aと老化制御**：細胞周期停止とDNA修復・抗アポトーシスの多面性を踏まえ、老化細胞除去への応用を検討。老化関連疾患への介入戦略として期待される。"
+}

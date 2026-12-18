@@ -1,0 +1,193 @@
+{
+  "A": {
+    "医学": [
+      {
+        "title": "Breast Cancer-Derived sEVs: From Tumor Progression to Brain Metastasis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205818/",
+        "abstract": "Brain metastasis is a major cause of morbidity and mortality in patients with breast cancer, particularly those with triple-negative breast cancer (TNBC) and human epidermal growth factor receptor 2 (HER2)-positive disease affecting approximately 20-40% of patients associated with limited treatment options and poor clinical outcomes. Metastasis development involves a multistep process in which circulating tumor cells cross the blood-brain barrier, interact with the brain microenvironment, and establish a permissive niche for metastatic colonization. Understanding the mechanisms underlying these events is essential for identifying biomarkers and therapeutic strategies to prevent or delay intracranial disease. Small extracellular vesicles (sEVs) are emerging as critical mediators of breast cancer-brain communication and metastatic progression. Through selectively packaged miRNAs, long non-coding RNAs, proteins, and lipids, sEVs influence blood-brain barrier integrity, brain endothelial function, and the activity of astrocytes, microglia, and other brain-resident cells. These interactions may facilitate blood-brain barrier remodeling, neurovascular niche formation, tumor cell survival, and metastatic outgrowth. Moreover, sEV cargo may reflect tumor characteristics and evolving metastatic potential, offering opportunities for non-invasive detection and monitoring of brain metastases. This review highlights the roles of sEVs in breast cancer brain metastasis, focusing on vesicle biogenesis and cargo selection, blood-brain barrier disruption, brain microenvironment reprogramming, and intracranial colonization. We evaluate emerging therapeutic strategies, including inhibition of vesicle biogenesis, blockade of uptake, cargo-directed neutralization, and engineered sEV delivery, and confer how standardization, single-EV analysis, spatial biology, and artificial intelligence may accelerate clinical translation.",
+        "source": "PubMed",
+        "doi": "10.1016/j.canlet.2026.219043",
+        "keyword": "Exosomes",
+        "matched_keywords": [
+          "Exosomes",
+          "sEVs"
+        ],
+        "title_ja": "乳がん由来のsEV：腫瘍進展から脳転移まで",
+        "summary_ja": "乳がん脳転移はTNBCやHER2陽性患者の20〜40%に生じ、治療選択肢が限られ予後不良である。転移は循環腫瘍細胞が血液脳関門（BBB）を越え、脳微小環境と相互作用して転移ニッチを形成する多段階過程である。small extracellular vesicles（sEVs）はmiRNA、長鎖非コードRNA、タンパク質、脂質を選択的に内包し、BBBの完全性や脳内皮機能、アストロサイト・ミクログリア等の活動を調節することで、BBBリモデリング、神経血管ニッチ形成、腫瘍細胞生存、転移性増殖を促進する。またsEV cargoは腫瘍特性や転移能を反映し、非侵襲的検出・モニタリングの可能性を持つ。本レビューはsEVの生合成とcargo選択、BBB破壊、脳微小環境再プログラミング、頭蓋内コロニー形成における役割を概説し、小胞生合成阻害、取り込み遮断、cargo標的中和、工学化sEV送達等の治療戦略と、標"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [
+      {
+        "title": "Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205579/",
+        "abstract": "Diagnostic tools and scoring systems not specifically validated in the context of critically ill patients often perform poorly in the intensive care unit (ICU) setting. This also applies to tests for heparin-induced thrombocytopenia (HIT).",
+        "source": "PubMed",
+        "doi": "10.1016/j.chest.2026.12.014",
+        "keyword": "PF4",
+        "title_ja": "重症患者におけるヘパリン誘発性血小板減少症の前向き診断評価：TORADI-HITアルゴリズムの性能",
+        "summary_ja": "ICU患者におけるHIT診断は、一般集団向けに検証された検査・スコアリングシステムの性能が低下するため困難である。本論文は、重症患者におけるHITの前向き診断評価としてTORADI-HITアルゴリズムの性能を検討したものである。"
+      },
+      {
+        "title": "Platelet factor 4 produces an antidepressant effect in mice via inhibition of neuroinflammation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41990973/",
+        "abstract": "Platelet factor 4 (PF4) is secreted by platelets and can cross blood-brain barrier (BBB) to affect brain function, including regulations of neuroinflammation and synaptic plasticity, which are involved in the pathophysiology of depression. Nevertheless, whether PF4 participates in the development of depression has yet to be determined.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jare.2026.04.037",
+        "keyword": "PF4",
+        "title_ja": "血小板第4因子は神経炎症の抑制を介してマウスに抗うつ効果を生じる。",
+        "summary_ja": "血小板因子4（PF4）は血小板から分泌され、血液脳関門（BBB）を通過して脳機能に影響を与える。PF4は神経炎症やシナプス可塑性を調節し、これらはうつ病の病態生理に関与する。しかし、PF4がうつ病の発症に関与するかは未解明である。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [
+      {
+        "title": "Platelet-Derived serotonin activates SST⁺ pruriceptors via 5HTR2B to mediate UVB-Induced itch.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42119684/",
+        "abstract": "Ultraviolet B (UVB) radiation is a major environmental trigger of pruritus, from mild sunburn-associated itch to the excruciating Hell's itch, yet the neuroimmune wiring connecting UVB to relentless scratching remains poorly understood. Beyond their traditional roles in hemostasis and inflammation, platelets emerging as key modulators of neuroimmune signaling. However, whether platelets directly influence sensory neuron activity in pathological itch remains unknown.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jare.2026.05.018",
+        "keyword": "PF4",
+        "title_ja": "血小板由来セロトニンは5HTR2Bを介してSST⁺かゆみ受容体を活性化し、UVB誘発性のかゆみを媒介する。",
+        "summary_ja": "UVB照射は日焼けに伴う軽度のかゆみから激しいHell's itchまで、そう痒の主要な環境要因だが、UVBから掻破行動に至る神経免疫回路は不明である。血小板は止血・炎症以外に神経免疫シグナルの調節因子として注目されるが、病的そう痒における感覚ニューロン活動への直接的な影響は未解明である。本論文は、血小板由来セロトニンが5HTR2Bを介してSST⁺そう痒受容ニューロンを活性化し、UVB誘発性そう痒を媒介することを示す。"
+      }
+    ],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "NK-Cell infusions in cancer: allogeneic and CAR-NK platforms, clinical progress, and opportunities for epigenetic enhancement.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43210648/",
+        "abstract": "Adoptive natural killer (NK) and CAR-NK cell infusions represent safe, 'off-the-shelf' immunotherapies that circumvent severe cytokine release syndrome and graft-versus-host disease. Nevertheless, limited in vivo persistence, suboptimal solid tumor infiltration, and ligand downregulation constrain their clinical efficacy. This review assesses the potential of epigenetic modifications to address these challenges and enhance NK cell functionality.",
+        "source": "PubMed",
+        "doi": "10.1080/1744666X.2026.2781475",
+        "keyword": "NK cell therapy",
+        "title_ja": "がんにおけるNK細胞輸注：同種異系およびCAR-NKプラットフォーム、臨床の進展、エピジェネティック強化の可能性",
+        "summary_ja": "本レビューは、同種異系およびCAR-NKプラットフォームを用いたNK細胞輸注療法の臨床進展と課題を概説する。養子NK/CAR-NK細胞輸注は、重篤なサイトカイン放出症候群や移植片対宿主病を回避できる安全な「off-the-shelf」免疫療法である。しかし、生体内持続性の限界、固形腫瘍への浸潤不良、リガンド発現低下が臨床効果を制約している。本稿では、これらの課題に対処しNK細胞機能を増強するためのエピジェネティック修飾の可能性を評価する。"
+      },
+      {
+        "title": "Harnessing tissue residency in immune cell therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43209504/",
+        "abstract": "Tissue residency is emerging as a key design principle for immune cell therapy. Endogenous tissue-resident immune cells are adapted for prolonged survival, spatial positioning and specialized function within non-lymphoid organs, but these programs differ across lineages and tissues. In this review, we examine how developmental origin, activation-associated pre-imprinting and local niche signals establish tissue-resident states in T cells, natural killer (NK) cells, innate-like lymphocytes, regulatory T cells and macrophages. We then assess how these mechanisms are being exploited therapeutically, including induction of resident-memory-like programs in chimeric antigen receptor (CAR)-T cells, tissue-adapted tumor-infiltrating lymphocytes (TIL) and virus-specific T (VST) cell products, resident-like NK-cell states, CAR-mucosal-associated invariant T (MAIT) and CAR-NKT platforms, antigen-specific and CAR-regulatory T (Treg) cell therapies, and induced pluripotent stem cells (iPSC)- or progenitor-derived macrophage products. We highlight that tissue residency cannot be inferred from single surface markers, but should be evaluated through tissue retention, egress restriction, spatial localization, transcriptional and epigenetic adaptation, long-term survival and tissue-specific function. We also discuss the importance of route of administration, tissue monitoring, niche accessibility and disease context. Finally, we consider the risks associated with stable local persistence, including phenotypic drift, ex-resident recirculation, chronic inflammation, fibrosis, immune suppression and tumor-promoting states, and evaluate safety switches and in vivo engineering strategies. Rather than maximizing residency indiscriminately, future therapies should impose the appropriate degree, duration and reversibility of tissue adaptation for each target organ and disease.",
+        "source": "PubMed",
+        "doi": "10.1093/jleuko/qiag155",
+        "keyword": "NK cell therapy",
+        "title_ja": "免疫細胞療法における組織常在性の活用。",
+        "summary_ja": "組織常在性は免疫細胞療法の重要な設計原理となりつつある。内在性組織常在免疫細胞は非リンパ組織での長期生存、空間的配置、特化機能に適応するが、そのプログラムは系統・組織で異なる。本レビューでは、T細胞、NK細胞、自然リンパ球様細胞、制御性T細胞、マクロファージにおける組織常在状態が、発生起源、活性化関連プレインプリンティング、局所ニッチシグナルにより確立される仕組みを検討する。さらに、CAR-T細胞での常在記憶様プログラム誘導、組織適応型TIL・VST細胞製品、常在様NK細胞状態、CAR-MAIT・CAR-NKTプラットフォーム、抗原特異的・CAR-Treg細胞療法、iPSC・前駆細胞由来マクロファージ製品など、これらの機構の治療応用を評価する。組織常在性は単一表面マーカーでは推断できず、組織保持、遊出制限、空間局在、転写・エピジェネティック適応、長期生存、組織特異的機能で評価すべきである。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Lipid nanoparticle-mediated mRNA delivery to immune cells for functional reprogramming in therapeutic applications.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115060/",
+        "abstract": "Lipid nanoparticles (LNPs) have emerged as the leading non-viral platform for mRNA delivery and vaccination. Beyond liver-biased expression, recent advances enable selective delivery of mRNA to immune-cell subsets, including dendritic cells, macrophages, T cells, B cells, and natural killer cells, thereby supporting in situ immune reprogramming, modulation of inflammatory circuits, and generation of antigen-specific immune responses. Unlike previous reviews that primarily organize the field according to immune-cell type, formulation strategy, or disease application, this review develops a translational, immune-cell-centered framework that links nanoparticle design to functional cellular outcomes. Successful immune-cell targeting is not determined solely by cellular uptake or reporter expression, but requires efficient cytosolic delivery and productive protein translation. Here, we develop an immune-cell-centered framework to dissect how lipid composition, physicochemical properties, protein corona formation, ligand decoration, organ tropism, administration route, and intracellular trafficking collectively govern cell-selective delivery and functional mRNA expression. We further compare representative applications in cancer immunotherapy, autoimmune diseases, infectious diseases, and neuroimmune disorders from the perspective of functional immune outcomes rather than delivery efficiency alone. In addition, we connect these biological endpoints with critical quality attributes, potency assessment, manufacturing robustness, regulatory considerations, and cross-species model predictability. Finally, we highlight key translational challenges, including targeting specificity, interspecies differences, repeat-dose tolerability, immunogenicity, manufacturing robustness, and the lack of standardized functional evaluation metrics. This perspective aims to guide the rational design of next-generation mRNA-LNP systems that achieve true immune-cell functional reprogramming with improved clinical translatability.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jconrel.2026.115577",
+        "keyword": "NK cell therapy",
+        "title_ja": "治療応用における機能再 programming のための免疫細胞への脂質ナノ粒子媒介mRNA送達",
+        "summary_ja": "本レビューは、mRNA送達・ワクチンにおける主要な非ウイルスプラットフォームである脂質ナノ粒子（LNP）について、肝臓偏重を超えた免疫細胞サブセット（樹状細胞、マクロファージ、T細胞、B細胞、NK細胞）への選択的mRNA送達の進展を概説する。従来の免疫細胞種・製剤戦略・疾患別の整理と異なり、ナノ粒子設計と機能的細胞転帰を結ぶ翻訳志向の免疫細胞中心フレームワークを構築する。標的化成功は取り込みやレポーター発現のみでは決まらず、効率的な細胞質送達とタンパク質翻訳が必要である。脂質組成、物理化学的特性、プロテインコロナ形成、リガンド修飾、臓器トロピズム、投与経路、細胞内輸送が細胞選択的送達と機能的mRNA発現をいかに規定するかを解析する。がん免疫療法、自己免疫疾患、感染症、神経免疫疾患の代表的応用を送達効率ではなく機能的免疫転帰の観点から比較し、生物学的エンドポイントを重要品質特性、効力評価、製"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Mesenchymal stem cell-based products for parasitic diseases: a concise review of preclinical and clinical evidence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205537/",
+        "abstract": "Mesenchymal stem cells (MSCs) and their cell-free derivatives have immunomodulatory, anti-inflammatory, and regenerative properties that may complement conventional antiparasitic drugs, which rarely reverse the tissue damage caused by chronic infection. In this concise review, we analyzed 55 original studies published between 2004 and 2025 that evaluated MSC-based products in diseases caused by helminths (Schistosoma spp., Trichinella spp., Echinococcus spp., and Toxocara spp.) and protozoa (Leishmania spp., Plasmodium spp., Toxoplasma gondii, Neospora caninum, and Trypanosoma cruzi). For each disease, the evidence is organized by type of product, namely unmodified MSCs from different tissue sources, preconditioned or genetically modified MSCs, and cell-free products such as secretome, exosomes, and extracellular vesicles, and preclinical findings are presented separately from clinical experience. Preclinical evidence, obtained almost exclusively in rodent models, indicates that MSC-based products attenuate inflammation and fibrosis, modulate host immune responses, and promote tissue repair, with greater benefit when combined with antiparasitic drugs. Effects on parasite burden were inconsistent and, in some settings, unfavorable, as observed with intravenous bone marrow MSCs in Leishmania amazonensis infection. Clinical evidence is limited to a case report of toxoplasmic encephalitis treated with umbilical cord-derived MSCs and to early uncontrolled studies of bone marrow cell therapy in chronic Chagas cardiomyopathy. Standardized, product-specific preclinical studies and controlled clinical trials are needed before MSC-based products can be considered for the treatment of parasitic diseases.",
+        "source": "PubMed",
+        "doi": "10.1016/j.biochi.2026.12.013",
+        "keyword": "Exosomes",
+        "title_ja": "寄生虫性疾患に対する間葉系幹細胞ベースの製品：前臨床および臨床エビデンスの簡潔なレビュー",
+        "summary_ja": "間葉系幹細胞（MSC）とその無細胞派生物は免疫調節・抗炎症・再生作用を持ち、慢性感染による組織損傷を回復しにくい従来の抗原虫薬を補完しうる。本レビューでは2004〜2025年の原著論文55件を分析し、蠕虫（住血吸虫、旋毛虫、エキノコックス、トキソカラ）および原虫（リーシュマニア、マラリア原虫、トキソプラズマ、ネオスポラ、クルーズトリパノソーマ）に対するMSC製品を検討した。疾患ごとに、未修飾MSC、前処理・遺伝子改変MSC、分泌体・エクソソーム・細胞外小胞等の無細胞製品別に整理し、前臨床と臨床を分けて提示した。前臨床は主にげっ歯類モデルで、炎症・線維化の軽減、宿主免疫調節、組織修復促進を示し、抗原虫薬併用で有益性が高かった。寄生虫負荷への効果は一貫せず、リーシュマニア・アマゾネンシス感染での静脈内骨髄MSCなど不利な例もあった。臨床はトキソプラズマ脳炎の臍帯血MSC症例報告と慢性シャーガス"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Hif-1α Mediates H3K9 Lactylation-Regulated Mitophagy and Acts as a Therapeutic Target in Cerebral Ischemia/Reperfusion Injury.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43207934/",
+        "abstract": "Neuronal injury after cerebral ischemia/reperfusion (I/R) injury is accompanied by neurological dysfunction. Neurons undergo glucose metabolic reprogramming, leading to substantial lactate accumulation. Histone lactylation (Kla) is a histone modification associated with metabolic stress. It is known that Kla occurs in brain tissue following cerebral I/R injury. However, the specific mechanism by which Kla mediates neuronal injury remains unclear. In this study, we employed tMCAO rat model and OGD/R cell model to investigate the downstream mechanisms of neuronal Kla in cerebral I/R injury. For the first time, we identified H3K9 lactylation (H3K9la) as the most remarkably up-regulated Kla modification in neurons. H3K9la binds to the Hif-1α promoter to enhance its transcriptional activity, thereby aberrantly activating PINK1/Parkin-mediated mitophagy. Based on these findings, we propose a novel pathogenic pathway: H3K9la/Hif-1α/Mitophagy. Targeting Hif-1α as a core hub, we constructed a DNA hybrid granular hydrogel (DGH) system loaded with Hif-1α siRNA exosomes (DGH@siHif-1α-Exos). This system remarkably inhibited excessive mitophagy and promoted the recovery of motor function in tMCAO rats. Our study highlights Hif-1α as a novel regulator of the neuronal \"H3K9la/mitophagy\" pathway and a potential therapeutic target for alleviating neuronal injury and enhancing recovery after cerebral I/R injury.",
+        "source": "PubMed",
+        "doi": "10.34133/research.1493",
+        "keyword": "Exosomes",
+        "title_ja": "Hif-1αはH3K9ラクチル化制御によるマイトファジーを媒介し、脳虚血/再灌流障害における治療標的となる。",
+        "summary_ja": "脳I/R障害後の神経障害は神経機能障害を伴う。神経細胞は糖代謝リプログラミングにより乳酸を蓄積し、代謝ストレス関連ヒストン修飾であるラクチル化（Kla）が脳組織で生じるが、神経障害の機序は不明である。tMCAOラット及びOGD/R細胞モデルを用い、神経細胞でH3K9laが最も顕著に上昇することを初めて同定した。H3K9laはHif-1αプロモーターに結合し転写活性を亢進させ、PINK1/Parkin媒介マイトファジーを異常活性化する。新規病態経路H3K9la/Hif-1α/Mitophagyを提唱し、Hif-1αを標的とするHif-1α siRNAエクソソーム搭載DNAハイブリッド顆粒ヒドロゲル（DGH@siHif-1α-Exos）を構築した。本システムは過剰マイトファジーを抑制し、tMCAOラットの運動機能回復を促進した。Hif-1αは神経細胞H3K9la/マイトファジー経路の新規制御因"
+      },
+      {
+        "title": "Mesenchymal Stem Cell-derived Exosomes in Scar Therapy: Mechanisms, Evidence, and Translational Challenges.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43206581/",
+        "abstract": "Mesenchymal stem cell (MSC)-derived exosomes, or small extracellular vesicles (EVs), are proposed as a cell-free scar therapy and are widely marketed. Unlike earlier syntheses, this narrative review grades mechanistic, preclinical, and human evidence by explicit tier, separates cargo association from causal evidence, and appraises each human study by EV source, characterization, and the EV component's independent contribution. Sources came from targeted searches (August to October 2026); the review was unregistered and pooled no data. Mechanistic studies link EV cargo such as miR-192-5p and miR-29a-3p to TGF-β/Smad, PI3K/AKT, and PDGFRB/PAK1 signaling, but evidence strength ranges from cargo association to loss-of-function testing. Animal models are directionally consistent, but two pooled preclinical analyses show high heterogeneity, poor reporting of randomization, and unreliable effect sizes. Human evidence is small: two randomized split-body studies of adipose-derived products (n = 25 and n = 10) address acne and surgical scars. Keloid evidence rests on a single uncontrolled series (n = 21) in which excision and grafting confound any EV effect, and a facial-aging trial is indirect. Products differed in source, isolation, dose, and carrier; only one study reported isolation and characterization. Trials identified no consistent serious adverse event signal, but case reports describe granulomas and necrosis after injection of unregulated products, and the European Union prohibits human-derived exosomes in cosmetics. Current evidence supports biological plausibility and early, product-specific signals, not established efficacy or safety; the central question is whether a defined, reproducibly manufactured EV product gives durable, clinically meaningful improvement in human scars.",
+        "source": "PubMed",
+        "doi": "10.1093/asj/sjag277",
+        "keyword": "Exosomes",
+        "title_ja": "間葉系幹細胞由来エクソソームによる瘢痕治療：機序、エビデンス、および臨床応用への課題",
+        "summary_ja": "MSC由来エクソソーム（小型細胞外小胞）は無細胞瘢痕治療として提案され広く販売されている。本レビューは機序・前臨床・ヒトエビデンスを明示的ティアで評価し、カーゴの関連性と因果証拠を区別し、各ヒト研究をEV源・特性評価・EV成分の独立寄与で吟味した。機序研究はmiR-192-5pやmiR-29a-3pをTGF-β/Smad、PI3K/AKT、PDGFRB/PAK1シグナルと関連付けるが、証拠強度は関連性から機能喪失試験まで幅がある。動物モデルは方向性が一致するものの、2件のプール解析で高い異質性、ランダム化報告の不良、効果量の信頼性低下を示す。ヒト証拠は乏しく、脂肪由来製品のランダム化split-body研究2件（n=25、10）がざ瘡・手術瘢痕を対象とする。ケロイドは切除・移植が交絡する単一非対照例（n=21）のみ、顔面老化試験は間接的。製品は源・分離・用量・担体が異なり、分離・特性評価を"
+      },
+      {
+        "title": "The IRE1α-XBP1 Axis in Cardiovascular Health and Disease: XBP1u, XBP1s, X26nt, and Therapeutic Implications.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205695/",
+        "abstract": "The endoplasmic reticulum (ER) transmembrane sensor IRE1α responds to microenvironmental stress by catalyzing the translation-coupled unconventional splicing of X-box binding protein 1 (XBP1) mRNA, excising a 26-nucleotide intron. The XBP1 gene thereby yields three distinct entities: XBP1u, a short-lived regulatory protein translated from the unspliced mRNA; XBP1s, the transcription factor encoded by the spliced transcript; and X26nt, the excised 26-nucleotide small RNA. In the cardiovascular system, this signaling axis coordinates endothelial angiogenesis, smooth muscle phenotype and progenitor cell recruitment, and cardiomyocyte stress tolerance, whereas its chronic dysregulation contributes to atherosclerosis, hypertension, vascular calcification, aneurysm, and heart failure. In this review, we trace XBP1 from its original identification as a major histocompatibility complex class II X-box binding protein to its current status as the central transcription factor of the unfolded protein response; distill the lessons of endothelial-, vascular smooth muscle-, and cardiomyocyte-directed genetic models; and integrate our previous work demonstrating that XBP1s-driven secretion of a soluble type IV collagen variant (COL4A1s) recruits vascular progenitor cells to injured vessels. We further update the field with 2024-2026 advances: the XBP1s-EDEM2 axis protecting against cardiac lipotoxicity and heart failure with preserved ejection fraction; exosomal X26nt restraining atherosclerosis in mice by reducing c-FOS and XBP1 expression while increasing antioxidant SOD1; mineralocorticoid receptor antagonism converging on IRE1α-XBP1 signaling; and circulating XBP1 as a candidate-but still unvalidated-biomarker in myocardial infarction. We conclude by proposing that selective, context-aware modulation of the IRE1α-XBP1 axis and its downstream products offers a versatile but underexploited therapeutic handle for cardiovascular disease.",
+        "source": "PubMed",
+        "doi": "10.1016/j.ejphar.2026.179704",
+        "keyword": "Exosomes",
+        "title_ja": "心血管の健康と疾患におけるIRE1α-XBP1軸：XBP1u、XBP1s、X26nt、および治療への示唆",
+        "summary_ja": "本レビューは、小胞体ストレスセンサーIRE1αがXBP1 mRNAから26ヌクレオチドを除去する非定型スプライシングを触媒し、XBP1u、転写因子XBP1s、小RNA X26ntを生じる機構を概説する。心血管系では血管新生、平滑肌表現型、前駆細胞動員、心筋ストレス耐性を制御する一方、慢性異常は動脈硬化、高血圧、血管石灰化、動脈瘤、心不全に関与する。内皮・血管平滑筋・心筋の遺伝子モデルや、XBP1s依存性COL4A1s分泌による血管前駆細胞動員を統合。さらにXBP1s-EDEM2軸による心リポトキシシティ・HFpEF保護、エクソソームX26ntの抗動脈硬化作用、MR拮抗薬とIRE1α-XBP1の収束、心筋梗塞バイオマーカーとしての循環XBP1を更新し、文脈依存的なIRE1α-XBP1軸調節の治療可能性を提唱する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Postpartum exercise enriches breast milk with small extracellular vesicles capable of altering metabolic function in recipient cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43210867/",
+        "abstract": "Early-life nutrition profoundly influences long-term metabolic health. In addition to providing nutrients, breast milk conveys maternal signals that shape infant metabolic development. While postpartum exercise by lactating women benefits maternal health, its impact on milk-borne signaling remains largely undefined. Small extracellular vesicles (sEVs) in breast milk are important mediators of maternal-infant communication because of their bioactive cargo and resistance to infant digestive enzymes and acids, enabling delivery of their cargo to peripheral tissues. Here, we show that a single moderate-intensity postpartum aerobic exercise session enriches human breast milk with sEVs. Compared with preexercise preparations, postexercise breast milk sEV preparations increased respiratory capacity and altered the proteome of neonatal-stage cells. However, the current data do not distinguish whether these effects reflect increased sEV abundance, altered cargo per vesicle, or both. These findings provide proof-of-principle evidence that breast milk sEVs are an exercise-responsive signaling compartment that can modify neonatal-stage cell function.",
+        "source": "PubMed",
+        "doi": "10.1126/sciadv.aej8798",
+        "keyword": "sEVs",
+        "title_ja": "産後の運動は、受け手の細胞の代謝機能を変化させることができる小型細胞外小胞を母乳中に豊富に含める。",
+        "summary_ja": "産後運動が母乳中のsmall extracellular vesicles（sEVs）を増加させ、受容細胞の代謝機能を変える可能性を示した研究。母乳sEVsは消化酵素や酸に耐性があり、母児間のシグナル伝達を担う。健常な授乳女性が中等度の有酸素運動を1回行うと、運動後の母乳sEV調製物は運動前と比べ、新生児期細胞の呼吸能を増加させ、プロテオームを変化させた。ただし、sEV数の増加か、小胞あたりの積荷変化か、両方かは区別できない。母乳sEVsが運動に応答するシグナル区画であり、新生児期細胞機能を修飾し得るという概念実証を示す。"
+      },
+      {
+        "title": "PLAUR-associated pro-apoptotic responses to inflammatory BV2-derived sEV-enriched preparations: Implications for traumatic brain injury.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43057416/",
+        "abstract": "Traumatic brain injury (TBI) causes secondary neuronal loss, but the contribution of microglia-derived small extracellular vesicles (sEVs) remains unclear. We investigated whether sEV-enriched preparations from inflammatory microglial cells promote pro-apoptotic responses in cortical neuronal cultures and assessed the involvement of Plaur, which encodes the cell-surface urokinase-type plasminogen activator receptor (uPAR/CD87).",
+        "source": "PubMed",
+        "doi": "10.1016/j.lfs.2026.124802",
+        "keyword": "sEVs",
+        "title_ja": "炎症性BV2由来sEV濃縮調製物に対するPLAUR関連アポトーシス促進応答：外傷性脳損傷への示唆。",
+        "summary_ja": "炎症性BV2ミクログリア由来sEV濃縮画分が皮質ニューロン培養のアポトーシス応答を促進するか、またuPAR/CD87をコードするPlaurの関与を検討した。TBIの二次的ニューロン損失におけるミクログリア由来sEVの寄与解明を目的とする。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "**注目すべき5トピック**\n\n1. **乳がん由来sEVと脳転移**：TNBC・HER2陽性患者の20〜40%に生じる予後不良の脳転移は、循環腫瘍細胞がBBBを越え転移ニッチを形成する多段階過程。sEVがその鍵を握る可能性があり、診断・標的治療への応用が期待される。\n\n2. **PF4の抗うつ効果**：血小板由来PF4がBBBを通過し神経炎症・シナプス可塑性を調節。うつ病病態への関与が初めて示唆され、血小板-脳軸という新たな治療標的を提示する。\n\n3. **NK細胞輸注療法の進展**：同種異系・CAR-NKはCRSやGVHDを回避できるoff-the-shelf免疫療法。エピジェネティック強化や組織常在性設計が今後の課題。\n\n4. **母乳sEVと産後運動**：運動が母乳中sEVを増加させ受容細胞の代謝を変える可能性。母児間シグナル伝達の新側面として注目される。\n\n5. **MSC由来エクソソームの瘢痕治療**：無細胞療法として普及する一方、カーゴの因果証拠と特性評価の標準化が翻訳上の課題。エビデンスのティア評価が進む。"
+}

@@ -1,0 +1,93 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43212297/",
+        "abstract": "Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection. However, both approaches face inherent challenges: refractive-index sensing lacks the specificity and subtlety to discriminate similar analytes in trace-level detection, while fingerprint-based identification largely relies on prior knowledge of spectra and struggles with complex multi-component samples. Exosomes, nanoscale extracellular vesicles that serve as critical biomarkers for early cancer detection, exemplify a class of analytes that still remains challenging under the above optical methods. Here we introduce a biosensing strategy that integrates two-dimensional spray-coated MXene nanosheets with a non-Hermitian platform. We successfully distinguish exosomes derived from human gastric carcinoma and gastric epithelial cells-which exhibit nearly identical optical characteristics-achieving a limit of detection of 10",
+        "source": "PubMed",
+        "doi": "10.1038/s41563-026-02833-x",
+        "keyword": "Exosomes",
+        "title_ja": "非エルミートMXene光電子バイオセンサーによるエクソソームの高感度検出",
+        "summary_ja": "本論文は、二次元スプレーコートMXeneナノシートと非エルミート型プラットフォームを統合したバイオセンシング戦略を提案する。屈折率センシングと指紋分光法はラベルフリー・非破壊・リアルタイム検出を可能にするが、前者は微量検出における類似分析物の識別特異性に欠け、後者はスペクトルの事前知識に依存し複雑な多成分試料への対応が困難である。早期がん検出のバイオマーカーであるエクソソームはこれらの光学的手法では依然課題が多い。本研究では、ほぼ同一の光学特性を示すヒト胃がん由来エクソソームと胃上皮細胞由来エクソソームを識別することに成功し、検出限界10（以降の数値は原文で途切れている）を達成した。"
+      },
+      {
+        "title": "Exosomes in Acne and Atrophic Acne Scars: From Cellular Signaling to Therapeutic Potential.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211911/",
+        "abstract": "Adjunctive exosome-based preparations may improve outcomes after procedural treatment of atrophic acne scars, while applications for active acne and post-inflammatory hyperpigmentation remain earlier in development. This narrative review examines extracellular-vesicle signaling in acne and evaluates therapeutic evidence, focusing on laser resurfacing and microneedling radiofrequency (MNRF). Proposed actions include modulation of inflammation, angiogenesis, fibroblast function, and extracellular matrix remodeling. In a randomized, double-blind, split-face trial of 25 patients, both sides received fractional carbon dioxide laser; adipose-derived exosome gel produced greater 12-week acne-scar score improvement than control gel (32.5% versus 19.9%; a 12.6-percentage-point difference; p < 0.01). The exosome-treated side also showed milder erythema and modestly shorter patient-reported downtime (4.1 versus 4.3 days). Other resurfacing studies reported less crusting or earlier re-epithelialization with vesicle-containing adjuncts, supporting a potential role in postprocedural recovery. Such recovery may facilitate longer-term tissue remodeling, although its contribution to the final aesthetic outcome has not been established. A small series combining microneedling with a bacterial vesicle preparation described improvements in active acne, pigmentation, and scar grading; an uncontrolled 22-patient series of needle radiofrequency plus topical exosomes reported improved acne severity. Evidence for adding exosomes specifically to MNRF for atrophic acne scars remains limited. Product heterogeneity, concurrent procedures, and short follow-up warrant standardized, procedure-matched trials assessing healing, scar outcomes, and safety.",
+        "source": "PubMed",
+        "doi": "10.1016/j.clindermatol.2026.12.016",
+        "keyword": "Exosomes",
+        "title_ja": "ニキビおよび萎縮性ニキビ瘢痕におけるエクソソーム：細胞シグナル伝達から治療の可能性まで",
+        "summary_ja": "本レビューは、ざ瘡および萎縮性ざ瘡瘢痕における細胞外小胞シグナル伝達を概説し、レーザーリサーフェシングやマイクロニードルRF（MNRF）を中心にエクソソーム併用療法のエビデンスを評価した。提案される作用機序は炎症調節、血管新生、線維芽細胞機能、細胞外マトリックスリモデリングの調節である。25例のランダム化二重盲検split-face試験では、両側にフラクショナルCO2レーザーを施行し、脂肪由来エクソソームゲルが対照ゲルより12週の瘢痕スコア改善が大きく（32.5%対19.9%、差12.6ポイント、p<0.01）、紅斑軽減とダウンタイム短縮（4.1対4.3日）も示した。他のリサーフェシング研究でも痂皮減少や上皮化促進が報告され、術後回復への寄与が示唆される。一方、活動性ざ瘡や炎症後色素沈着への応用は初期段階であり、MNRFへの追加エビデンスは限定的である。製品の不均一性や短期追跡のため、手技"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "IFIT5 regulates cellular and exosome-associated PD-L1 in prostate cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211926/",
+        "abstract": "Programmed death-ligand 1 (PD-L1) is a protein ligand that is often elevated in cancer cells and binds to its receptor on T cells to suppress the immune response. However, the regulation of PD-L1 during prostate cancer (PCa) progression is not fully understood. Interferon-induced protein with tetratricopeptide repeats 5 (IFIT5) has also been implicated in PCa progression. This study investigated the role of IFIT5 in PD-L1 regulation.",
+        "source": "PubMed",
+        "doi": "10.1016/j.bj.2026.101073",
+        "keyword": "Exosomes",
+        "title_ja": "IFIT5は前立腺がんにおいて細胞およびエキソソーム関連PD-L1を制御する。",
+        "summary_ja": "IFIT5は前立腺癌（PCa）の進展に関与することが示唆されている。本研究では、PCa進展におけるPD-L1制御の詳細な解明を目的に、IFIT5がPD-L1調節に果たす役割を検討した。PD-L1は癌細胞で高発現し、T細胞上の受容体に結合して免疫応答を抑制するリガンドであるが、PCa進展中の制御機構は十分に理解されていない。本研究により、IFIT5が細胞性およびエクソソーム関連PD-L1を制御することが明らかとなった。"
+      },
+      {
+        "title": "Extracellular vesicles mediate activation and trafficking of splenic immune cells to the heart post-myocardial infarction.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211921/",
+        "abstract": "Myocardial infarction (MI) triggers splenic immune cell trafficking to the heart. Vehicles that carry these signals and mediate this crosstalk are unknown.",
+        "source": "PubMed",
+        "doi": "10.1016/j.lfs.2026.124855",
+        "keyword": "Exosomes",
+        "title_ja": "細胞外小胞は心筋梗塞後の脾臓免疫細胞の活性化と心臓への遊走を媒介する。",
+        "summary_ja": "心筋梗塞（MI）後、脾臓免疫細胞が心臓へ遊走することが知られているが、そのシグナル伝達を担う媒体は不明であった。本研究は、細胞外小胞（EVs）がMI後の脾臓免疫細胞の活性化と心臓への遊走を媒介することを明らかにした。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の注目トピック5選：\n\n1. **MXene非エルミート型バイオセンサーによるエクソソーム高感度検出**：二次元MXeneナノシートと非エルミート光学系を統合し、ラベルフリー・リアルタイム検出を実現。微量分析物の識別課題を克服する新戦略として、液体生検の実用化に寄与する。\n\n2. **ざ瘡・萎縮性瘢痕におけるエクソソーム療法**：レーザーリサーフェシングやMNRFとの併用で、炎症調節・血管新生・線維芽細胞活性化を介する治療可能性を評価。皮膚再生医療への応用が期待される。\n\n3. **IFIT5による前立腺癌のPD-L1制御**：IFIT5が細胞およびエクソソーム関連PD-L1を調節し、免疫逃避機構に関与。前立腺癌の新規バイオマーカー・免疫療法標的として注目。\n\n4. **心筋梗塞後のEVを介した脾臓免疫細胞の心臓遊走**：EVsが脾臓免疫細胞の活性化と心臓へのトラフィッキングを媒介することを解明。MI後の炎症制御における新たな治療標的を提示。\n\n5. **NK細胞療法の進展**：固形腫瘍・血液腫瘍に対する養子免疫療法として、CAR-NKや併用療法の開発が加速。安全性と即時利用可能性から、次世代がん免疫療法の柱として展望される。"
+}

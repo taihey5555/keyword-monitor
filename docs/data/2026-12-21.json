@@ -1,0 +1,123 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Curcumin-Loaded Nanovesicles for Enhanced Transcorneal Penetration in Dry Eye Therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217661/",
+        "abstract": "Dry eye disease (DED) is a multifactorial ocular surface disorder driven by a self-amplifying cycle of oxidative stress and inflammation. Curcumin (Cur) has antioxidant and anti-inflammatory activity, but its clinical use is limited by poor aqueous solubility and low corneal penetration. In this work, blueberry-derived exosome-like nanovesicles (BENs) were isolated by differential ultracentrifugation and used as natural carriers to prepare Cur-loaded BENs (Cur@BENs) by co-incubation for ocular delivery. Cur@BENs were characterized for physicochemical properties and ",
+        "source": "PubMed",
+        "doi": "10.1080/1061186X.2026.2783654",
+        "keyword": "Exosomes",
+        "title_ja": "ドライアイ治療における角膜透過性を高めるクルクミン搭載ナノ小胞",
+        "summary_ja": "ドライアイ疾患（DED）は酸化ストレスと炎症の自己増幅サイクルに駆動される多因子性眼表面障害である。Curcumin（Cur）は抗酸化・抗炎症活性を持つが、水溶性の低さと角膜透過性の低さが臨床応用を制限している。本研究では、ブルーベリー由来のexosome様nanovesicles（BENs）を分画超遠心法で単離し、天然キャリアとして共インキュベーションによりCur搭載BENs（Cur@BENs）を調製した。Cur@BENsの物理化学的特性を評価し…（以下省略）"
+      },
+      {
+        "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217055/",
+        "abstract": "Host microRNA (miRNA) dysregulation has recently been identified as a key mechanism that facilitates the synergistic relationship between viral pathogens and cellular transformation in virus-associated cancers. Oncogenic viruses, such as hepatitis B virus (HBV), hepatitis C virus (HCV), human papillomavirus (HPV), Epstein-Barr virus (EBV; human herpesvirus 4), Kaposi sarcoma-associated herpesvirus (KSHV; human herpesvirus 8), and human T-lymphotropic virus type 1 (HTLV-1) dysregulate host miRNA expression through viral oncoproteins, epigenetic remodeling, inflammatory signaling, and non-coding RNA interactions. These dysregulated miRNAs are subsequently disseminated via exosome-mediated intercellular communication, promoting tumor progression and remodeling of the tumor microenvironment. These mechanisms result in the loss of tumor-suppressive miRNAs (e.g., miR-34a, let-7, and miR-122) and the upregulation of oncogenic miRNAs (e.g., miR-21, miR-155, and miR-221/222), thereby promoting hallmark cancer processes, including excessive proliferation, immune evasion, and therapy resistance. This dysregulation has significant translational implications. Circulating and exosomal miRNAs serve as non-invasive diagnostic and prognostic biomarkers, while recent advances in machine learning (ML) approaches enhance the utility of miRNA-based diagnostic panels, improving diagnostic precision and predictive performance. Systematic profiling of tissue-specific miRNA signatures aids in early detection and risk stratification. From a therapeutic perspective, strategies aimed at restoring miRNA homeostasis are being developed. Therapeutic strategies currently under preclinical and early clinical evaluation include miRNA mimics (e.g., MRX34), antisense oligonucleotides (antagomiRs) such as cobomarsen (anti-miR-155), small-molecule inhibitors targeting miRNA biogenesis pathways, and clustered regularly interspaced short palindromic repeats (CRISPRs)-based genome-editing technologies. Notably, the combination of these agents with established immunotherapeutic approaches holds potential for synergistic anticancer effects. Despite these advances, several challenges remain, particularly in terms of delivery precision, off-target effects, and viral-host miRNA cross-talk. Future progress depends on the integration of multi-omics data via ML, advancement of nanoparticle delivery systems, leveraging CRISPR-based tools for precise modulation, and development of combination therapies with immunotherapy. In this review, we present an integrated framework of the complex interactions between viral agents and host miRNA networks in viral oncology. By bridging molecular mechanisms with emerging diagnostic and therapeutic breakthroughs, we propose a unifying concept in which diverse oncoviruses converge on common regulatory pathways governing host miRNA dysregulation, despite context-dependent differences in individual miRNA expression patterns. This synthesis transforms fragmented evidence into a coherent strategy for next-generation diagnostics and precision-based therapy.",
+        "source": "PubMed",
+        "doi": "10.1016/j.cpt.2026.08.002",
+        "keyword": "Exosomes",
+        "title_ja": "ウイルス関連がんにおけるマイクロRNA（miRNA）の調節異常：分子メカニズムから治療のブレークスルーまで",
+        "summary_ja": "ウイルス関連がんでは、HBV・HCV・HPV・EBV・KSHV・HTLV-1などの腫瘍ウイルスが、ウイルスオンコプロテイン、エピジェネティックリモデリング、炎症シグナル、非コードRNA相互作用を介して宿主miRNA発現を調節不全にする。調節不全miRNAはエキソソームを介して細胞間伝播し、腫瘍進展と腫瘍微小環境リモデリングを促進する。その結果、miR-34a・let-7・miR-122などの腫瘍抑制性miRNAが喪失し、miR-21・miR-155・miR-221/222などのがん遺伝性miRNAが上昇し、過剰増殖・免疫回避・治療抵抗性を促す。循環・エキソソームmiRNAは非侵襲的バイオマーカーとなり、機械学習（ML）が診断パネルの精度を高める。治療ではmiRNA mimics（MRX34）、アンチセンスオリゴヌクレオチド（cobomarsen等）、miRNA生合成阻害小分子、CRISPR"
+      },
+      {
+        "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217028/",
+        "abstract": "Lung cancer is one of the most lethal malignancies, with its progression closely linked to the immune microenvironment, which can hardly be addressed by current clinical therapies. Herein, we develop a nanosystem (GE-GC) composed of a gold nanocluster-siCD47 complex (GC) core and a ginseng exosome (GE) shell for activating lung cancer immunotherapy. Network pharmacology analysis reveals that GE may play key roles in the recruitment and activation of immune cells, as well as the regulation of the tumor microenvironment. Taking advantage of the synergistic immunomodulatory properties against tumors afforded by GE and GC, the constructed nanoplatform markedly elevates the cytotoxic capacity of tumor-associated macrophages (TAMs) toward lung cancer cells. In an orthotopic lung cancer mouse model, GE-GC alone exerts potent immunomodulatory effects and yields up to 96.2% lung tumor suppression in the absence of additional anticancer chemotherapeutics. This strategy circumvents systemic toxic effects induced by anticancer drugs and fulfills the treatment of lung cancer guided by the \"regulatory conditioning\" principle of traditional Chinese medicine.",
+        "source": "PubMed",
+        "doi": "10.1002/smll.77368",
+        "keyword": "Exosomes",
+        "title_ja": "肺がん免疫療法のための高麗人参エキソソーム被覆金ナノクラスター-siCD47複合体",
+        "summary_ja": "肺がんは致死性の悪性腫瘍で、免疫微小環境との関連が深い。本研究では、金ナノクラスター-siCD47複合体（GC）をコア、高麗人参エキソソーム（GE）をシェルとするナノシステム（GE-GC）を開発した。ネットワーク薬理学解析により、GEが免疫細胞の動員・活性化や腫瘍微小環境の制御に重要な役割を果たす可能性が示された。GEとGCの相乗的な免疫調節作用により、腫瘍関連マクロファージ（TAMs）の肺がん細胞に対する細胞傷害能が著しく向上した。肺がん正所性マウスモデルでは、GE-GC単独で強力な免疫調節効果を示し、追加の抗がん化学療法なしで最大96.2%の肺腫瘍抑制を達成した。本戦略は抗がん薬による全身毒性を回避し、漢方医学の「調節調理」原則に基づく肺がん治療を実現する。"
+      },
+      {
+        "title": "Exosomal ADAM10 Contributes to EMT-Associated Epithelial Phenotypic Changes and Airway Remodeling Following Biomass Smoke-Derived PM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216118/",
+        "abstract": "Exposure to biomass smoke poses public health risks and is a risk factor for chronic obstructive pulmonary disease (COPD). However, the mechanisms underlying airway remodeling in biomass smoke-associated COPD remain incompletely understood. Here, we provide evidence that biomass smoke-derived PM",
+        "source": "PubMed",
+        "doi": "10.1002/smll.77173",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームADAM10はバイオマス燃焼由来PM後のEMT関連上皮表現型変化および気道リモデリングに寄与する",
+        "summary_ja": "バイオマス煙由来PM曝露はCOPDのリスク因子だが、気道リモデリングの機序は未解明である。本研究は、バイオマス煙由来PMがエクソソームADAM10を介して上皮間葉転換（EMT）関連の上皮表現型変化と気道リモデリングに寄与することを示した。"
+      },
+      {
+        "title": "ADSCs/Exos-loaded 3D-printed scaffold promotes tissue repair after spinal cord injury.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214716/",
+        "abstract": "Implanting biomaterials containing exosomes (Exos) or adipose-derived mesenchymal stem cells (ADSCs) are sidered a promising strategy for improving neurological recovery after spinal cord injury (SCI). However, clinical translation faces significant challenges. Combining ADSCs and their derived Exos (ADSCs/Exos) may offer a solution to these limitations.",
+        "source": "PubMed",
+        "doi": "10.1016/j.reth.2026.101227",
+        "keyword": "Exosomes",
+        "title_ja": "ADSCs/Exosを搭載した3Dプリントスキャフォールドが脊髄損傷後の組織修復を促進する。",
+        "summary_ja": "ADSCs/Exos搭載3Dプリントスキャフォールドが脊髄損傷（SCI）後の組織修復を促進する。ExosまたはADSCsを含む生体材料の移植は神経学的回復を改善する有望な戦略とされるが、臨床応用には課題がある。ADSCsとその由来Exos（ADSCs/Exos）の併用がこれらの限界を解決する可能性がある。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Exosomal miR-25-5p suppresses cervical cancer progression by targeting FTO and inducing autophagy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216094/",
+        "abstract": "Cervical cancer remains a substantial global health burden, and autophagy and exosomal miRNAs have emerged as important regulators of tumor progression. However, how cancer-associated fibroblast (CAF)-derived exosomal miRNAs regulate autophagy in cervical cancer cells remains insufficiently defined. In this study, we isolated exosomes from CAFs and investigated their effects on autophagy in various cervical cancer cell lines. We employed a series of molecular biology techniques, including RT-qPCR, Western blot, and immunofluorescence, to assess the expression of miR-25-5p and its target, the fat mass and obesity-associated protein (FTO), as well as markers of autophagy. Functional assays were conducted to evaluate the impact of exosomal miR-25-5p on cervical cancer cell proliferation, apoptosis, and autophagy. miR-25-5p was significantly downregulated in cervical cancer tissues and cell lines and was associated with poor prognosis. CAF-derived exosomes carrying miR-25-5p induced autophagy and apoptosis and suppressed cervical cancer cell proliferation. Mechanistically, miR-25-5p directly targeted FTO, and FTO overexpression attenuated the effects of miR-25-5p on autophagy and cell growth. These findings support a tumor-suppressive role for the CAF-exosome-delivered miR-25-5p/FTO axis in cervical cancer and suggest that this pathway may provide a basis for further investigation of exosomal miRNA-based therapeutic strategies.",
+        "source": "PubMed",
+        "doi": "10.1007/s12032-026-03522-0",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム由来のmiR-25-5pはFTOを標的としオートファジーを誘導することで子宮頸がんの進展を抑制する。",
+        "summary_ja": "子宮頸がんは世界的な健康負担であり、オートファジーとエクソソームmiRNAは腫瘍進展の重要制御因子である。本研究では、がん関連線維芽細胞（CAF）由来エクソソームのmiRNAが子宮頸がん細胞のオートファジーをどう制御するか未解明な点を検討した。CAFからエクソソームを単離し、RT-qPCR、Western blot、免疫蛍光法でmiR-25-5p、標的FTO、オートファジーマーカーを評価した。miR-25-5pは子宮頸がん組織・細胞株で有意に低下し、予後不良と関連した。miR-25-5pを運ぶCAF由来エクソソームはオートファジーとアポトーシスを誘導し、増殖を抑制した。機序としてmiR-25-5pはFTOを直接標的とし、FTO過剰発現はその効果を減弱させた。CAFエクソソーム由来miR-25-5p/FTO軸の腫瘍抑制的役割が示唆された。"
+      },
+      {
+        "title": "A bioactive multifunctional microneedle integrating pancreas-targeted engineered exosomes for diabetic wound regeneration.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214696/",
+        "abstract": "Diabetic chronic wounds remain difficult to heal because persistent diabetic pathology continuously impairs local tissue regeneration. Despite recent promising advances from biomaterial-based therapies, most of state-of-art strategies target the wound microenvironment while providing limited intervention against systemic diabetic pathology. Here, we developed a multifunctional microneedle platform integrating pancreas-targeted exosomes for combined diabetic wound therapy. Engineered exosomes (Exo-B) were secreted by bone marrow-derived mesenchymal stem cells (MSCs) pretreated with Baricitinib, and grafted with a β cell specific aptamer (Exo-BA) to further enhance its accumulation in pancreatic islets and cellular uptake by β cells. These engineered exosomes were shown to effectively alleviate oxidative stress inducing β cell dysfunction by suppressing aberrant mTOR activation and restoring autophagic activity, mitochondrial homeostasis, and glucose stimulated insulin secretion. When loading with Exo-BA, a bilayer microneedle (Exo-BA@SD-MN) composed of hyaluronic acid (HA) tips and a bioactive polyvinyl alcohol/skin secretion of ",
+        "source": "PubMed",
+        "doi": "10.1016/j.bioactmat.2026.12.003",
+        "keyword": "Exosomes",
+        "title_ja": "糖尿病性創傷の再生に向けて、膵臓標的化改変エクソソームを統合した生体活性多機能マイクロニードル",
+        "summary_ja": "糖尿病性慢性創傷は、持続的な糖尿病病態が局所組織再生を妨げるため治癒が困難である。既存の生体材料療法は創傷微小環境を標的とするものが多く、全身の糖尿病病態への介入は限定的である。本研究では、膵臓標的型エクソソームを統合した多機能マイクロニードルプラットフォームを開発した。Baricitinib前処理骨髄由来間葉系幹細胞（MSCs）が分泌する工学化エクソソーム（Exo-B）にβ細胞特異的アプタマーを修飾し（Exo-BA）、膵島への集積とβ細胞への取り込みを亢進させた。Exo-BAは異常なmTOR活性化を抑制し、オートファジー活性、ミトコンドリア恒常性、グルコース刺激インスリン分泌を回復することで、酸化ストレス誘導性β細胞機能障害を軽減した。Exo-BAを担持したヒアルロン酸先端と生体活性PVA/皮膚分泌物からなる二層マイクロニードル（Exo-BA@SD-MN）を構築した。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "**注目トピック5選**\n\n1. **高麗人参エキソソーム被覆金ナノクラスターによる肺がん免疫療法**：植物由来エキソソームをシェルに用いCD47ノックダウンでマクロファージ食食を促進する新規ナノシステム。天然由来素材の免疫療法への応用可能性を示す。\n\n2. **エクソソームADAM10を介したバイオマス煙PMによる気道リモデリング**：COPD発症機序の解明に寄与。環境曝露とエクソソームを結ぶ分子経路の同定は予防・治療標的の探索に重要。\n\n3. **CAF由来エクソソームmiR-25-5pによる子宮頸がん抑制**：FTO標的・オートファジー誘導という新機序。腫瘍微小環境由来エクソソームの二面性理解と治療応用が期待される。\n\n4. **膵臓標的エクソソーム統合マイクロニードルによる糖尿病創傷再生**：局所だけでなく全身の糖尿病病態を標的とする点が革新的。慢性創傷治療の新パラダイムを提示。\n\n5. **ADSCエクソソーム搭載3Dプリント足場による脊髄損傷修復**：生体材料と幹細胞由来エクソソームの融合。神経再生医療の臨床応用に向けた有望な戦略。\n\n**展望**：エクソソーム/sEVsは治療運搬体・バイオマーカー・病態媒介因子として多角的に注目が集まり、植物由来や工学修飾による機能強化が今後の鍵となる。"
+}

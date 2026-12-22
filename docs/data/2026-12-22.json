@@ -1,0 +1,146 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Treatment outcomes and prognostic factors in 104 patients with nK/T-cell lymphoma-a real-world experience.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43220460/",
+        "abstract": "Extranodal NK/T-cell lymphoma (ENKTL) is a rare malignancy. We retrospectively analyzed 104 newly diagnosed patients treated from 2012 to 2024, with a median follow-up of 51.2 months. The 2-year overall survival (OS) and progression-free survival (PFS) were 75.96% and 65.38%. Asparaginase-based therapy achieved an ORR of 80.2% and a CR rate of 74.2%; addition of HDAC and PD-1/PD-L1 inhibitors was associated with an ORR of 91.5% and a CR rate of 87.2%. Univariate analysis identified bone marrow involvement, advanced stage, extranasal involvement, positive EBV-DNA, ECOG ≥2, and treatment regimen as factors associated with OS or PFS. Multivariate analysis showed bone marrow involvement and ECOG ≥2 as independent factors associated with poorer OS and PFS, while novel agent combination was associated with better survival. Among 29 patients receiving HSCT as consolidation, 2-year OS and PFS were 51% and 41%. The P-GemOx regimen, particularly with novel agents, was associated with improved efficacy.",
+        "source": "PubMed",
+        "doi": "10.1080/10428194.2026.2766019",
+        "keyword": "NK cell therapy",
+        "title_ja": "104例nK/T細胞リンパ腫患者における治療成績と予後因子―実臨床での経験",
+        "summary_ja": "ENKTLは稀な悪性腫瘍である。2012〜2024年に新規診断され治療を受けた104例を後方視的に解析した（中央値追跡51.2ヵ月）。2年OSは75.96%、PFSは65.38%。アスパラギナーゼベース療法のORRは80.2%、CR率74.2%で、HDAC阻害薬およびPD-1/PD-L1阻害薬の追加によりORR 91.5%、CR率87.2%と改善した。単変量解析では骨髄浸潤、進行期、節外鼻外病変、EBV-DNA陽性、ECOG≥2、治療レジメンがOSまたはPFSと関連。多変量解析では骨髄浸潤とECOG≥2がOS・PFS不良の独立因子、新規薬剤併用が生存改善と関連した。地固め療法としてHSCTを受けた29例の2年OSは51%、PFSは41%。P-GemOx、特に新規薬剤併用が有効性向上と関連した。"
+      },
+      {
+        "title": "Low-dose co-exposure to T-2 toxin and zearalenone induces time-dependent immunomodulation in the porcine ileum.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110103/",
+        "abstract": "This study investigated the effects of combined oral exposure to T-2 toxin and zearalenone (ZEN) on immune parameters in the porcine terminal ileum. Piglets received T-2 toxin (14.5 μg/kg BW/day; 50% LOAEL) and ZEN (10 μg/kg BW/day; NOAEL) during the peri-weaning period. Tissue cytokine concentrations and percentages of CD4",
+        "source": "PubMed",
+        "doi": "10.1016/j.fct.2026.116529",
+        "keyword": "NK cell therapy",
+        "title_ja": "T-2毒素とゼアラレノンの低用量共曝露は、ブタ回腸において時間依存性の免疫調節を誘導する。",
+        "summary_ja": "本論文は、離乳期の子豚にT-2毒素（14.5 μg/kg BW/day、LOAELの50%）とゼアラレノン（ZEN、10 μg/kg BW/day、NOAEL）を経口共曝露し、回腸末端の免疫パラメータへの影響を検討した。組織サイトカイン濃度およびCD4陽性細胞の割合を測定し、低用量共曝露が時間依存的に免疫調節を誘導することを示した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Protein kinase CK2 (casein kinase-2): structure, mechanism of action, biology, diseases and therapeutic targets.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222164/",
+        "abstract": "Casein kinase 2 (CK2) is a constitutively active, ubiquitously expressed serine/threonine kinase that regulates diverse physiological and pathological processes. Unlike conventional kinases, CK2 lacks activation-loop phosphorylation and second-messenger control, and its activity is governed by subunit composition, substrate availability, post-translational modifications, and subcellular localization. These features enable CK2 to phosphorylate hundreds of substrates that control the cell cycle, survival, transcription, metabolism, and DNA repair. Drawing on more than seven decades of research, this review integrates the historical evolution, structure, enzymatic mechanism, and context-dependent regulation of CK2 with its roles in cellular physiology and human disease. Particular attention is paid to the contribution of CK2 to cancer hallmarks, including proliferation, apoptosis evasion, metabolic reprogramming, invasion, angiogenesis, genome instability, and tumor immune escape through suppression of natural killer (NK)- and T-cell-mediated antitumor immunity, as well as to its emerging roles in infectious, inflammatory, cardiovascular, metabolic and neurological disorders, including diabetes and obesity. The potential diagnostic and prognostic value of CK2 across these pathologies is also summarized, together with a critical appraisal of the therapeutic pipeline, ranging from the first-in-class inhibitor CX-4945 (silmitasertib) to next-generation ATP-competitive, substrate-competitive, and allosteric inhibitors, CK2α/β interface disruptors, proteolysis-targeting chimera (PROTAC)-based degraders, and combination and delivery strategies. Narrow therapeutic windows, off-target effects, and resistance remain key challenges. Biomarker-guided patient selection and context-matched inhibitor strategies may pave the way toward realizing the therapeutic promise of CK2.",
+        "source": "PubMed",
+        "doi": "10.1186/s43556-026-00705-z",
+        "keyword": "NK cell therapy",
+        "title_ja": "プロテインキナーゼCK2（カゼインキナーゼ-2）：構造、作用機序、生物学、疾患および治療標的。",
+        "summary_ja": "Casein kinase 2（CK2）は構成的に活性なユビキタスなSer/Thrキナーゼで、活性化ループリン酸化やセカンドメッセンジャー制御を欠き、サブユニット構成、基質可用性、翻訳後修飾、細胞内局在により活性が制御される。CK2は細胞周期、生存、転写、代謝、DNA修復を制御する多数の基質をリン酸化する。本レビューは70年以上の研究を統合し、CK2の歴史、構造、酵素機構、文脈依存的制御と生理・病態への関与を概説する。特にがんのhallmarks（増殖、アポトーシス回避、代謝リプログラミング、浸潤、血管新生、ゲノム不安定性、NK/T細胞抗腫瘍免疫抑制による免疫逃避）への寄与、および感染症、炎症、心血管、代謝、神経疾患（糖尿病・肥満含む）への関与を論じる。診断・予後バイオマーカー価値と、CX-4945（silmitasertib）から次世代ATP競合阻害薬、基質競合阻害薬、アロステリック阻害"
+      },
+      {
+        "title": "A Plasma Signature of tRNA-Derived Small RNAs as a Novel Molecular Biomarker for Natural Killer/T-Cell Lymphoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216150/",
+        "abstract": "Natural killer/T-cell lymphoma (NKTCL) is an aggressive malignancy with poor prognosis, highlighting the need for non-invasive biomarkers. We performed small RNA sequencing on plasma from NKTCL patients and healthy controls and identified two upregulated tRNA-derived small RNAs (tsRNAs), tsRNA-3004a-GlnCTG and tsRNA-5007c-GlyCCC. We constructed a tsRNA-derived risk score (TRS) using principal component analysis in 68 patients with NKTCL. The combined TRS + PINK-E model improved risk stratification for progression-free survival (PFS) and overall survival (OS) compared with PINK-E alone (12-month AUC: 0.72 vs. 0.64 for PFS; 0.74 vs. 0.68 for OS). Reclassification analysis identified 11 patients upgraded from non-high-risk to high-risk by the combined model; these patients had worse outcomes than non-upgraded patients and outcomes similar to the original high-risk group. The two tsRNAs also showed diagnostic discrimination between patients and healthy controls (AUC up to 0.83), and their plasma levels decreased significantly after treatment in 22 responders but increased overall in seven non-responders. These findings identify a plasma two-tsRNA signature that complements PINK-E for molecular risk stratification and may provide a minimally invasive tool for treatment-response monitoring in NKTCL.",
+        "source": "PubMed",
+        "doi": "10.1002/hon.70307",
+        "keyword": "NK cell therapy",
+        "title_ja": "tRNA由来小分子RNAの血漿シグネチャー：ナチュラルキラー/T細胞リンパ腫の新規分子バイオマーカー",
+        "summary_ja": "NKTCLは予後不良の侵攻性悪性腫瘍であり、非侵襲的バイオマーカーが求められている。NKTCL患者と健常者の血漿small RNA sequencingにより、2つのtsRNA（tsRNA-3004a-GlnCTG、tsRNA-5007c-GlyCCC）の上昇を同定した。68例で主成分分析を用いtsRNA-derived risk score（TRS）を構築。TRS＋PINK-EモデルはPINK-E単独よりPFS・OSのリスク層別化を改善した（12か月AUC：PFS 0.72 vs 0.64、OS 0.74 vs 0.68）。再分類解析では11例が非高リスクから高リスクへupgradeされ、非upgrade例より予後不良で元の高リスク群と同様であった。2つのtsRNAは患者と健常者の鑑別にも有用で（AUC最大0.83）、治療後22例のresponderで有意に低下したが、7例のnon-re"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Exosome-mediated delivery of microRNA-7 reduces EGFR expression and enhances cisplatin response in cervical cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219707/",
+        "abstract": "Cervical cancer remains a leading cause of cancer mortality among women worldwide, with late-stage diagnosis often limiting treatment options. Tumor-suppressive microRNA-7 (miR-7) has emerged as a promising therapeutic agent, but its clinical application is hindered by instability, low cellular uptake, and inefficient intracellular delivery. To address these challenges, we employed an exosome-based delivery approach using adipose-derived stem cell exosomes (ADSC-exos) to transport miR-7 into cervical cancer cells. We demonstrate that ADSC-derived exosomes can be engineered to deliver miR-7, resulting in increased intracellular miR-7 levels, suppression of epidermal growth factor receptor (EGFR) expression, and reduced cell viability and scratch-wound closure. Collectively, these findings provide ",
+        "source": "PubMed",
+        "doi": "10.1016/j.omton.2026.201412",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソームを介したmicroRNA-7の送達は、子宮頸がんにおいてEGFRの発現を低下させ、シスプラチンへの感受性を高める。",
+        "summary_ja": "子宮頸がんは女性の癌死亡の主要因であり、進行期診断では治療選択肢が限られる。腫瘍抑制性microRNA-7（miR-7）は有望な治療薬だが、不安定性、細胞取り込みの低さ、細胞内送達効率の悪さが臨床応用を妨げている。そこで本研究では、脂肪由来幹細胞エクソソーム（ADSC-exos）を用いたエクソソームベースの送達法により、miR-7を子宮頸がん細胞へ輸送した。ADSC由来エクソソームにmiR-7を搭載可能であり、細胞内miR-7レベル上昇、上皮成長因子受容体（EGFR）発現抑制、細胞生存率低下およびスクラッチ創傷閉鎖の抑制が示された。これらの知見は有望な治療戦略を提供する。"
+      },
+      {
+        "title": "Exosome and extracellular vesicle-based therapies in aesthetic medicine: A critical narrative review of current clinical evidence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219611/",
+        "abstract": "Exosome-based products are increasingly used in aesthetic medicine for skin rejuvenation, androgenetic alopecia, and pigmentary disorders, and commercial adoption has outpaced standardized clinical evidence.",
+        "source": "PubMed",
+        "doi": "10.1016/j.jpra.2026.12.004",
+        "keyword": "Exosomes",
+        "title_ja": "美容医療におけるエクソソームおよび細胞外小胞ベースの治療：現在の臨床エビデンスに関する批判的ナラティブレビュー",
+        "summary_ja": "本レビューは、美容医療におけるエクソソームおよび細胞外小胞（EV）ベース治療の現状を批判的に検討したものである。エクソソーム製品は皮膚若返り、男性型脱毛症、色素異常症に対して使用が拡大しているが、商業的普及が標準化された臨床エビデンスの整備を上回っている。著者らは、現行の臨床エビデンスを評価し、製品の不均一性、規制の不足、標準化された評価法の欠如といった課題を指摘している。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Trophoblast and endothelial cell models for gestational diabetes mellitus: A scoping review.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219598/",
+        "abstract": "The objective of this scoping review is to summarise ",
+        "source": "PubMed",
+        "doi": "10.1016/j.metop.2026.100529",
+        "keyword": "Exosomes",
+        "title_ja": "妊娠糖尿病に対する栄養膜細胞および内皮細胞モデル：スコーピングレビュー",
+        "summary_ja": "本スコーピングレビューは、妊娠糖尿病（GDM）研究におけるトロホブラスト細胞モデルと内皮細胞モデルの現状を要約することを目的とする。GDMの病態解明に向け、胎盤由来のトロホブラストや血管内皮細胞を用いたin vitroモデルが広く利用されているが、その樹立方法・由来・培養条件は多様である。本レビューでは関連文献を網羅的に収集し、使用細胞種（初代培養、細胞株、幹細胞由来など）、モデル化手法、GDM関連刺激（高グルコース、インスリン抵抗性、炎症性サイトカイン等）への曝露条件、評価した表現型・分子マーカーを整理する。さらに、各モデルの利点・限界や標準化の欠如、生理学的妥当性の課題を検討し、今後の研究におけるモデル選択の指針と改善点を提示する。"
+      },
+      {
+        "title": "Phosphoproteomic Analysis Reveals the Protective Role of Human Umbilical Cord Mesenchymal Stem Cells in AMPKα2 Knockout Mouse Livers.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219274/",
+        "abstract": "Aging is accompanied by hepatic structural deterioration, cellular senescence, inflammation, and altered intracellular signaling. Human umbilical cord-derived mesenchymal stem cells (hUCMSCs) possess immunomodulatory and paracrine properties, yet their phosphorylation-related effects in the aged liver remain unclear. Here, 22-month-old male AMPKα2-knockout mice received saline (KO-AC) or weekly tail-vein injections of 3.0 × 105 hUCMSCs for 8 weeks (KO-ASC). Representative histology, transmission electron microscopy, and SA-β-gal staining revealed less prominent hepatic structural abnormalities and senescence-associated staining after hUCMSC treatment. Western blotting showed reduced abundance of senescence-associated markers and selected proteins related to caspase-1/pyroptosis-associated signaling. DIA-based phosphoproteomics quantified 4059 phosphopeptides and identified 558 differentially abundant phosphopeptides, including 1 increased and 557 decreased. Enrichment analyses highlighted cell-junction organization, extracellular vesicle-related components, NF-κB, IL-17, and TNF signaling, apoptosis, necroptosis, endocytosis, Hippo signaling, and metabolic pathways. TRIM28 Ser473-containing phosphopeptide abundance was markedly reduced, and Western blotting confirmed decreased total TRIM28 and phospho-TRIM28 Ser473 abundance. In d-galactose-treated AML12 cells, hUCMSC-derived exosomes reduced total GSDMD abundance in both si-NC and si-TRIM28 backgrounds, whereas TRIM28 knockdown alone did not significantly alter GSDMD abundance. These findings indicate broad hepatic phosphoproteome remodeling following hUCMSC treatment.",
+        "source": "PubMed",
+        "doi": "10.1021/acs.jproteome.6c00723",
+        "keyword": "Exosomes",
+        "title_ja": "リン酸化プロテオミクス解析により、AMPKα2ノックアウトマウスの肝臓におけるヒト臍帯間葉系幹細胞の保護的役割が明らかになった。",
+        "summary_ja": "22か月齢雄性AMPKα2ノックアウトマウスにhUCMSCを8週間週1回尾静脈投与したところ、肝構造異常とSA-β-gal染色が軽減し、老化関連マーカーおよびcaspase-1/pyroptosis関連タンパク質の発現が低下した。DIAベースのリン酸化プロテオミクスで4059個のリン酸化ペプチドを定量し、558個の変動（1増加、557減少）を同定。細胞結合組織化、細胞外小胞、NF-κB、IL-17、TNFシグナル、アポトーシス、ネクロプトーシス、エンドサイトーシス、Hippoシグナル、代謝経路が濃縮された。TRIM28 Ser473リン酸化ペプチドおよび総TRIM28・リン酸化TRIM28 Ser473が顕著に減少。d-ガラクトース処理AML12細胞ではhUCMSC由来エクソソームがsi-NCおよびsi-TRIM28両背景で総GSDMDを減少させたが、TRIM28ノックダウン単独ではGSD"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "iPS-MSC-derived small extracellular vesicles suppress inflammation in acute liver failure through miR-181d-5p.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214344/",
+        "abstract": "Induced pluripotent stem cell-derived mesenchymal stem/stromal cells (iPS-MSCs) serve as stable and scalable sources of small extracellular vesicles (sEVs), but their therapeutic potential in acute liver failure (ALF) remains underexplored. Here, we show that iPS-MSC-sEVs confer robust hepatoprotection in a lipopolysaccharide (LPS)/D-galactosamine (D-GalN)-induced ALF mouse model. Small RNA sequencing identifies 15 microRNAs (miRNAs) selectively enriched in iPS-MSC-sEVs, and functional analyses reveal that several of these miRNAs contribute to hepatoprotection, with miR-181d-5p emerging as a key effector. Mechanistically, miR-181d-5p suppresses MAP3K8 expression by targeting its 3'-UTR and attenuates ERK and nuclear factor-κB (NF-κB) signaling. This effect reduces pro-inflammatory cytokine production and alleviates liver injury. Furthermore, elevating a panel of iPS-MSC-sEV-enriched miRNAs (miR-181d-5p, miR-150-5p, and miR-486-5p) in sEVs derived from alternative sources enhances their liver-protective efficacy. This study identifies the miR-181d-5p-MAP3K8-inflammatory cytokine axis as a regulator of liver inflammation in ALF and suggests functional miRNA enrichment as a strategy to improve sEV-based interventions.",
+        "source": "PubMed",
+        "doi": "10.1016/j.isci.2026.118455",
+        "keyword": "sEVs",
+        "title_ja": "iPS-MSC由来の小型細胞外小胞はmiR-181d-5pを介して急性肝不全の炎症を抑制する。",
+        "summary_ja": "iPS-MSC由来sEVはLPS/D-GalN誘発ALFマウスモデルで肝保護作用を示す。small RNA sequencingでsEVに選択的に濃縮される15種のmiRNAを同定し、miR-181d-5pが主要な効果因子であることを明らかにした。miR-181d-5pはMAP3K8の3'-UTRを標的として発現を抑制し、ERKおよびNF-κBシグナルを減弱させることで炎症性サイトカイン産生を抑え、肝障害を軽減する。さらにmiR-181d-5p、miR-150-5p、miR-486-5pを他由来sEVに濃縮すると肝保護効果が増強した。本研究はmiR-181d-5p-MAP3K8-炎症性サイトカイン軸をALFの肝炎症制御機構として提示し、機能的miRNA濃縮によるsEV治療改善戦略を提案する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックを選定します。\n\n**①ENKTLの実臨床成績と予後因子**：希少なNK/T細胞リンパ腫104例の後方視解析で2年OS 76%、アスパラギナーゼベース療法のCR率74%と良好な成績を提示。希少がんのエビデンス蓄積に貢献。\n\n**②tsRNAによるNKTCL新規バイオマーカー**：血漿small RNA解析で2種のtRNA由来小RNAを同定。侵攻性NKTCLの非侵襲的診断・モニタリング法として有望。\n\n**③エクソソームによるmiR-7送達**：脂肪由来エクソソームでmiR-7を子宮頸がんへ送達しEGFR発現低下とシスプラチン感受性増強を実証。不安定なmiRNA治療の実用化に道。\n\n**④iPS-MSC由来sEVの肝保護作用**：miR-181d-5pが急性肝不全の炎症抑制の主要因子と同定。無細胞療法としてのsEV応用の可能性を示す。\n\n**⑤美容医療におけるEV治療の批判的レビュー**：商業的普及が先行する現状に対し、標準化された臨床エビデンスの不足を指摘。適正な評価基準整備の必要性を訴える。\n\n全体として、EV/sEVの治療応用とリキッドバイオマーカー開発が進展しつつあり、希少がん・難治性疾患への精密医療実装が今後の展望となる。"
+}

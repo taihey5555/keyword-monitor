@@ -1,0 +1,123 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Synergistic and integrated drug delivery systems targeting multiple pathological pathways in Alzheimer's disease.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226875/",
+        "abstract": "Alzheimer's disease (AD) involves complex, interacting pathologies, and single-target therapies have achieved limited clinical success. A major reason for this is that most drug delivery systems (DDSs) treat blood-brain barrier (BBB) penetration and disease pathology as separate issues rather than integrated challenges. This review proposes a framework linking delivery strategies to AD progression, encompassing an early phase focused on amyloid beta (Aβ), an inflammation-driven phase, and a later phase focused on tau. For each phase, we highlight the technologies suited to the dominant pathology. These include receptor-mediated transcytosis (RMT) and nose-to-brain (N2B) delivery in the early stages, reactive oxygen species (ROS)-responsive nanoplatforms and exosome-based carriers for microgliosis-driven inflammation, and cell-penetrating peptides (CPPs), MR-guided focused ultrasound, and PEGylated stealth nanoparticles for established diseases. Furthermore, we critically compared multivalent ligand systems and demonstrated that adding more targeting ligands does not necessarily enhance brain delivery. Instead, an optimal ligand density appears to exist, beyond which nanocarriers are diverted toward lysosomal degradation. This tradeoff has received limited attention in previous studies. Finally, we examined why no nanotechnology-based DDS has been granted regulatory approval for AD despite two decades of preclinical progress. We identified manufacturing scale-up, batch consistency, nanocarrier toxicity, and the lack of a dedicated regulatory pathway as recurring barriers. Rather than claiming that these platforms can reverse AD, we argue that stage-matched, multivalent, and stimulus-responsive delivery represents a promising, but largely preclinical strategy. Addressing these barriers is essential before such approaches can be translated into clinical practice.Clinical trial number: Not applicable.",
+        "source": "PubMed",
+        "doi": "10.1186/s11671-026-05185-2",
+        "keyword": "Exosomes",
+        "title_ja": "アルツハイマー病における複数の病態経路を標的とする相乗的かつ統合的な薬物送達システム",
+        "summary_ja": "アルツハイマー病（AD）は複雑に相互作用する病態を伴い、単一標的療法の臨床的成功は限定的である。多くのdrug delivery system（DDS）が血液脳関門（BBB）透過と病態を別個の問題として扱うことが一因である。本レビューは、Aβ期、炎症駆動期、tau期の進行段階に応じて送達戦略を対応づける枠組みを提案する。各期に適した技術として、初期の受容体介在性トランスサイトーシス（RMT）とnose-to-brain（N2B）送達、ミクログリア活性化炎症に対するROS応答性ナノプラットフォームとexosome担体、確立期の細胞透過性ペプチド（CPP）、MR誘導集束超音波、PEG化ステルスナノ粒子を挙げる。多価リガンド系の比較では、リガンド追加が必ずしも脳送達を高めず、最適密度を超えるとリソソーム分解へ逸脱することを示す。さらに、20年の前臨床進展にもかかわらずADでナノ技術DDSの承認が"
+      },
+      {
+        "title": "Catharanthus roseus-Derived Nanovesicle Modified Dual-Site Nanozyme for Augmented Chemodynamic/Immune Synergistic Therapy of TNBC via Orchestrating Innate and Adaptive Immunity Activation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226278/",
+        "abstract": "Chemodynamic therapy (CDT) of Fe-based nanozymes presents therapeutic potential for triple-negative breast cancer (TNBC), while its efficiency is limited by the insufficient catalytic capacity and the inherent immunosuppression of TNBC. In this study, Mn-doped MIL-101 (Fe) nanozyme (FeMn MOF) was constructed via a bimetallic catalytic activity regulation strategy, which was subsequently integrated with Catharanthus roseus leaf-derived exosome-like nanovesicles (CLDENs) to formulate a synergistic immunotherapy and CDT platform (CLDEN@FeMn) for TNBC. Within the architecture of CLDEN@FeMn, CLDENs served not only as biocompatible carriers for FeMn MOF but also utilized their intrinsic properties to activate the pathway of NF-κB and repolarize M2 macrophages into M1 phenotype. This repolarization augmented the innate immune response and reprogrammed the immunosuppressive tumor microenvironment (TME) of TNBC. FeMn MOF eliminated the solid tumor via enhanced CDT and mediated CDT-induced immunogenic cell death (ICD), which released damage-associated molecular patterns (DAMPs) that enhanced the adaptive immune response for further apoptosis. CLDEN@FeMn nanoplatform improved the antitumor efficiency through a tripartite mechanism: (1) CLDENs modulated the immunosuppressive TME and reversed macrophage polarization to activate the innate immune response. (2) The doping of Mn increased the catalytic potential of FeMn MOF and accelerated the electron transfer, which performed the robust CDT and ICD effects for the satisfied tumor-killing efficacy. (3) Fe and Mn in FeMn MOF derived the occurrence of ferroptosis and activated the c-GAS pathway of tumor cells, respectively. The processes also promoted dendritic cell (DC) maturation and amplified the adaptive immune response. This study establishes a synergistic immuno-CDT strategy, which offers a promising avenue for the treatment of TNBC.",
+        "source": "PubMed",
+        "doi": "10.1021/acsami.6c23966",
+        "keyword": "Exosomes",
+        "title_ja": "カタラントゥス・ロセウス由来ナノ小胞修飾デュアルサイトナノザイムによる、自然免疫および獲得免疫の活性化を orchestrate したTNBCの増強化学力学/免疫相乗療法",
+        "summary_ja": "Fe系ナノザイムによる化学動力学療法（CDT）はTNBC治療の可能性を持つが、触媒能不足とTNBCの免疫抑制性が課題である。本研究では二金属触媒活性制御戦略によりMnドープMIL-101(Fe)ナノザイム（FeMn MOF）を構築し、Catharanthus roseus葉由来エクソソーム様ナノベシクル（CLDENs）と統合してCLDEN@FeMnプラットフォームを開発した。CLDENsは生体適合性担体として機能しつつ、NF-κB経路を活性化しM2マクロファージをM1へ再分極させ、自然免疫応答を増強し免疫抑制性TMEを再プログラムした。FeMn MOFは増強CDTで固形腫瘍を除去し、ICDを誘導してDAMPsを放出、適応免疫応答を強化した。CLDEN@FeMnは三機構で抗腫瘍効果を向上させた：(1) CLDENsによるTME調節とマクロファージ再分極、(2) Mnドープによる触媒能・電子移"
+      },
+      {
+        "title": "Exploring megakaryocyte-derived exosome-related candidate genes in immune thrombocytopenia via integrated bioinformatics analysis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226244/",
+        "abstract": "Primary immune thrombocytopenia (ITP) is an immunologically mediated disorder that poses considerable challenges in diagnosis and clinical management, rendering mechanistic investigations into its pathogenesis particularly critical. Nevertheless, the expression profiles and functional roles of exosome‑related genes in megakaryocytes remain largely unexplored. In this study, we therefore integrated single‑cell transcriptomics with multi‑omics validation to investigate the potential mechanistic contributions of megakaryocyte exosome‑associated genes in ITP. A total of 207 differentially expressed exosome‑related genes were identified from bone marrow CD34",
+        "source": "PubMed",
+        "doi": "10.1080/15384101.2026.2780375",
+        "keyword": "Exosomes",
+        "title_ja": "統合バイオインフォマティクス解析による免疫性血小板減少症における巨核球由来エクソソーム関連候補遺伝子の探索",
+        "summary_ja": "原発性免疫性血小板減少症（ITP）は免疫学的機序による疾患で、診断・臨床管理に課題が多く、病態解明が重要である。しかし巨核細胞におけるexosome関連遺伝子の発現プロファイルと機能的役割はほとんど未解明である。本研究ではsingle-cell transcriptomicsとmulti-omics validationを統合し、ITPにおける巨核細胞exosome関連遺伝子の機序的寄与を検討した。骨髄CD34（以降の記載は途切れている）から207個の differentially expressed exosome-related genes を同定した。"
+      },
+      {
+        "title": "Mesenchymal Stem Cell-Derived Extracellular Vesicles (MSC-EVs) in Cancer: Drivers of Pro- and Antitumour Activity.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225308/",
+        "abstract": "Extracellular vesicles (EVs) are a principal channel of intercellular communication in cancer, and EVs from mesenchymal stem/stromal cells occupy a contested position. They reproduce much of the immunomodulatory and reparative activity of their parent cells without the risks of living-cell therapy and can be engineered for tumour targeting, yet have been reported to promote epithelial-mesenchymal transition, angiogenesis, and chemoresistance in selected models. This narrative review synthesises evidence on both sides of this duality and argues that the apparent contradiction reflects context: tissue source, donor state, passage number, culture and priming conditions, isolation method, dose, and tumour type and stage. We review the molecular basis (RNA and protein cargo), effects on the tumour microenvironment and antitumour immunity, and cancer stem cell and tumorigenicity considerations. Despite growing clinical EV research and safety precedents outside oncology, no phase II or combined phase I/II oncology trial of mesenchymal stem/stromal cell-derived EVs has been completed, and their antitumour efficacy in patients remains unestablished. This gap, with the lack of standardised potency assays, is the central obstacle to translation.",
+        "source": "PubMed",
+        "doi": "10.32604/or.2026.090334",
+        "keyword": "Exosomes",
+        "title_ja": "間葉系幹細胞由来細胞外小胞（MSC-EV）のがんにおける役割：抗腫瘍活性と促腫瘍活性の両方を駆動する因子",
+        "summary_ja": "間葉系幹細胞由来細胞外小胞（MSC-EV）は、がんにおける細胞間通信の主要経路であり、その位置づけは議論が分かれる。親細胞の免疫調節・修復活性を生細胞療法のリスクなしに再現し、腫瘍標的化への工学改変も可能だが、一部モデルでは上皮間葉転換、血管新生、化学療法耐性を促進すると報告されている。本レビューはこの二面性の証拠を統合し、矛盾は組織源、ドナー状態、継代数、培養・プライミング条件、単離法、用量、腫瘍種・病期という文脈に依存すると論じる。RNA・タンパク質カーゴの分子基盤、腫瘍微小環境・抗腫瘍免疫への影響、がん幹細胞・腫瘍形成性を概説する。腫瘍学外では安全性の先例があるものの、MSC-EVの第II相または第I/II相併合試験は完了しておらず、患者での抗腫瘍効果は未確立である。標準化された効力アッセイの欠如とともに、このギャップが翻訳の中心的障壁である。"
+      },
+      {
+        "title": "Exosomal Glycyl-tRNA Synthetase Is Associated with Resistance-Associated Phenotypes in HR-Positive Breast Cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225275/",
+        "abstract": null,
+        "source": "PubMed",
+        "doi": "10.32604/or.2026.093942",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム性グリシルtRNA合成酵素はHR陽性乳癌における耐性関連表現型と関連している。",
+        "summary_ja": "提供された情報には論文の本文が含まれていないため、要約できません。タイトルのみから推測すると、HR陽性乳癌において、エクソソーム由来のグリシルtRNA合成酵素（Glycyl-tRNA Synthetase）が薬剤耐性関連表現型と関連していることを示す研究と思われますが、内容が「None」のため具体的な要約は不可能です。論文の抄録や本文をご提供ください。"
+      },
+      {
+        "title": "Emerging frontiers in cancer immunotherapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43224376/",
+        "abstract": "Cancer immunotherapy uses the immune system to recognize and eliminate malignant cells and is now an important part of cancer treatment. Despite significant advances in conventional treatments such as surgery, chemotherapy, and radiotherapy, many cancers continue to exhibit relapse, metastasis, and therapeutic resistance, highlighting the need for more effective and durable treatment strategies. Tumor progression is strongly influenced by the complex interactions within the tumor microenvironment (TME), where immunosuppressive cells, inhibitory cytokines, metabolic alterations, and immune checkpoint pathways collectively impair antitumor immunity and promote immune escape. In recent years, major breakthroughs in immunotherapy have significantly improved clinical outcomes across both hematological and solid malignancies. Immune checkpoint inhibitors targeting PD-1, PD-L1, and CTLA-4 have demonstrated durable responses in several advanced cancers, while adoptive cell therapies, particularly chimeric antigen receptor (CAR) T-cell therapy, have shown remarkable success in hematologic malignancies. In addition, emerging approaches including CAR-NK cells, monoclonal and bispecific antibodies, cytokine therapies, cancer vaccines, oncolytic viruses, and exosome-based therapeutics are further expanding the immunotherapy landscape. However, challenges such as tumor heterogeneity, antigen escape, limited immune cell infiltration, and treatment-associated toxicities continue to restrict therapeutic efficacy. This review summarizes the major classes of cancer immunotherapy, their mechanisms of action, clinical applications, advantages, and current limitations, while also highlighting recent advances and combination strategies aimed at overcoming immune resistance and improving long-term cancer control. Rather than treating these modalities as independent categories, we further interpret them through six recurrent barriers immune ignorance, immune exclusion, immunosuppressive signaling, T-cell exhaustion, metabolic restriction, and adaptive resistance and evaluate which interventions are most likely to overcome each barrier. This barrier-oriented synthesis highlights why clinical success depends less on adding agents indiscriminately than on identifying the dominant, measurable bottleneck in an individual tumor and matching treatment to that bottleneck.",
+        "source": "PubMed",
+        "doi": "10.1186/s12929-026-01309-z",
+        "keyword": "Exosomes",
+        "title_ja": "がん免疫療法の新たなフロンティア",
+        "summary_ja": "がん免疫療法は免疫系を利用して悪性細胞を認識・排除する治療法で、手術・化学療法・放射線療法後の再発や転移、治療抵抗性への対策として重要である。腫瘍微小環境（TME）では免疫抑制細胞、抑制性サイトカイン、代謝変化、免疫チェックポイント経路が抗腫瘍免疫を障害し免疫逃避を促進する。PD-1、PD-L1、CTLA-4阻害薬は進行がんに持続的奏効を示し、CAR-T細胞療法は血液悪性腫瘍で顕著な成果を上げた。CAR-NK細胞、モノクローナル・二特異性抗体、サイトカイン療法、がんワクチン、腫瘍溶解ウイルス、エキソソーム治療も台頭している。一方、腫瘍不均一性、抗原逃避、免疫細胞浸潤制限、毒性が課題である。本レビューは各治療法の機序・臨床応用・利点・限界を概説し、免疫無知、免疫排除、免疫抑制シグナル、T細胞疲弊、代謝制限、適応抵抗の6障壁から介入を評価する。臨床成功は薬剤の無差別追加より、個別腫瘍の主要で測"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Purification of Small Extracellular Vesicles (sEVs) from Virus-Infected Cells by Using Size Exclusion Chromatography and Yield-Enhancement via Activation of the Purinergic Receptor P2RX7.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226922/",
+        "abstract": "Research on small extracellular vesicles (sEVs) has steadily increased in recent years and so has the interest in developing reliable methods to purify sEVs from various biological sources. In this chapter, we present a size exclusion chromatography (SEC) - based purification method that has been modified to purify sEVs produced after virus infection and additional activation of the purinergic receptor P2X7 (P2RX7) to boost sEV production. This allows not only the investigation of sEVs produced after virus infection but also to represent a novel approach to start and significantly increase production of sEVs within only 30 min by activation of P2RX7, e.g., if the viability of cells after infection is a concern. Analysis of sEVs provides a mechanism to assess associated proteins in sEVs or even responses to therapeutics. Since P2RX7 stimulation is optional, sEVs may be isolated directly from the cell culture media as well. This protocol allows to obtain pure sEV material within 1 day of work, while not requiring specialized equipment other than an ultracentrifuge. Given their natural role as carriers of bioactive proteins, sEVs are increasingly investigated, making this protocol useful for supporting downstream analyses that are essential for protein therapeutics discovery and characterization.",
+        "source": "PubMed",
+        "doi": "10.1007/978-1-0716-5751-5_15",
+        "keyword": "sEVs",
+        "title_ja": "サイズ排除クロマトグラフィーを用いたウイルス感染細胞からの小型細胞外小胞（sEVs）の精製と、プリンレセプターP2RX7の活性化による収量増強",
+        "summary_ja": "本論文は、ウイルス感染細胞からsmall extracellular vesicles（sEVs）を精製するプロトコルを提示する。size exclusion chromatography（SEC）を基盤とし、purinergic receptor P2X7（P2RX7）の活性化によりsEV産生を増強する改良法である。P2RX7刺激は任意で、30分でsEV産生を開始・大幅増加でき、感染後の細胞 viability が懸念される場合に有用。刺激なしでも細胞培養培地から直接sEVを単離可能。超遠心機以外の特殊機器を要せず、1日で純粋なsEV材料を取得できる。sEVは生理活性タンパク質の担体として注目され、本プロトコルはprotein therapeuticsの発見・特性評価に資する下流解析を支援する。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックを選定します。\n\n**1. AD向け統合DDS**：BBB透過と多病態経路を同時標的とするDDS設計の必要性を提唱。単一標的療法の限界を踏まえ、統合的アプローチが今後のAD治療開発の鍵となる。\n\n**2. TNBC向けナノザイム免疫療法**：植物由来ナノベシクル修飾FeMn MOFがCDTと自然・獲得免疫活性化を協調。免疫抑制性TNBCへの新規複合戦略として有望。\n\n**3. ITPにおける巨核細胞由来エクソソーム遺伝子**：single-cell解析等でexosome関連遺伝子プロファイルを解明。ITPの病態理解と診断・管理改善への貢献が期待される。\n\n**4. MSC-EVの二面性**：抗腫瘍・促腫瘍双方の作用が報告され、がん治療応用には慎重な評価と工学改変が必要。生細胞療法のリスク回避と標的化の利点が注目される。\n\n**5. ウイルス感染細胞由来sEV精製法**：SECとP2RX7活性化による収量増強プロトコルを提示。sEV研究の再現性・効率向上に寄与し、感染症・ワクチン分野への展開が期待される。"
+}

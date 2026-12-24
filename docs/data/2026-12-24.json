@@ -1,0 +1,103 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Immunological Investigation and Treatment in Recurrent Implantation Failure and Recurrent Pregnancy Loss: Position Statement.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230873/",
+        "abstract": "The immune system plays a pivotal role in embryo implantation, placentation, and the establishment and maintenance of pregnancy. However, identifying an immunological abnormality in a patient with infertility does not necessarily imply causality, confer prognostic value, or justify therapeutic intervention. This position statement provides practical, evidence-based recommendations on the investigation and management of immunological factors in recurrent implantation failure and recurrent pregnancy loss. Recommendations are based primarily on guidance issued by the European Society of Human Reproduction and Embryology and the American Society for Reproductive Medicine, complemented by recent international consensus statements on the ethical use of adjunct interventions in reproductive medicine. Current evidence supports routine immunological investigation and treatment only for antiphospholipid syndrome, although societies differ on when to test in recurrent pregnancy loss; thyroid dysfunction should also be appropriately assessed and managed. In contrast, routine assessment of peripheral or uterine natural killer cells, killer-cell immunoglobulin-like receptor and human leukocyte antigen-C genotyping, cytokine profiling, and broad autoimmune panels is not supported by current evidence. Likewise, empirical use of corticosteroids, intravenous immunoglobulin, lipid emulsions, tacrolimus, granulocyte colony-stimulating factor, paternal lymphocyte immunization, and plasmapheresis cannot be recommended outside well-designed clinical research. Any exceptional use of immunological adjuncts should follow comprehensive counseling, explicit informed consent, and careful documentation, and should never be driven solely by patient request. Until robust evidence demonstrates improvements in live birth rates and maternal-fetal safety, clinicians should prioritize evidence-based practice, avoid unnecessary medicalization, and protect patients from avoidable physical, emotional, and financial harm.",
+        "source": "PubMed",
+        "doi": "10.5935/1518-0557.20260144",
+        "keyword": "NK cell therapy",
+        "title_ja": "反復着床不全および反復流産における免疫学的検査と治療：立場表明",
+        "summary_ja": "本声明は、反復着床不全と反復流産における免疫学的要因の検査・管理に関する実践的かつエビデンスに基づく推奨を示す。免疫系は胚着床・胎盤形成・妊娠維持に重要だが、免疫異常の同定は因果性や予後指標、治療正当化を意味しない。推奨は主にESHREとASRMの指針、最近の国際コンセンサスに基づく。現状のエビデンスが日常的検査・治療を支持するのは抗リンソ脂質症候群のみだが、反復流産での検査時期は学会間で見解が異なる。甲状腺機能異常も適切に評価・管理すべきである。一方、末梢血・子宮NK細胞、KIR・HLA-C遺伝子型、サイトカインプロファイル、広範な自己免疫パネルの日常的評価は支持されない。副腎皮質ステロイド、IVIG、脂肪乳剤、タクロリムス、G-CSF、父親リンパ球免疫療法、血漿交換の経験的使用も、適切な臨床研究外では推奨できない。例外的使用は十分なカウンセリング、明示的同意、記録を要し、患者要望のみで"
+      },
+      {
+        "title": "The emerging role of unconventional T cells in active pulmonary tuberculosis: Current insights and future perspectives.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228504/",
+        "abstract": "Tuberculosis (TB) is one of the most devastating infectious diseases affecting India and the world attributed to Mycobacterium tuberculosis (M. tb), which affects approximately about 10.7 million people and results in the death of more than 1.2 million people each year. Although decades of research have been conducted, there are still no validated correlates of protection (CoPs) to aid vaccine formulation. While required, conventional CD4",
+        "source": "PubMed",
+        "doi": "10.1016/j.ijtb.2026.07.025",
+        "keyword": "NK cell therapy",
+        "title_ja": "活動性肺結核における非従来型T細胞の新たな役割：現在の知見と今後の展望",
+        "summary_ja": "本論文は、活動性肺結核における非従来型T細胞の新たな役割を概説する。結核はM. tuberculosisにより引き起こされ、年間約1070万人が罹患し120万人以上が死亡する深刻な感染症である。数十年の研究にもかかわらず、ワクチン開発を支援する有効な防御相関（CoP）は未だ確立されていない。従来型CD4陽性T細胞の重要性は認識されているが、非従来型T細胞の関与に注目が集まっている。本稿では現在の知見と今後の展望をまとめている。"
+      },
+      {
+        "title": "Low Dose Radiation by Lutetium-177 Abrogates NK-92 Cell Proliferation without Compromising Cytotoxicity against Prostate Cancer Cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225309/",
+        "abstract": "Adoptive natural killer (NK) cell therapy is a promising \"off-the-shelf\" approach for advanced solid malignancies. NK-92 cells can be expanded at scale and have broad antitumor activity but require irradiation to prevent ",
+        "source": "PubMed",
+        "doi": "10.32604/or.2026.083013",
+        "keyword": "NK cell therapy",
+        "title_ja": "ルテチウム-177による低線量放射線は、前立腺がん細胞に対する細胞傷害性を損なうことなくNK-92細胞の増殖を抑制する。",
+        "summary_ja": "ルテチウム-177（Lu-177）による低線量放射線照射が、前立腺癌細胞に対する細胞傷害性を損なわずにNK-92細胞の増殖を抑制するかを検討した研究。NK-92細胞は大規模拡張可能で広範な抗腫瘍活性を持つが、養子NK細胞療法では増殖防止のための照射が必要とされる。本論文は、Lu-177照射がNK-92細胞の増殖を抑制しつつ、前立腺癌細胞への細胞傷害性を維持することを示唆している。"
+      },
+      {
+        "title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225277/",
+        "abstract": null,
+        "source": "PubMed",
+        "doi": "10.32604/or.2026.082480",
+        "keyword": "NK cell therapy",
+        "title_ja": "軟部肉腫における免疫チェックポイント阻害：治療効果とバイオマーカーの探索",
+        "summary_ja": "提供された情報には論文の本文や抄録が含まれておらず、タイトル「Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration」のみが示されています。内容が「None」となっているため、治療効果やバイオマーカー探索の具体的な知見を要約することができません。要約を作成するには、抄録または本文のテキストをご提供ください。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Dual-engineered dendritic cell-derived small extracellular vesicles couple T-cell priming with checkpoint reprogramming for synergistic immunotherapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230337/",
+        "abstract": "Immunotherapy has transformed cancer treatment, yet cell-based therapies remain complex and costly, and immune checkpoint blockade (ICB) agents often suffer from limited stability and poor T-cell selectivity. Here, we develop an engineered dendritic cell-derived small extracellular vesicle (DC-sEV) nanoplatform for combinatorial immunotherapy ",
+        "source": "PubMed",
+        "doi": "10.1016/j.cej.2026.185038",
+        "keyword": "sEVs",
+        "title_ja": "二重工学設計した樹状細胞由来の小型細胞外小胞は、T細胞プライミングとチェックポイント再プログラミングを連携させ、相乗的な免疫療法を実現する。",
+        "summary_ja": "樹状細胞由来小細胞外小胞（DC-sEV）を二重に工学設計したナノプラットフォームを開発。細胞療法の複雑さ・高コスト、免疫チェックポイント阻害（ICB）薬の安定性・T細胞選択性の課題に対し、T細胞プライミングとチェックポイント再プログラミングを連携させ、相乗的免疫療法を実現する。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の注目トピック5選：\n\n1. **反復着床不全・流産の免疫学的検査**：ESHRE等の立場声明は、免疫異常の同定が因果性や治療正当化を意味しないと慎重な姿勢を示した。生殖免疫分野の過剰検査・過剰治療に警鐘を鳴らす点で重要。\n\n2. **肺結核における非従来型T細胞**：年間1070万人罹患・120万人死亡の結核に対し、MAIT細胞等の役割解明は新規ワクチン・治療標的の基盤となり得る。\n\n3. **Lu-177照射によるNK-92細胞の増殖制御**：養子NK細胞療法の課題である「増殖制御と抗腫瘍活性の両立」を示した概念実証。前立腺癌への応用可能性を示す。\n\n4. **軟部肉腫の免疫チェックポイント阻害**：希少癌での有効性・バイオマーカー探索は、適応拡大と患者選別の鍵となる。\n\n5. **二重工学設計DC-sEV**：T細胞プライミングとチェックポイント再プログラミングを単一ナノプラットフォームで実現。細胞療法の複雑さ・コスト課題を克服する次世代免疫療法として有望。\n\n全体として、免疫療法の精密化・低コスト化と、生殖免疫におけるエビデンス重視の潮流が際立つ。"
+}

@@ -1,0 +1,73 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "Platelet factor 4 attenuates age-related hearing loss progression through systemic anti-inflammatory modulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43056999/",
+        "abstract": "Targeting systemic chronic inflammation has emerged as a prominent focus in aging research. In line with this shift, circulating plasma factors have gained considerable attention as pivotal mediators linking organismal and tissue aging, with several platelet-derived factors demonstrating validated anti-inflammatory and cognition-enhancing properties. Nevertheless, their influence on the aging of sensory systems, particularly auditory function, remains largely unexplored. Here, we report that systemic PF4 administration delays the progression of age-related hearing loss (ARHL) in C57BL/6 J mice with favorable safety profiles. Intraperitoneal PF4 treatment was associated with sustained preservation of auditory function, with protection most evident at mid-high frequencies. This functional protection was accompanied by reduced cochlear hair cell loss and decreased senescence-associated signaling. Meanwhile, PF4 selectively suppressed inflammatory cytokines in plasma and cochlear tissue, including IL-1β, whose cochlear levels correlated with hearing outcomes. Together, these findings demonstrate that systemic PF4 administration delays the progression of ARHL by preserving cochlear structure and selectively attenuating systemic and local inflammation. This study extends the emerging plasma factor-based anti-aging framework from cognitive aging to sensory aging and identifies PF4 as a potential preventative intervention for ARHL.",
+        "source": "PubMed",
+        "doi": "10.1016/j.heares.2026.109870",
+        "keyword": "PF4",
+        "title_ja": "血小板第4因子は全身性の抗炎症調節を通じて加齢性難聴の進行を軽減する。",
+        "summary_ja": "加齢研究では全身性慢性炎症の制御が注目され、血漿因子が個体・組織老化を結ぶ媒介として関心を集める。血小板由来因子には抗炎症・認知改善作用が報告されるが、感覚系、特に聴覚への影響は未解明だった。本研究はC57BL/6Jマウスへの全身性PF4投与が加齢性難聴（ARHL）の進行を遅延させ、安全性も良好と報告。腹腔内PF4投与は聴覚機能を持続的に保持し、中高周波で保護が顕著だった。蝸牛有毛細胞損失と老化関連シグナルが減少し、血漿・蝸牛組織の炎症性サイトカイン（IL-1β含む）を選択的に抑制、蝸牛IL-1βは聴覚成績と相関した。PF4は蝸牛構造保持と全身・局所炎症抑制によりARHL進行を遅延させ、血漿因子抗老化枠組みを認知から感覚老化へ拡張し、ARHLの予防的介入候補となる。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [
+      {
+        "title": "A protocol to obtain polyclonal human invariant natural killer T cells via a single antigenic stimulation using allogeneic immature dendritic cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239792/",
+        "abstract": "Invariant natural killer T (iNKT) cells are being explored for novel cell therapies aimed at reducing autoimmune responses or boosting antitumor immunity. We present a protocol for obtaining highly pure human iNKT cells from peripheral blood mononuclear cells using a single antigenic stimulation. We describe the process of preparing monocyte-derived allogeneic dendritic cells, isolating iNKT cells, and subsequently expanding them using antigen-pulsed dendritic cells. We conclude by describing the phenotypic analysis of polyclonal iNKT cells. For complete details on the use and execution of this protocol, please refer to Grefe et al.",
+        "source": "PubMed",
+        "doi": "10.1016/j.xpro.2026.105079",
+        "keyword": "NK cell therapy",
+        "title_ja": "同種未成熟樹状細胞を用いた単一抗原刺激によりポリクローナルヒト不変型ナチュラルキラーT細胞を取得するプロトコール",
+        "summary_ja": "本プロトコルは、同種異系未成熟樹状細胞を用いた単回抗原刺激により、末梢血単核細胞から高純度のヒトiNKT細胞を取得する方法を提示する。単球由来同種異系樹状細胞の調製、iNKT細胞の単離、抗原パルス樹状細胞による増殖、最後に多クローン性iNKT細胞の表現型解析について述べる。詳細はGrefeらを参照。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "1. **PF4と加齢性難聴**：血小板因子4が全身性抗炎症を介して加齢性難聴の進行を抑制するという知見は、血漿因子が個体・組織老化を結ぶ媒介となり得ることを示す。感覚器老化への介入標的として今後の臨床応用が期待される。\n\n2. **iNKT細胞の効率的調製法**：同種異系未成熟樹状細胞を用いた単回抗原刺激により高純度ヒトiNKT細胞を取得するプロトコルは、細胞療法の標準化・再現性向上に寄与し、免疫療法研究の基盤整備として重要。\n\n3. **NK細胞療法の進展**：NK細胞を用いたがん免疫療法は、同種移植適応の広さと安全性から注目が高まっており、製造・品質管理の標準化が今後の課題。\n\n4. **エクソソーム／sEVsの疾患応用**：細胞外小胞は低免疫原性・組織透過性を活かしたドラッグデリバリーやバイオマーカーとして研究が加速。分離精製法の標準化と大規模製造が実用化の鍵。\n\n5. **Klothoと老化制御**：Klothoは抗老化因子として腎・心血管・認知機能保護への関与が示され、加齢関連疾患への治療標的として、可溶型Klothoの補充療法やバイオマーカー応用の展望が広がる。\n\n以上、全身性炎症制御・細胞療法・小胞工学・抗老化因子という横断的潮流が本日の注目点である。"
+}

@@ -1,0 +1,62 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "[Frontier advances in precision gene editing for anti-tumor therapy].",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241327/",
+        "abstract": "Gene therapy has emerged as a groundbreaking frontier strategy in oncology due to its high specificity, low systemic toxicity, and outstanding advantages in overcoming drug resistance. This article systematically reviews the latest research advancements in gene therapy for tumors, with a focus on core technologies such as Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR)-Cas9 precision gene editing, base editing, and epigenomic editing, as well as engineered immune cell therapies including chimeric antigen receptor T (CAR-T) cell, chimeric antigen receptor natural killer cell (CAR-NK), and gene-edited tumor-infiltrating lymphocytes. The review aims to elucidate their molecular mechanisms and summarize key progress and representative breakthroughs in clinical translation. Precision gene editing can target and modify tumor-associated genes to directly inhibit the malignant progression of tumors, while also being used to modify immune cells to enhance the body's anti-tumor immune response. Despite significant progress in preclinical and clinical studies, the field still faces challenges such as off-target risks, limited delivery efficiency, immunogenicity, and high production costs. This review systematically summarizes the precision gene-editing technologies and their applications in cancer therapy, providing an important reference for subsequent research and clinical translation. Future research needs to continuously optimize editing technologies, improve editing precision and safety, develop combination therapy strategies, and accelerate clinical translation, ultimately providing tumor patients with safer, more economical, and groundbreaking novel treatment options.",
+        "source": "PubMed",
+        "doi": "10.13345/j.cjb.260225",
+        "keyword": "NK cell therapy",
+        "title_ja": "［抗肿瘤治疗的精准基因编辑前沿进展］",
+        "summary_ja": "本論文は、腫瘍に対する遺伝子治療の最新動向をレビューしたものである。高い特異性と低い全身毒性、薬剤耐性克服の利点から、遺伝子治療は腫瘍学の革新的戦略となっている。CRISPR-Cas9精密遺伝子編集、塩基編集、エピゲノム編集などのコア技術と、CAR-T細胞、CAR-NK細胞、遺伝子編集腫瘍浸潤リンパ球などの改変免疫細胞療法に焦点を当て、分子機構と臨床応用の進展を概説している。精密遺伝子編集は腫瘍関連遺伝子を標的改変して悪性進行を直接抑制し、免疫細胞改変により抗腫瘍免疫応答を強化する。しかし、オフターゲットリスク、送達効率の限界、免疫原性、高製造コストなどの課題が残る。今後は編集技術の最適化、精度と安全性の向上、併用療法戦略の開発、臨床応用の加速が必要であり、より安全で経済的な新規治療選択肢の提供が期待される。"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "# 注目すべき5つのトピック\n\n**1. 精密ゲノム編集による抗腫瘍治療**：CRISPR-Cas9、塩基編集、エピゲノム編集を統合したレビュー。高い特異性と低毒性、薬剤耐性克服が利点で、腫瘍学の革新的戦略として臨床応用が期待される。\n\n**2. Klothoの抗老化・抗腫瘍作用**：長寿遺伝子Klothoは腫瘍抑制や代謝制御に関与し、加齢関連疾患への治療標的として注目。可溶型Klothoの補充療法が今後の展望。\n\n**3. PF4（血小板第4因子）の免疫調節**：PF4は血小板由来ケモカインで、血管新生抑制や免疫細胞制御を通じた腫瘍微小環境への関与が研究されている。抗腫瘍効果と血栓リスクのバランス解明が課題。\n\n**4. NK細胞療法の進展**：同種移植やCAR-NKなど、NK細胞を用いた養子免疫療法が急速に発展。GVHDリスクが低く、固形腫瘍への応用拡大が期待される。\n\n**5. エクソソーム・sEVsの治療応用**：細胞外小胞は薬物送達担体やバイオマーカーとして注目。低免疫原性と標的指向性を活かした次世代DDS、液体生検への実用化が展望される。\n\n（約480文字）"
+}

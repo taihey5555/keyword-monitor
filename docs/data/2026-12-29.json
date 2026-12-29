@@ -1,0 +1,73 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Cross-kingdom miR166 delivery via ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249110/",
+        "abstract": "Ulcerative colitis (UC) is a chronic inflammatory bowel disease (IBD) characterized by intestinal mucosal barrier impairment, local immune hyperactivation, and gut microbiota dysbiosis. Plant-derived exosome-like nanovesicles (PNVs) have emerged as biocompatible nanocarriers with therapeutic potential. However, the pharmacological mechanisms of ",
+        "source": "PubMed",
+        "doi": "10.1016/j.mtbio.2026.103948",
+        "keyword": "Exosomes",
+        "title_ja": "異界間miR166送達による",
+        "summary_ja": "植物由来エクソソーム様ナノ小胞（PNV）は生体適合性ナノキャリアとして注目されるが、その薬理機構は未解明な部分が多い。本論文は、潰瘍性大腸炎（UC）における腸粘膜バリア障害・局所免疫過剰活性化・腸内細菌叢ディスバイオーシスに対し、PNVを用いた異界間miR166デリバリーの治療可能性を検討したもの。タイトルは「Cross-kingdom miR166 delivery via」で、内容はUCの病態背景とPNVの治療ポテンシャル、および薬理機構の未解明性の提示までで途切れている。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Controlled stepwise serum deprivation enhances physicochemical properties and biocompatibility of small extracellular vesicle-enriched particles derived from adipose mesenchymal stem cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43246093/",
+        "abstract": "This study assessed how controlled, sequential serum deprivation affects adipose-derived mesenchymal stromal cells (AdMSCs) and the physicochemical properties and biocompatibility of their extracellular vesicle-enriched particles.",
+        "source": "PubMed",
+        "doi": "10.22038/ijbms.2026.97865.21046",
+        "keyword": "Exosomes",
+        "title_ja": "制御された段階的血清枯渇は、脂肪由来間葉系幹細胞に由来する小型細胞外小胞濃縮粒子の物理化学的特性と生体適合性を向上させる。",
+        "summary_ja": "本研究は、段階的な血清飢餓培養が脂肪由来間葉系幹細胞（AdMSC）およびその細胞外小胞濃縮粒子の物理化学的特性と生体適合性に与える影響を評価した。制御された段階的血清飢餓により、AdMSC由来小細胞外小胞濃縮粒子の物理化学的特性と生体適合性が向上することが示された。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "植物由来エクソソーム様ナノ小胞（PNV）によるmiR166送達は、潰瘍性大腸炎の粘膜バリア障害・免疫過剰活性化・ディスバイオーシスを同時に標的とする新規治療戦略として注目される。生体適合性ナノキャリアの薬理機構解明が進めば、腸管炎症性疾患への応用が期待される。また、脂肪由来間葉系幹細胞の段階的血清飢餓培養により、小細胞外小胞濃縮粒子の物理化学的特性と生体適合性が向上することが示された。これはsEVs製剤の品質管理・再現性向上に寄与し、NK細胞療法やExosomesを用いた細胞治療の実用化を支える基盤技術となる。両研究は、細胞外小胞を用いた治療法の安全性と有効性を高める上で重要であり、今後は作用機序の解明と臨床応用に向けた標準化が課題となる。"
+}

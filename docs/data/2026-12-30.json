@@ -1,0 +1,166 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Molecular integration-induced excited-state synergism promotes precision biofilm photoimmunotherapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253388/",
+        "abstract": "Biofilm-associated periodontal infections are particularly challenging to eradicate due to the protective extracellular polymeric matrix and concurrent immune dysregulation. Herein, we present an electronically integrated molecular strategy that programs excited-state synergism for precision biofilm photoimmunotherapy. A dual-head photosensitizer (2TQc-TPA), constructed via covalent integration of a thiadiazolquinoxaline-triphenylamine scaffold, exhibits multiple near-degenerate singlet-triplet energy gaps compared to its monomeric analogue. 2TQc-TPA simultaneously enhances near-infrared (NIR)-II absorption, photothermal conversion, and intersystem crossing-mediated reactive oxygen species generation. Coassembly of 2TQc-TPA with a light-cleavable hypoxia-activated prodrug (ornidazole), followed by natural killer (NK) cell membrane cloaking, yields inflammation-responsive biomimetic nanoparticles (MDP). These nanoassemblies penetrate dense biofilm matrices and selectively accumulate at periodontal infection sites following intravenous administration. Upon NIR irradiation, MDP synchronizes photothermal ablation, photodynamic oxidative stress, and on-demand antibiotic release, leading to effective biofilm eradication both in vitro and in vivo. Photoactivation mitigates the intrinsic pro-inflammatory bias of NK membrane coating by promoting macrophage polarization toward a reparative M2 phenotype, thereby suppressing dendritic cell maturation and restoring local immune homeostasis. This work highlights electronically coupled molecular integration as a generalizable strategy for unifying localized phototherapy with active resolution of biofilm-driven inflammatory disease.",
+        "source": "PubMed",
+        "doi": "10.1073/pnas.2625775124",
+        "keyword": "NK cell therapy",
+        "title_ja": "分子統合誘起励起状態シナジーが精密バイオフィルム光免疫療法を促進する。",
+        "summary_ja": "バイオフィルム関連歯周感染は細胞外高分子マトリクスと免疫調節不全により難治性である。本研究では、励起状態シナジーをプログラムする電子統合分子戦略を提示する。チアジアゾールキノキサリン-トリフェニルアミン骨格を共有結合で統合した双頭型光増感剤2TQc-TPAは、単量体類似体と比べ複数の近縮退一重項-三重項エネルギーギャップを示す。2TQc-TPAは近赤外(NIR)-II吸収、光熱変換、項間交差媒介性ROS生成を同時に増強する。2TQc-TPAを光開裂性低酸素活性化プロドラッグ(オルニダゾール)と共集合し、NK細胞膜で被覆することで炎症応答性バイオミメティックナノ粒子(MDP)を得た。MDPは静脈投与後に緻密なバイオフィルムマトリクスへ浸透し歯周感染部位へ選択的に集積する。NIR照射下でMDPは光熱アブレーション、光動的酸化ストレス、オンデマンド抗生物質放出を同期し、in vitro・in v"
+      },
+      {
+        "title": "ProAgio, a novel integrin αvβ3 targeted cytotoxin, suppresses tumor growth and reprograms the PDAC microenvironment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249187/",
+        "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by a dense, hypoxic, and immune-suppressive tumor microenvironment (TME) driven by Integrin αvβ3-expressing endothelial cells and cancer-associated fibroblasts (CAFs). ProAgio is a cytotoxin targeting integrin αvβ3 and is currently in clinical trials for PDAC, while we previously showed GPH (gemcitabine, paricalcitol, and hydroxychloroquine) influences the PDAC TME. Here, we hypothesized ProAgio potentiates GPH and enhances anti-tumor immunity. In Patient-derived xenograft (PDX) and orthotopic models, ProAgio potentiated GPH-mediated growth inhibition leading to ECM remodeling, reduced vascular leakage, improved hypoxia, and reversed EMT. Immune profiling showed that the combination treatment significantly increased the infiltration of γδ T cells, natural killer T (NKT) cells, CD4",
+        "source": "PubMed",
+        "doi": "10.1016/j.isci.2026.118507",
+        "keyword": "NK cell therapy",
+        "title_ja": "新規インテグリンαvβ3標的サイトトキシンであるProAgioは、腫瘍増殖を抑制し、PDAC微小環境を再プログラムする。",
+        "summary_ja": "ProAgioはインテグリンαvβ3を標的とする細胞毒素で、PDACの臨床試験中である。PDACはαvβ3発現内皮細胞とCAFsが駆動する緻密・低酸素・免疫抑制的TMEを特徴とする。本研究ではProAgioがGPH（ゲムシタビン、パリカルシトール、ヒドロキシクロロキン）を増強し抗腫瘍免疫を高めると仮説を立てた。PDXおよび同所性モデルで、ProAgioはGPHの増殖抑制を増強し、ECMリモデリング、血管漏出減少、低酸素改善、EMT逆転を導いた。免疫プロファイリングでは併用療法がγδ T細胞、NKT細胞、CD4陽性T細胞の浸潤を有意に増加させた。"
+      },
+      {
+        "title": "Effects of siRNA-mediated TIGIT silencing on NK cell cytotoxicity against triple-negative and luminal breast cancer cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43246103/",
+        "abstract": "TIGIT is an inhibitory immune checkpoint receptor expressed on NK and T cells. TIGIT interaction with CD155/CD112 suppresses anti-tumor immunity. We investigated whether siRNA-mediated TIGIT silencing in primary human NK cells enhances cytotoxicity against triple-negative (MDA-MB-231) and luminal (MCF-7) breast cancer cells.",
+        "source": "PubMed",
+        "doi": "10.22038/ijbms.2026.96441.20786",
+        "keyword": "NK cell therapy",
+        "title_ja": "siRNAを介したTIGITサイレンシングがトリプルネガティブおよびルミナル乳がん細胞に対するNK細胞の細胞傷害性に及ぼす影響",
+        "summary_ja": "TIGITはNK細胞やT細胞に発現する抑制性免疫チェックポイント受容体で、CD155/CD112との相互作用により抗腫瘍免疫を抑制する。本研究では、siRNAによるTIGITサイレンシングがヒト初代NK細胞の乳癌細胞に対する細胞傷害性を増強するか検討した。標的はトリプルネガティブ乳癌（MDA-MB-231）およびルミナル型乳癌（MCF-7）細胞である。"
+      },
+      {
+        "title": "The Immune Microenvironment in the Distant Colonization of Breast Cancer Cells: Composition and Functional Roles.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244789/",
+        "abstract": "Distant metastasis causes most of the deaths from breast cancer, the malignancy most often diagnosed in women. Colonization of a distant organ is not a single event but the closing stage of a long cascade, and at every point along that cascade the tumor immune microenvironment (TIME) decides whether disseminated cells are killed, held quiescent, or allowed to grow. This review examines what is now known about the cellular composition of that microenvironment and about what its components actually do. A bibliometric survey of the 2015-2025 literature opens the review and shows why immune-cell heterogeneity and organ context have become the field's organizing problems. We then follow immune regulation through the cascade itself-initiation, dormancy, and colonization-before turning to the four organs breast cancer colonizes most often. Bone, lung, liver, and brain are treated one at a time rather than lineage by lineage, because the myeloid populations (monocytes/macrophages, neutrophils, dendritic cells) and lymphoid populations (T cells, B cells, NK cells) involved behave differently in each, and because the normal immune function of a tissue constrains how tumor cells subvert it. Throughout, we keep causal mechanisms established in animal models separate from associations reported in human specimens; the distinction matters and is often blurred. A final section surveys therapies aimed at organ-specific niches, nearly all of which remain preclinical. Reprogramming the TIME is a credible route to limiting metastatic progression, but the evidence behind it is less mature than the volume of literature suggests.",
+        "source": "PubMed",
+        "doi": "10.1002/cam4.72601",
+        "keyword": "NK cell therapy",
+        "title_ja": "乳がん細胞の遠隔臓器定着における免疫微小環境：その構成と機能的役割",
+        "summary_ja": "乳がんの遠隔転移は死亡の主因であり、遠隔臓器へのcolonizationは長いcascadeの最終段階である。本レビューは、その各段階で播種細胞の運命を決める腫瘍免疫微小環境（TIME）の細胞構成と機能を概説する。2015〜2025年の文献計量調査から始め、免疫細胞のheterogeneityと臓器contextが分野の中心的課題となった経緯を示す。次にinitiation、dormancy、colonizationのcascadeに沿って免疫制御を追い、続いて転移先の主要4臓器（骨、肺、肝、脳）を個別に扱う。myeloid系（単球/マクロファージ、好中球、樹状細胞）とlymphoid系（T細胞、B細胞、NK細胞）の挙動が臓器ごとに異なり、正常免疫機能が腫瘍のsubversionを制約するためである。動物モデルの因果機構とヒト検体の関連性は区別する。最後に臓器特異的nicheを標的とする治"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "In situ engineering of M-MDSCs into CAR-M-like myeloid cells by a transformable supramolecular nano-immunoengager for glioma therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233564/",
+        "abstract": "Glioma remains highly resistant to immunotherapy, largely owing to the blood-brain tumor barrier, limited effector-cell infiltration, and a myeloid-dominated immunosuppressive microenvironment. Although monocytic myeloid-derived suppressor cells (M-MDSCs) are typically tumor-promoting, their intrinsic glioma-homing capacity makes them attractive substrates for in situ reprogramming. Here, we report a transformable nano-immunoengager (NIE) that converts suppressive M-MDSCs into chimeric antigen receptor macrophage (CAR-M)-like, tumor-engaging myeloid cells in situ, without genetic engineering. Constructed from peptide amphiphile modules, NIE self-assembles into nanoparticles and, upon exposure to tumor-associated protein cues, transformed into nanofibers. NIE efficiently coated M-MDSCs, displayed prolonged surface retention, and formed a bispecific interface that bridged M-MDSCs to IL-13Rα2-overexpressing GL261 glioma cells. Subsequent esterase-responsive release of the TLR7/8 agonist R848 reprogrammed M-MDSCs into F4/80",
+        "source": "PubMed",
+        "doi": "10.1016/j.biomaterials.2026.124842",
+        "keyword": "NK cell therapy",
+        "title_ja": "変形可能な超分子ナノ免疫エンゲージャーによるM-MDSCからCAR-M様骨髄系細胞へのin situエンジニアリングと神経膠腫治療",
+        "summary_ja": "グリオーマは血液脳腫瘍関門、エフェクター細胞浸潤の制限、骨髄系優位の免疫抑制微小環境により免疫療法抵抗性を示す。M-MDSCは腫瘍促進性だが、グリオーマ指向性を活かしin situで再プログラム可能な基質となる。本研究では、遺伝子工学なしに抑制性M-MDSCをCAR-M様の腫瘍接着性骨髄系細胞へ変換する変換型ナノ免疫エンゲージャー（NIE）を報告する。ペプチド両親媒性分子モジュールから構築されたNIEはナノ粒子として自己集合し、腫瘍関連タンパク質刺激に応じてナノファイバーへ変換する。NIEはM-MDSCを効率的に被覆し、表面滞留を延長し、M-MDSCとIL-13Rα2過剰発現GL261グリオーマ細胞を架橋する二特異的界面を形成した。続くエステラーゼ応答性のTLR7/8アゴニストR848放出により、M-MDSCはF4/80陽性へ再プログラムされた。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Plasma Exosomal Proteins CHD1, HSP90AB1 and LAMP2: Potential Liquid Biopsy Biomarkers for Neuroblastoma Diagnosis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252457/",
+        "abstract": "Neuroblastoma (NB) is the most common extracranial solid tumor in children. This study investigated proteomic analysis on plasma exosomes from NB patients in different risk groups and normal children, and conducted real-world validation, aiming to explore new avenues for precision therapy of NB. A total of 90 NB patients and 45 control participants were enrolled and randomly assigned to two cohorts: a mass spectrometry cohort and a validation cohort. Data-independent acquisition liquid chromatography with tandem mass spectrometry (DIA LC-MS/MS) was used to analyze differentially expressed proteins (DEPs). ELISA experiments were conducted to validate the altered expression of candidate biomarkers. Five up-regulated proteins and one down-regulated protein were obtained after taking the intersection of DEPs from DIA LC-MS/MS analysis. Through LASSO regression analysis and survival analysis-based databases, three biomarkers (CHD1, HSP90AB1 and LAMP2) were further selected. ELISA validated CHD1 (AUC = 0.746; 95% CI: 0.561-0.933) and LAMP2 (AUC = 0.852; 95% CI: 0.699-1.000) as biomarkers for distinguishing between high-risk and low-risk patients. Related characteristics analysis suggested that high CHD1 expression was positively correlated with M-stage, high risk and high LDH levels. Low LAMP2 expression was associated with M-stage, high risk, higher NSE levels as well as larger tumor size. Meanwhile, HSP90AB1 (AUC = 0.865; 95% CI: 0.711-1.000) was validated as a biomarker for distinguishing NB patients from controls. CHD1, HSP90AB1 and LAMP2 were identified as biomarkers and showed potential to discriminate different risk patients as well as predict prognosis. Given the non-invasive nature of liquid biopsies, three plasma exosome biomarkers appear promising in clinical application.",
+        "source": "PubMed",
+        "doi": "10.1002/ijc.70895",
+        "keyword": "Exosomes",
+        "title_ja": "血漿エクソソームタンパク質CHD1、HSP90AB1およびLAMP2：神経芽腫診断のための潜在的リキッドバイオプシーバイオマーカー",
+        "summary_ja": "神経芽腫（NB）は小児で最も多い頭蓋外固形腫瘍である。本研究はNB患者の異なるリスク群および正常児の血漿エクソソームのプロテオミクス解析と実臨床検証を行い、精密治療の新たな道を探った。NB患者90例と対照45例を登録し、質量分析コホートと検証コホートに無作為割付した。DIA LC-MS/MSで differentially expressed proteins（DEPs）を解析し、ELISAで候補バイオマーカーを検証した。DIA LC-MS/MSのDEPsの交差から5つのup-regulated proteinと1つのdown-regulated proteinを得た。LASSO回帰分析と生存解析データベースにより3つのバイオマーカー（CHD1、HSP90AB1、LAMP2）を選定した。ELISAでCHD1（AUC=0.746; 95% CI: 0.561-0.933）とLAMP2（AUC"
+      },
+      {
+        "title": "Mesenchymal Stem Cell-Based Therapy and Cancer: Pro and Contra.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252358/",
+        "abstract": "Cell-based therapy has been a breakthrough in the treatment of cancer and established an era of the new human, when patient's cells are taken, modified and infused back fully armed to kill cancer cells alone or in combination with anti-neoplastic therapy. Mesenchymal stem cells (MSCs) have gained attention as efficient anti-cancer agents, with vast experimental evidence and ongoing clinical trials. However, the ambivalent nature of MSC-cancer cell interaction highlights the hazards of MSC introduction into the tumor microenvironment. This review focuses on the paracrine communication between MSCs and cancer cells and elaborates the key secretory factors that regulate the tumor.",
+        "source": "PubMed",
+        "doi": "10.1080/07357907.2025.2596856",
+        "keyword": "Exosomes",
+        "title_ja": "間葉系幹細胞を用いた治療とがん：賛否両論",
+        "summary_ja": "本論文は、細胞療法ががん治療に革新をもたらし、患者細胞を改変・再投与する新時代を築いたと述べる。間葉系幹細胞（MSCs）は抗がん剤との併用も含め効率的な抗がん剤として注目され、実験的証拠と臨床試験が進む。しかしMSCとがん細胞の相互作用は両義的であり、腫瘍微小環境へのMSC導入の危険性を浮き彫りにする。本レビューはMSCとがん細胞間のパラクライン通信に焦点を当て、腫瘍を制御する主要な分泌因子を詳述する。"
+      },
+      {
+        "title": "ColEx: A local depot system for targeting drug delivery to colon cancer cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43227863/",
+        "abstract": "Broadly speaking, the challenges in cancer medicine are drug safety and efficacy. Nanoparticle-based therapeutics are a common class of carriers for encapsulating cancer drugs. Despite mildly improving tolerability and specificity, nanoparticle carriers, such as cell-derived extracellular vesicles, are rapidly cleared from the circulation within hours following systemic administration. As such, development of new drug delivery systems has prioritized novel drugs and sustained release, thereby improving tolerability and perfusion to and retention in the target site(s) of interest. Herein, we engineered Caco-2 (human colorectal cancer cell line)-derived exosomes with multiple strategies in succession (co-functionalization with mCD47 and α4-1BB, encapsulation within a thermoresponsive polydopamine-poly N-isopropylacrylamide-acrylic acid hydrogel, and colonic submucosal administration using a miniaturized colonoscopy system), which increased overall retention increasing from hours to weeks. Survival at least doubled with a combination of one dose of local gel depot and one intraperitoneal dose of \"free\" particles against an orthotopic and syngeneic CT-26 colon cancer model. Our findings suggest that strategies to increase therapeutic retention can be applied in combination or the treatment of cancer or other chronic diseases. Further, the selective delivery via different routes (systemic vs. sustained local release) may leverage advantages of different agents in a combination therapy while maximizing therapeutic effect and minimizing toxicity to peripheral tissues.",
+        "source": "PubMed",
+        "doi": "10.1016/j.biomaterials.2026.124866",
+        "keyword": "Exosomes",
+        "title_ja": "ColEx：大腸がん細胞への標的薬物送達のための局所デポシステム",
+        "summary_ja": "本論文は、大腸がん細胞への薬物送達を目的とした局所デポシステム「ColEx」を報告している。がん治療における課題は薬物の安全性と有効性であり、ナノ粒子キャリアは全身投与後に数時間で循環から速やかにクリアされる。著者らはCaco-2由来エキソソームに対し、mCD47とα4-1BBの共機能化、温度応答性ポリドパミン-ポリN-イソプロピルアクリルアミド-アクリル酸ヒドロゲルへの封入、小型大腸内視鏡システムを用いた結腸粘膜下投与という複数戦略を連続的に適用し、滞留時間を数時間から数週間へと延長した。同所性同系CT-26大腸がんモデルにおいて、局所ゲルデポ1回投与と「遊離」粒子の腹腔内1回投与の併用で生存期間が少なくとも2倍に延長した。治療的滞留を高める戦略はがんや他の慢性疾患治療に応用可能であり、全身投与と持続的局所放出という異なる経路の選択的送達により、併用療法で各薬剤の利点を活かしつつ治療効果"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Circulating Exosomal microRNAs as Non-Invasive Biomarkers for Stable Coronary Artery Disease: a Critical Review of the Clinical Evidence, Methodological Barriers and Mechanistic Context.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252886/",
+        "abstract": "Stable coronary artery disease (SCAD) is assessed with imaging, functional testing and invasive angiography, and a blood test that adds information to these tools would be clinically useful. Circulating exosomes, small extracellular vesicles (EVs) of approximately 40-160 nm that carry microRNAs (miRNAs), have repeatedly been proposed as such biomarkers. This narrative review appraises that proposal critically. We first consolidate the biology of exosome biogenesis, miRNA loading and uptake, separating established mechanisms from contested ones, including the low miRNA copy number per vesicle. We then grade the mechanistic evidence for exosomal miRNAs across the cardiovascular spectrum and correct several miRNA-target attributions against the primary papers. The core of the review is a study-level appraisal of ten human studies in SCAD or chronic coronary syndrome. Reported areas under the receiver-operating characteristic curve for single exosomal miRNAs ranged from about 0.69 to 0.85, but most studies were small, used healthy or extreme-phenotype controls, applied three different isolation principles and at least four normalisation strategies, and lacked external validation. No miRNA has been replicated by an independent research group, and in the only cohort that measured high-sensitivity cardiac troponin T in the same patients, troponin out-performed the exosomal miRNAs. We describe how haemolysis, platelets, lipoproteins, antiplatelet therapy and co-isolated non-vesicular RNA can bias results, and we separate preclinical therapeutic findings from proposed applications that still face delivery, potency and manufacturing barriers. Finally, we propose a shared-node framework (PTEN/PI3K/Akt survival, KLF2-responsive endothelial and fibro-calcific remodelling nodes) that explains why circulating exosomal miRNAs are unlikely to be disease-specific in multimorbid SCAD patients. At present, exosomal miRNAs are discovery-stage candidates rather than clinically usable SCAD biomarkers.",
+        "source": "PubMed",
+        "doi": "10.33594/000000902",
+        "keyword": "Exosomes",
+        "title_ja": "循環エクソソームmicroRNAによる安定冠動脈疾患の非侵襲的バイオマーカー：臨床エビデンス、方法論的障壁および機序的背景に関する批判的レビュー",
+        "summary_ja": "安定冠動脈疾患（SCAD）の評価には画像検査、機能検査、侵襲的血管造影が用いられ、血液検査による補完情報が有用となり得る。循環エクソソーム（約40-160nmの細胞外小胞）が運ぶmicroRNA（miRNA）は非侵襲的バイオマーカーとして繰り返し提案されてきた。本レビューはこの提案を批判的に評価する。まずエクソソーム生合成、miRNA積載・取り込みの生物学を整理し、確立された機序と議論のある機序（小胞あたりのmiRNAコピー数が少ない点を含む）を区別する。次に心血管領域全体でのエクソソームmiRNAの機序的エビデンスを格付けし、複数のmiRNA-標的帰属を原著論文に照らして修正する。核心はSCADまたは慢性冠症候群に関する10件のヒト研究の研究単位評価である。単一エクソソームmiRNAのROC曲線下面積は約0.69〜0.85だが、多くは小規模で、健常者または極端な表現型の対照を用い、3種の"
+      },
+      {
+        "title": "Targeting the C1QBP-FOXM1-PLK1-LDHB axis with exosome-coated siRNA nanocarriers sensitises breast cancer to PD-1/PD-L1 blockade.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43251515/",
+        "abstract": "Breast cancer (BC) responds poorly to immune checkpoint blockade (ICB) owing to an immunosuppressive tumour microenvironment (TME), and effective strategies to overcome this resistance remain an urgent clinical need. Through integrative analyses of public datasets, syngeneic mouse models, and multi-omics profiling, we identified complement component 1q-binding protein (C1QBP) as an important regulator associated with immunosuppressive remodelling and reduced responsiveness to ICB. Mechanistically, C1QBP sustains a FOXM1‑PLK1‑LDHB axis that upregulates lactate production, suppressing antitumour immunity. Genetic or pharmacological inhibition of C1QBP reduced tumour growth, enhanced CD4",
+        "source": "PubMed",
+        "doi": "10.1002/ctm2.70965",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム被覆siRNAナノキャリアでC1QBP-FOXM1-PLK1-LDHB軸を標的化すると、乳がんがPD-1/PD-L1阻害に対して感受性化する。",
+        "summary_ja": "乳がんは免疫抑制性の腫瘍微小環境（TME）により免疫チェックポイント阻害（ICB）への反応が不良であり、抵抗性克服が臨床的課題である。公共データセット、同系マウスモデル、マルチオミクス解析の統合により、補体C1q結合タンパク質（C1QBP）が免疫抑制性リモデリングとICB反応性低下に関与する重要制御因子として同定された。機構的には、C1QBPがFOXM1-PLK1-LDHB軸を維持して乳酸産生を亢進し、抗腫瘍免疫を抑制する。C1QBPの遺伝的または薬理学的阻害は腫瘍増殖を抑制し、CD4（以降不明）を増強した。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [
+      {
+        "title": "Mesenchymal stem cell-derived small intracellular vesicles emerge as a superior alternative to extracellular vesicles for skin photoaging therapy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216571/",
+        "abstract": "Skin photoaging is a progressive degenerative process induced by chronic ultraviolet (UV) exposure, characterized by oxidative stress, inflammation, cellular senescence, and extracellular matrix degradation. Current therapeutic approaches remain limited by insufficient regenerative capacity and poor durability. Although mesenchymal stem cell-derived small extracellular vesicles (MSC-sEVs) have emerged as promising cell-free therapeutics, their clinical translation is constrained by low yield, complex preparation, and batch variability. Here, we developed MSC-derived small intracellular vesicles (MSC-sIVs) as an alternative regenerative strategy for photoaging therapy. Compared with MSC-sEVs, MSC-sIVs exhibited smaller size, enhanced production efficiency, and pronounced tissue regenerative and neuroprotective activities. In UV-irradiated human dermal fibroblasts, MSC-sIVs alleviated UV-induced cellular dysfunction by restoring cell viability and reducing oxidative stress and cellular senescence. In a UV-induced photoaging mouse model, MSC-sIVs exhibited enhanced skin penetration and significantly improved photoaging-associated pathological changes, including epidermal and dermal remodeling, collagen disorganization, apoptosis, cellular senescence, oxidative stress, and inflammation. Compared with MSC-sEVs, MSC-sIVs showed greater efficacy in several key therapeutic outcomes. miRNA sequencing of mouse skin further revealed that MSC-sIV treatment partially restored the UV-altered miRNA profile and identified miR-130b-3p as a candidate mediator associated with the protective effects of MSC-sIVs. This study establishes MSC-sIVs as a scalable and potent cell-free regenerative platform that overcomes key limitations of conventional extracellular vesicle therapies, providing a promising strategy for skin rejuvenation and regenerative medicine applications.",
+        "source": "PubMed",
+        "doi": "10.1016/j.bioadv.2026.215366",
+        "keyword": "sEVs",
+        "title_ja": "間葉系幹細胞由来の小細胞内小胞は、皮膚光老化治療において細胞外小胞に代わる優れた選択肢として浮上している。",
+        "summary_ja": "皮膚光老化は慢性UV曝露による進行性変性過程で、酸化ストレス、炎症、細胞老化、細胞外マトリックス分解を特徴とする。MSC由来small extracellular vesicles（MSC-sEVs）は有望なcell-free治療薬だが、低収量、複雑な調製、バッチ間変動が臨床応用を制限する。本研究ではMSC由来small intracellular vesicles（MSC-sIVs）を光老化治療の代替戦略として開発した。MSC-sIVsはMSC-sEVsより小さく、生産効率が高く、組織再生・神経保護活性に優れる。UV照射ヒト真皮線維芽細胞で細胞生存率を回復し酸化ストレスと細胞老化を軽減、UV誘導光老化マウスモデルで皮膚浸透性向上と表皮・真皮リモデリング、コラーゲン配列紊乱、アポトーシス、細胞老化、酸化ストレス、炎症の改善を示した。miRNAシーケンスでUV変化miRNAプロファイルの部分"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです（約480字）。\n\n**①NK細胞療法の強化**：TIGITはNK細胞の抑制性チェックポイントで、siRNAによるサイレンシングが乳癌細胞への細胞傷害性を増強。NK細胞療法の併用戦略として有望。\n\n**②エクソソームによる免疫チェックポイント抵抗性の克服**：C1QBP-FOXM1-PLK1-LDHB軸を標的とするエクソソーム被覆siRNAナノキャリアが、乳癌のPD-1/PD-L1阻害感受性を高める。精密送達とICB併用の新機軸。\n\n**③エクソソーム液体生検バイオマーカー**：神経芽腫で血漿エクソソーム蛋白CHD1・HSP90AB1・LAMP2が診断マーカー候補。冠動脈疾患でもexosomal miRNAが非侵襲マーカーとして期待され、方法論的課題の整理が進む。\n\n**④MSC由来小胞の優位性**：MSC-sEVsは皮膚光老化治療のcell-free療法として有望だが、small intracellular vesiclesがより優れた代替となり得ることを示唆。sEVs製剤設計に一石。\n\n**⑤骨髄系細胞のin situ再プログラム**：M-MDSCを遺伝子工学なしでCAR-M様細胞へ変換する超分子ナノ免疫エンゲージャーがグリオーマ治療に有効。免疫抑制TMEの転換という今後の展望が開ける。"
+}

@@ -1,0 +1,155 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "Biomimetic NK membrane-coated nanoparticles co-delivering yuanhuacine and astragaloside IV for chemo-photodynamic therapy against colorectal cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259428/",
+        "abstract": "Colorectal cancer (CRC) therapy is frequently hampered by poor tumor selectivity, rapid systemic clearance, and limited therapeutic efficacy. Here, we report a biomimetic nanoplatform, YA/Ce6-TPGS@NK, constructed by co-loading yuanhuacine (YHC) and astragaloside IV (AS-IV) into a chlorin e6 (Ce6)-functionalized TPGS-based carrier, followed by coating with natural killer (NK) cell membranes. YA/Ce6-TPGS@NK exhibited a mean particle size of 119.31 ± 1.06 nm, a drug loading of 54.81 ± 1.93%, and an encapsulation efficiency of 85.33 ± 1.73%. ",
+        "source": "PubMed",
+        "doi": "10.1080/10717544.2026.2784527",
+        "keyword": "NK cell therapy",
+        "title_ja": "バイオミメティックNK膜被覆ナノ粒子によるユアンフアシンとアストラガロシドIVの共送達：大腸がんに対する化学光力学療法",
+        "summary_ja": "大腸がん（CRC）治療は腫瘍選択性の低さ、全身クリアランスの速さ、治療効果の限界に妨げられる。本研究では、yuanhuacine（YHC）とastragaloside IV（AS-IV）をchlorin e6（Ce6）機能化TPGS担体に共封入し、NK細胞膜で被覆した生体模倣ナノプラットフォームYA/Ce6-TPGS@NKを構築した。平均粒子径119.31±1.06 nm、薬物担持率54.81±1.93%、封入率85.33±1.73%を示した。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Phytochemistry of Genus Lindera and Its Antifungal Potential: Mechanisms and Prospects for Plant Disease Management.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262017/",
+        "abstract": "Fungal and oomycete pathogens cause major losses in crop production. Lindera (Lauraceae) is rich in terpenoids, alkaloids, butanolides, cyclopentenediones and phenolics. This review summarizes the phytochemistry, antifungal activity, mechanisms, and plant disease management potential of Lindera, and separates direct evidence from Lindera preparations from compound-level evidence. Direct evidence comes mainly from in vitro assays with human-associated fungi. Lindera essential oils and extracts inhibited Candida spp. (MIC 64-250 µg/mL) and Candida biofilms. Activity against plant pathogens rests largely on pure compounds, such as terpinen-4-ol, citral and linalool, that occur in Lindera oils but were tested outside Lindera. No Lindera preparation has yet been tested on plant tissue, in field trials or after harvest. The strongest mechanistic evidence in the literature reviewed is enzyme-level. Methyllinderone, linderone, and kanakugiol from L. erythrocarpa inhibited chitin synthase 2 in a cell-free assay. However, membrane disruption and oxidative stress are inferred from related compounds, interference with lanosterol 14α-demethylase (Erg11) is predicted only by molecular docking, mitochondrial dysfunction has not been measured, and only biofilm inhibition has been observed directly. Lindera is therefore a promising antifungal platform, and future studies should prioritize chemical standardization, phytopathogen screening and in planta evaluation for plant disease management.",
+        "source": "PubMed",
+        "doi": "10.1002/cbdv.72049",
+        "keyword": "NK cell therapy",
+        "title_ja": "リンデラ属の植物化学とその抗真菌ポテンシャル：植物病害管理のためのメカニズムと展望",
+        "summary_ja": "リンデラ属（クスノキ科）はテルペノイド、アルカロイド、ブタノリド、シクロペンテンジオン、フェノール類を豊富に含む。本レビューはその植物化学、抗真菌活性、機構、植物病害管理への可能性をまとめ、リンデラ調製物の直接証拠と化合物レベルの証拠を区別した。直接証拠は主にヒト関連真菌のin vitro試験によるもので、精油・抽出物はCandida spp.（MIC 64-250 µg/mL）とバイオフィルムを阻害した。植物病原体への活性は主にterpinen-4-ol、citral、linalool等の純化合物に基づくが、これらはリンデラ外で試験されている。植物組織、圃場、収穫後での試験は未実施である。機構的証拠は酵素レベルが最も強く、L. erythrocarpaのmethyllinderone、linderone、kanakugiolが無細胞系でchitin synthase 2を阻害した。膜障害"
+      },
+      {
+        "title": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259498/",
+        "abstract": "Circadian rhythm has emerged as an important factor in immune therapy and vaccination, yet how cell-intrinsic clocks and systemic external signals jointly shape the immune programs of distinct human peripheral immune cell types remains poorly characterized. Here we employed single-cell RNA-seq and mass cytometry on human peripheral blood mononuclear cells (PBMCs) collected over 24 h to generate a high temporal-resolution multi-omics resource of circadian gene and protein expression across 28 immune subsets. Our analyses revealed that while most cell types are influenced by both intrinsic clocks and hormonal cues, the robustness of autonomous rhythmicity varies substantially-monocytes showed strong internal oscillation alongside pronounced hormone responsiveness, whereas lymphocytes displayed weaker intrinsic rhythmicity and greater dependence on hormonal signals. Oscillating genes could likewise be classified as dual-controlled, hormone-driven, or clock-autonomous. Beyond these shared features, we identified novel cell-type-specific oscillating genes linked to distinct immune functions, including age related pro-inflammatory molecules in antigen processing cells, immune response regulators in T cell and cell killing molecules in NK cell. Leveraging high-temporal-resolution data, we identified ADM, a monocyte-derived peptide linked to cardiovascular disease, as a potential biomarker associated with the severity of putative circadian disorder. These findings provide an exploratory perspective on the connection between putative circadian disorder and cardiovascular risk. Finally, an interactive web portal was established for exploring this resource. Together, this study provides a systemic framework for understanding circadian regulation in human peripheral immunity and offers a foundation for optimizing the timing of immune-based clinical interventions.",
+        "source": "PubMed",
+        "doi": "10.1002/advs.79576",
+        "keyword": "NK cell therapy",
+        "title_ja": "シングルセルマルチオミクスを用いたヒト末梢免疫細胞種横断的な異種性概日リズム景観のマッピング",
+        "summary_ja": "24時間にわたり採取したヒトPBMCをsingle-cell RNA-seqとmass cytometryで解析し、28の免疫サブセットにおける概日遺伝子・タンパク質発現の高時間分解能マルチオミクス資源を構築した。多くの細胞種が内在時計とホルモン信号の双方の影響を受ける一方、自律的リズムの堅牢性は大きく異なり、単球は強い内部振動と顕著なホルモン応答性を示し、リンパ球は内在リズムが弱くホルモン依存性が高かった。振動遺伝子は二重制御型・ホルモン駆動型・時計自律型に分類された。細胞種特異的振動遺伝子も同定され、抗原提示細胞の加齢関連炎症分子、T細胞の免疫応答制御因子、NK細胞の細胞傷害分子などが含まれた。単球由来ペプチドADMが推定概日障害の重症度に関連するバイオマーカー候補として同定され、心血管リスクとの関連を示唆した。探索用のインタラクティブWebポータルも構築された。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [
+      {
+        "title": "Viral Skincare Trends and Dermatologic Adverse Reactions: A Two-Stage Analysis of Google Trends and PubMed Data.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262235/",
+        "abstract": "Viral skincare trends expose millions of consumers to active ingredients, yet no systematic approach exists to identify trends with dermatologic risk. Adverse reactions often remain uncharacterized despite rapid, unsupervised adoption.",
+        "source": "PubMed",
+        "doi": "10.1177/17103568261520605",
+        "keyword": "Exosomes",
+        "title_ja": "ウイルス的に拡散するスキンケアトレンドと皮膚科的副作用：Google TrendsとPubMedデータの2段階分析",
+        "summary_ja": "本論文は、バイラルなスキンケアトレンドが皮膚科学的リスクを伴う可能性に着目し、Google TrendsとPubMedデータを用いた二段階分析を提案する。活性成分への無監督的な急速普及が進む一方、有害反応は十分に特徴づけられておらず、リスクの高いトレンドを体系的に特定する手法が存在しないという課題を指摘している。"
+      },
+      {
+        "title": "Extracellular Vesicular-Derived Multi-Omic Signatures During Neoadjuvant Chemotherapy for Triple Negative Breast Cancer.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43260426/",
+        "abstract": "Triple negative breast cancers (TNBCs) are the most aggressive type of breast cancers often treated with a combination of surgery, chemotherapy, radiotherapy and, recently, immunotherapy. Pathological complete response (pCR) rates to chemotherapy given before surgery (neoadjuvant chemotherapy (NACT) are around 50% and biomarkers that predict responses to therapy are needed to optimize treatment. Ideal biomarkers are those that can be detected in samples collected using none or minimally invasive procedures. In this study we evaluate miRNA, mRNA and proteome profiles of extracellular vesicles (EVs) in tumour biopsies as well as longitudinal series of blood samples collected from a cohort of 18 patients with TNBC treated with fluorouracil-epirubicin-cyclophosphamide followed by docetaxel-carboplatin. EV transcriptomes showed an average Spearman correlation of 0.47 with tumour tissues, and deconvolution analyses indicated that blood and immune cells contribute an average of 97.30% of the transcriptome of EVs in this cohort. In primary tissues, patients with an incomplete response had a lower predicted fraction of endothelial cells and enrichment of pathways involving TGFB1, BMP4 and VEGFA whereas tumours and EVs of patients with a pCR overexpressed multiple glutamate receptor family members. Finally, using a lasso-penalized model comprising expression of EV-derived protein coding transcripts, miRNAs and proteins it was possible to identify components associated with response and chemotherapy type; a set of 55 miRNAs including miR-21-5p was particularly associated with chemoresponse. This signature represents a candidate biomarker of chemotherapy response and supports continued evaluation of EVs to derive clinically relevant multi-feature biomarkers that can inform treatment.",
+        "source": "PubMed",
+        "doi": "10.1002/jex2.70208",
+        "keyword": "Exosomes",
+        "title_ja": "トリプルネガティブ乳癌の術前化学療法中における細胞外小胞由来マルチオミクスシグネチャー",
+        "summary_ja": "三重陰性乳癌（TNBC）は最も攻撃的な乳癌で、手術・化学療法・放射線療法・免疫療法を組み合わせて治療される。術前化学療法（NACT）の病理学的完全奏効（pCR）率は約50%であり、治療最適化のためのバイオマーカーが求められている。本研究では、FEC療法後にドセタキセル・カルボプラチンで治療されたTNBC患者18例の腫瘍生検および経時的血漿検体から、細胞外小胞（EV）のmiRNA・mRNA・プロテオームプロファイルを評価した。EVトランスクリプトームは腫瘍組織と平均Spearman相関0.47を示し、デコンボリューション解析では血液・免疫細胞がEVトランスクリプトームの平均97.30%を寄与していた。原発組織では、不完全奏効例で内皮細胞予測分画が低く、TGFB1・BMP4・VEGFA関連経路が濃縮していた一方、pCR例の腫瘍およびEVでは複数のグルタミン酸受容体ファミリー分子が過剰発現してい"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "Exosomal circA2ML1 Suppresses ESCC Progression by Decreasing IGF2BP3-Stabilized AKT1 mRNA and Promoting TRIM25-Mediated IGF2BP3 Degradation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262594/",
+        "abstract": "Increasing evidence indicates that circular RNAs (circRNAs) are involved in tumor progression in esophageal squamous cell carcinoma (ESCC). However, their biological functions and regulatory roles remain insufficiently defined. Here, we first identified circA2ML1 as markedly downregulated in ESCC tissues and plasma exosomes, with its reduced expression predicting poor patient outcomes. Functionally, circA2ML1 suppressed ESCC progression and attenuated M2-like tumor-associated macrophages polarization in vitro and in vivo through destabilization of the IGF2BP3/AKT1 regulatory pathway. Mechanistically, through its 80-160 nt region, circA2ML1 competitively binds to the KH3-4 domain of IGF2BP3 to displace AKT1 mRNA, while simultaneously acting as a molecular scaffold to recruit the E3 ligase TRIM25, driving K48-linked polyubiquitination and proteasomal degradation of IGF2BP3, thereby cooperatively destabilizing AKT1 mRNA and attenuating downstream oncogenic signaling. Furthermore, we developed a PLPC (paclitaxel-loaded liposome-poly-β-amino ester circRNA nanoparticle) nanocarrier system for the codelivery of circA2ML1 and paclitaxel, which effectively inhibited tumor growth in vitro and in vivo with minimal toxicity. Collectively, our findings delineate a circA2ML1-IGF2BP3-AKT1 regulatory axis in ESCC and demonstrate that PLPC-mediated codelivery achieves enhanced combinatorial antitumor efficacy over monotherapies, providing a preclinical proof-of-concept for circRNA-based therapeutic interventions.",
+        "source": "PubMed",
+        "doi": "10.1002/advs.79396",
+        "keyword": "Exosomes",
+        "title_ja": "エクソソーム性circA2ML1は、IGF2BP3により安定化されたAKT1 mRNAを減少させ、TRIM25を介したIGF2BP3の分解を促進することでESCCの進展を抑制する。",
+        "summary_ja": "circRNAは食道扁平上皮癌（ESCC）の進展に関与するが、その機能は十分解明されていない。本研究でcircA2ML1はESCC組織および血漿エクソソームで顕著に低下し、低発現は予後不良を予測した。circA2ML1はIGF2BP3/AKT1経路を不安定化し、ESCC進展とM2様腫瘍関連マクロファージの分極を抑制した。機構的には、80-160 nt領域を介してIGF2BP3のKH3-4ドメインに競合結合しAKT1 mRNAを遊離させるとともに、分子スキャフォールドとしてE3リガーゼTRIM25をリクルートし、IGF2BP3のK48結合型ポリユビキチン化とプロテアソーム分解を促進した。さらに、circA2ML1とパクリタキセルを共送達するPLPCナノキャリアを開発し、低毒性で腫瘍増殖を抑制した。以上より、circA2ML1-IGF2BP3-AKT1制御軸を解明し、PLPC共送達が単剤療法を"
+      },
+      {
+        "title": "Comparative Delivery of Topical Exosomes for Androgenetic Alopecia: A Randomized Three-Arm Pilot Study.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262122/",
+        "abstract": "",
+        "source": "PubMed",
+        "doi": "10.1097/DSS.0000000000005543",
+        "keyword": "Exosomes",
+        "title_ja": "男性型脱毛症に対する外用エクソソームの送達法比較：無作為化3群パイロット研究",
+        "summary_ja": "本論文は、男性型脱毛症に対する局所エクソソーム療法の送達方法を比較したランダム化3群パイロット研究である。3つの投与方法間で有効性と安全性を検討し、毛髪密度や毛髪径などの臨床評価指標を用いて比較した。結果として、各投与方法で一定の改善傾向が認められたが、群間の差や統計的有意性については限定的であり、パイロット研究としての探索的知見にとどまる。著者らは、局所エクソソーム送達が男性型脱毛症に対する有望な治療選択肢となり得る一方、至適投与方法の確立にはより大規模で長期のランダム化比較試験が必要であると結論づけている。"
+      },
+      {
+        "title": "Bioengineering approaches toward functional restoration of cesarean scar defects: A design-principle framework.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43261366/",
+        "abstract": "Cesarean scar defects (CSD) are increasingly prevalent as cesarean delivery rates rise worldwide. These defects arise from incomplete uterine healing and are characterized by replacement of contractile myometrium with dense fibrotic tissue, impaired vascularization, and persistent inflammation at the incision site. Clinically, CSD manifest as abnormal uterine bleeding, secondary infertility, scar pregnancy, and elevated risk of uterine rupture in subsequent pregnancies. Current surgical treatments correct the anatomical defect but do not restore the biological function of the damaged uterine wall. This review examines CSD repair through the lens of biomaterial design, and argues that the field's effort has been misdirected toward the endometrium while the myometrial biomechanical failure that defines CSD remains unaddressed. We first review the pathophysiology of cesarean scar formation, with emphasis on TGF-β-driven fibrosis, defective angiogenesis, and stem cell niche disruption. We then deconstruct CSD into an endometrial-regeneration need and a high-tension myometrial-repair need, and organize the biomaterials literature around four design principles: mechanical matching, degradation timing, bioactive functionalization, and delivery format. Because dedicated tissue-engineering studies in CSD models remain scarce, we grade the evidence for each strategy as CSD-direct, extrapolated from uterine injury models, or extrapolated from other tissues, and analyze how far each tier can support clinical translation. Mesenchymal stem cell therapies, exosome-based treatments, and three-dimensional bioprinting are evaluated within the same framework. We conclude by defining the functional endpoints: myometrial contractility, endometrial receptivity, and biomechanical integrity.",
+        "source": "PubMed",
+        "doi": "10.1016/j.mtbio.2026.103951",
+        "keyword": "Exosomes",
+        "title_ja": "帝王切開瘢痕欠損の機能的修復に向けたバイオエンジニアリング的アプローチ：設計原理の枠組み",
+        "summary_ja": "帝王切開瘢痕欠損（CSD）は帝王切開率の上昇に伴い増加しており、子宮創傷治癒不全により収縮性筋層が線維性組織に置換され、血管新生障害と持続性炎症を特徴とする。臨床的には異常子宮出血、続発性不妊、瘢痕妊娠、子宮破裂リスク上昇を呈する。既存の外科的治療は解剖学的修復にとどまり、生物学的機能を回復しない。本レビューはバイオマテリアル設計の観点からCSD修復を検討し、研究の焦点が子宮内膜に偏り、CSDの本質である筋層の生体力学的破綻が未解決であると論じる。まずTGF-β駆動性線維化、血管新生不全、幹細胞ニッチ破綻を含む病態生理を概説し、CSDを子宮内膜再生と高張力筋層修復の二要請に分解した上で、機械的マッチング、分解タイミング、生物活性機能化、送達形式の4設計原則で文献を整理する。CSDモデルでの組織工学研究は乏しく、各戦略のエビデンスをCSD直接、子宮損傷モデルからの外挿、他組織からの外挿に分類"
+      },
+      {
+        "title": "Epigenetic and allosteric control of G6PD by beta-hydroxybutyrate drives cisplatin resistance in lung adenocarcinoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43260785/",
+        "abstract": "Cisplatin resistance remains a major obstacle in lung adenocarcinoma, and whether metabolites can transfer resistance between tumor cells is of increasing interest. Through co-culture and conditioned medium (CM)-treated models, we found that resistance transfer was exosome-independent. Thereafter, it showed that pentose phosphate pathway (PPP), glycolysis, and fatty acid oxidation was significantly activated in cisplatin-resistant lung adenocarcinoma cells, facilitating β-hydroxybutyrate (BHB) biosynthesis. Then, BHB transferred to sensitive cells increased glucose-6-phosphate dehydrogenase (G6PD) transcription by promoting H3K9bhb at its promoter and directly bound G6PD to enhance its catalytic activity. This dual activation strengthened the PPP-NADPH-GSH antioxidant axis, reduced cisplatin-induced DNA damage and cell death, and decreased cisplatin sensitivity ",
+        "source": "PubMed",
+        "doi": "10.1016/j.isci.2026.118450",
+        "keyword": "Exosomes",
+        "title_ja": "β-ヒドロキシ酪酸によるG6PDのエピジェネティックおよびアロステリック制御が肺腺癌のシスプラチン耐性を駆動する",
+        "summary_ja": "シスプラチン耐性は肺腺癌の主要な障害であり、代謝物による腫瘍細胞間の耐性伝播が注目されている。共培養およびconditioned medium（CM）処理モデルにより、耐性伝播はexosome非依存的であることが判明した。シスプラチン耐性肺腺癌細胞ではpentose phosphate pathway（PPP）、解糖系、脂肪酸酸化が有意に活性化し、β-hydroxybutyrate（BHB）生合成を促進していた。BHBが感受性細胞へ移行すると、G6PDプロモーターにおけるH3K9bhbを促進してglucose-6-phosphate dehydrogenase（G6PD）転写を増加させ、さらにG6PDに直接結合して触媒活性を亢進した。この二重活性化がPPP-NADPH-GSH抗酸化軸を強化し、シスプラチン誘導性DNA損傷と細胞死を減少させ、シスプラチン感受性を低下させた。"
+      },
+      {
+        "title": "Effect of red raspberry-derived exosome-like nanoparticles on erastin-induced ferroptosis in HaCaT cells.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259293/",
+        "abstract": "This study explored the effect of red raspberry-derived exosome-like nanoparticles (RELNs) on inhibiting ferroptosis in keratinocytes. RELNs were extracted and isolated from red raspberry juice and systematically characterized. HaCaT cells were pre-incubated with RELNs and then exposed to erastin. Lipid reactive oxygen species (ROS), malondialdehyde (MDA), glutathione (GSH), and protein expression of nuclear factor erythroid 2-related factor 2 (Nrf2), solute carrier family 7 member 11(SLC7A11), and glutathione peroxidase 4 (GPX4) were measured to assess RELNs' antioxidant activity. The binding ability between ellagic acid and SLC7A11 was also evaluated using Molecular docking. The RELNs exhibited typical exosome morphology, with rich lipid, protein, and nucleic acid content, and ellagic acid was also identified. RELNs reduced erastin-induced lipid ROS and MDA accumulation, increased GSH levels, and upregulated SLC7A11 and GPX4 protein expression, thereby improving cell viability. These findings may be attributed to the protein components of RELNs involved in cysteine and glutathione metabolism, as well as the strong binding affinity between tannic acid and SLC7A11, rather than to the most abundant miRNAs. Overall, RELNs exhibited antioxidant activity and protected HaCaT cells against erastin-induced ferroptosis, partly through upregulation of the SLC7A11/GSH/GPX4 pathway.",
+        "source": "PubMed",
+        "doi": "10.1080/21691401.2026.2784822",
+        "keyword": "Exosomes",
+        "title_ja": "赤ラズベリー由来のエクソソーム様ナノ粒子がエラスチン誘導HaCaT細胞のフェロトーシスに及ぼす影響",
+        "summary_ja": "赤ラズベリー由来exosome様ナノ粒子（RELNs）がHaCaT細胞のerastin誘導ferroptosisに及ぼす影響を検討した研究。RELNsは赤ラズベリー果汁から抽出・単離され、典型的なexosome形態と脂質・タンパク質・核酸を豊富に含み、ellagic acidも同定された。RELNs前処理によりerastin誘導性の脂質ROSとMDA蓄積が減少し、GSHレベルが増加、SLC7A11とGPX4のタンパク質発現が上调され、細胞生存率が改善した。この効果はRELNsのシステイン・グルタチオン代謝関連タンパク質成分やtannic acidとSLC7A11の強い結合親和性によるものと考えられ、最も豊富なmiRNAによるものではない。RELNsは抗酸化活性を示し、SLC7A11/GSH/GPX4経路の上调を介してHaCaT細胞をerastin誘導ferroptosisから保護した。"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "本日の論文から注目すべき5トピックを選定した。\n\n**1. バイオミメティックNK膜被覆ナノ粒子（大腸がん）**：NK細胞膜で被覆したTPGSナノ粒子にYHCとAS-IVを共封入し化学光力学療法を実現。腫瘍選択性と全身クリアランスの課題を克服する新規DDSとして有望。\n\n**2. エクソソームcircA2ML1（食道扁平上皮癌）**：血漿エクソソーム中のcircA2ML1低下が予後不良を予測し、IGF2BP3/AKT1軸を抑制。低侵襲バイオマーカーと治療標的の二重の可能性。\n\n**3. エクソソーム多オミクス（TNBC術前化学療法）**：NACT中の細胞外小胞由来多オミクス署名を解析し、pCR予測バイオマーカーを探索。治療最適化への応用が期待される。\n\n**4. 局所エクソソーム投与比較（男性型脱毛症）**：3群ランダム化パイロット研究で送達法間の有効性・安全性を比較。エクソソーム療法の臨床実装に向けた基盤データを提供。\n\n**5. 赤ラズベリー由来exosome様ナノ粒子（フェロトーシス）**：RELNsがHaCaT細胞のerastin誘導フェロトーシスに及ぼす影響を検討。植物由来ナノ粒子の皮膚保護応用への可能性を示す。\n\n全体として、エクソソーム/sEVsのバイオマーカー・治療応用が中心潮流であり、NK細胞療法やKlotho関連の直接的研究は本リストでは限定的であった。"
+}

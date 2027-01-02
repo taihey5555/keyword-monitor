@@ -1,0 +1,84 @@
+{
+  "A": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B1": {
+    "医学": [
+      {
+        "title": "Hyperparathyroidism and Cardiometabolic Effects.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43265081/",
+        "abstract": "Hyperparathyroidism, characterized by chronic parathyroid hormone (PTH) excess, is increasingly recognized as a systemic disorder extending beyond its classical skeletal and renal effects. The type 1 PTH receptor is expressed in vascular smooth muscle, endothelium, cardiomyocytes, adipocytes, skeletal muscle, and pancreatic islets, providing a biological basis for direct cardiometabolic actions. This review summarizes current experimental and clinical evidence linking primary, secondary, and normocalcemic hyperparathyroidism to a broad cardiometabolic phenotype, including obesity, insulin resistance, prediabetes and type 2 diabetes, dyslipidemia, hypertension, coronary artery disease, heart failure with preserved ejection fraction, cerebrovascular disease, and increased cardiovascular mortality. The relative contributions of PTH excess, hypercalcemia, phosphate, and the fibroblast growth factor 23-Klotho axis differ across disease forms, shaping distinct risk profiles. Although epidemiologic associations are robust and consistent, causality remains unproven, and evidence that parathyroidectomy or PTH-lowering therapy reverses cardiometabolic risk is still inconsistent and largely observational. Systematic cardiometabolic assessment is warranted in patients with chronic PTH excess, whereas cardiovascular criteria alone do not yet justify intervention. Adequately powered randomized trials with hard cardiovascular end points are needed to clarify causality, reversibility, and the patients most likely to benefit from correction of hyperparathyroidism.",
+        "source": "PubMed",
+        "doi": "10.1016/j.aed.2026.08.038",
+        "keyword": "Klotho",
+        "title_ja": "副甲状腺機能亢進症と心血管代謝への影響。",
+        "summary_ja": "副甲状腺ホルモン（PTH）の慢性過剰を特徴とする副甲状腺機能亢進症は、骨・腎への古典的作用を超えた全身性疾患として認識されつつある。1型PTH受容体は血管平滑筋、内皮、心筋細胞、脂肪細胞、骨格筋、膵島に発現し、心血管代謝への直接作用の生物学的基盤となる。本レビューは、原発性・続発性・正常カルシウム性副甲状腺機能亢進症と、肥満、インスリン抵抗性、前糖尿病・2型糖尿病、脂質異常症、高血圧、冠動脈疾患、駆出率保持型心不全、脳血管疾患、心血管死亡増加との関連を示す実験的・臨床的エビデンスを要約する。PTH過剰、高カルシウム血症、リン、FGF23-Klotho軸の寄与は病型で異なり、リスクプロファイルを形成する。疫学的関連は頑健だが因果は未証明で、副甲状腺摘出術やPTH低下療法によるリスク可逆性のエビデンスは一貫せず観察研究が中心である。慢性PTH過剰例では心血管代謝評価が望ましいが、心血管基準のみ"
+      }
+    ],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B2": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B3": {
+    "医学": [
+      {
+        "title": "CD1d is expressed by solid tumors and can be targeted using a CD1d-Vδ2 bispecific antibody to combine tumor lysis and immune modulation.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43265048/",
+        "abstract": "CD1d is a major histocompatibility complex (MHC) class I-related molecule that presents (glyco-)lipid antigens to CD1d-restricted T cells, including type 1 natural killer T (NKT) cells. We previously showed that a bispecific T cell engager (bsTCE) specific for CD1d and Vδ2-TCR can trigger anti-tumor activity of both Vγ9Vδ2-T and type 1 NKT cells against CD1d-expressing hematological malignancies. Here, we assessed and confirmed CD1d expression and γδ-T and type 1 NKT cell infiltration across a wide range of solid malignancies. CD1d is typically expressed at higher levels on squamous cell compared to adenocarcinomas and is not co-regulated with HLA class I expression, suggesting that CD1d remains a target of interest in tumors with downregulated human leukocyte antigen class-I (HLA-I) expression. Engaging Vγ9Vδ2-T and type 1 NKT cells using the CD1d-Vδ2 bsTCE results in potent lysis of CD1d",
+        "source": "PubMed",
+        "doi": "10.1016/j.omton.2026.201415",
+        "keyword": "NK cell therapy",
+        "title_ja": "CD1dは固形腫瘍に発現しており、CD1d-Vδ2二重特異性抗体を用いて標的化することで、腫瘍溶解と免疫調節を組み合わせることができる。",
+        "summary_ja": "本論文は、MHCクラスI関連分子CD1dが固形腫瘍に発現し、CD1d-Vδ2二特異性抗体（bsTCE）による標的化が可能であることを示した。CD1dは(glyco-)脂質抗原を1型NKT細胞を含むCD1d拘束性T細胞に提示する。著者らは以前、CD1dとVδ2-TCRに特異的なbsTCEがVγ9Vδ2-T細胞と1型NKT細胞の抗腫瘍活性を誘導し、CD1d発現血液悪性腫瘍に対し有効であることを報告した。本研究では広範な固形悪性腫瘍におけるCD1d発現とγδ-T細胞・1型NKT細胞の浸潤を確認した。CD1dは腺癌より扁平上皮癌で高発現し、HLAクラスI発現と共調節されないため、HLA-I低発現腫瘍でも有望な標的となり得る。CD1d-Vδ2 bsTCEによるVγ9Vδ2-T細胞と1型NKT細胞の動員は、CD1d発現腫瘍の強力な溶解を引き起こす。"
+      }
+    ],
+    "生物学": [
+      {
+        "title": "An epitranscriptomic barrier to antigen presentation disrupts coordinated tumor immunity in osteosarcoma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43265454/",
+        "abstract": "Effective antitumor immunity depends on antigen presentation and coordinated interactions among innate and adaptive immune cells. These processes are impaired in osteosarcoma, the most common malignant bone tumor, leading to dismal response in immunotherapy trials. Here, we identify the RNA demethylase ALKBH5 as a tumor-intrinsic epitranscriptomic suppressor of antigen presentation and immune surveillance in osteosarcoma. ALKBH5 is amplified and overexpressed in osteosarcoma, and its depletion triggered tumor regression in syngeneic and humanized models through restoration of a coordinated antitumor immune program. Mechanistically, ALKBH5 sustained MYC expression while destabilizing NLRC5, thereby blocking NLRC5-dependent enhanceosome assembly at major histocompatibility complex (MHC)-I gene promoters and suppressing antigen presentation. Loss of ALKBH5 restored MHC-I expression and induced a CCL5-centered immune permissive program that promoted recruitment and activation of immune cells within the tumor microenvironment. Single-cell and functional analyses revealed a division of labor among immune populations in ALKBH5-deficient tumors: B cells acquired an antigen-presenting phenotype required for immune priming, natural killer cells emerged as dominant cytotoxic effectors mediating primary tumor clearance, and CD8",
+        "source": "PubMed",
+        "doi": "10.1126/sciadv.aej2660",
+        "keyword": "NK cell therapy",
+        "title_ja": "オステオサルコーマにおける協調的な腫瘍免疫を妨げる抗原提示へのエピトランスクリプトミックな障壁",
+        "summary_ja": "骨肉腫は免疫療法に抵抗性を示す。本研究はRNA脱メチル化酵素ALKBH5が腫瘍内在性のエピトランスクリプトーム抑制因子として抗原提示と免疫監視を阻害することを同定した。ALKBH5は骨肉腫で増幅・過剰発現し、その欠失は協調的抗腫瘍免疫プログラムの回復により同系およびヒト化モデルで腫瘍退縮を誘導した。機構的には、ALKBH5はMYC発現を維持しつつNLRC5を不安定化し、MHC-I遺伝子プロモーターでのNLRC5依存性エンハンソソーム形成を阻害して抗原提示を抑制する。ALKBH5欠失はMHC-I発現を回復し、CCL5を中心とする免疫許容プログラムを誘導して腫瘍微小環境への免疫細胞の動員と活性化を促進した。単一細胞・機能解析により、ALKBH5欠損腫瘍では免疫集団の分業が明らかとなり、B細胞は免疫プライミングに必要な抗原提示表現型を獲得し、NK細胞は原発腫瘍クリアランスを担う主要な細胞傷害性エ"
+      }
+    ],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B4": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "B5": {
+    "医学": [],
+    "生物学": [],
+    "農学": [],
+    "工学": [],
+    "産業": [],
+    "ビジネス": []
+  },
+  "summary": "以下、注目すべき5トピックです。\n\n1. **副甲状腺機能亢進症の心血管代謝作用**：PTH受容体が血管・心筋・脂肪・膵島などに発現し、骨・腎を超えた全身性疾患として捉え直す重要性が高まっている。心血管代謝への直接作用の解明は、PTH過剰状態の新たな治療標的を示す可能性がある。\n\n2. **CD1d-Vδ2二特異性抗体**：CD1dが固形腫瘍に発現し、腫瘍溶解と免疫調節を同時に狙える新規抗体療法の標的となることを示した。NKT細胞を介した新たな免疫療法の展開が期待される。\n\n3. **骨肉腫のエピトランスクリプトーム障壁**：ALKBH5が抗原提示と免疫監視を阻害する腫瘍内在性因子として同定され、免疫療法抵抗性の機序解明と克服に重要な知見。ALKBH5阻害は新たな治療戦略となりうる。\n\n4. **Klothoと加齢・代謝**：Klothoは抗老化・リン代謝・心血管保護に関与し、慢性腎臓病や代謝疾患でのバイオマーカー・治療標的として注目が続く。PTHとの相互作用も含め全身性制御の理解が進む。\n\n5. **sEVs/エクソソームとNK細胞療法**：細胞外小胞は免疫調節・薬物送達の担体として、NK細胞療法の効果増強や標的化に応用が期待される。標準化・安全性課題を克服しつつ、併用療法としての展望が広がる。"
+}
